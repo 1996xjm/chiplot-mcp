@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "B261",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "图例不要动，只改字体 字号改为 7 pt",
+    "property": "layer.legend.items.size",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B262",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "图例不要动，只改字体 文字改为蓝色",
+    "property": "layer.legend.items.fill",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B263",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "图例不要动，只改字体 把字加粗",
+    "property": "layer.legend.items.weight",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B264",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "图例不要动，只改字体 文字用斜体",
+    "property": "layer.legend.items.style",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B265",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "图例不要动，只改字体 文字居中",
+    "property": "layer.legend.items.anchor",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B266",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "图例不要动，只改字体 字号增加 1 pt",
+    "property": "layer.legend.items.size",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B267",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "图例不要动，只改字体 文字用深蓝色",
+    "property": "layer.legend.items.fill",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B268",
+    "category": "layout",
+    "language": "en",
+    "split": "development",
+    "instruction": "keep legend position — make text a bit smaller",
+    "property": "layer.legend.items.size",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B269",
+    "category": "layout",
+    "language": "en",
+    "split": "development",
+    "instruction": "keep legend position — make text a little bigger",
+    "property": "layer.legend.items.size",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B270",
+    "category": "layout",
+    "language": "mixed",
+    "split": "development",
+    "instruction": "图例 keep position 文字改成灰色",
+    "property": "layer.legend.items.fill",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B271",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "不要改变画布大小 字号改为 7 pt",
+    "property": "layer.labels.size",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B272",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "不要改变画布大小 文字改为蓝色",
+    "property": "layer.labels.fill",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B273",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "不要改变画布大小 把字加粗",
+    "property": "layer.labels.weight",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B274",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "不要改变画布大小 文字用斜体",
+    "property": "layer.labels.style",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B275",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "不要改变画布大小 文字居中",
+    "property": "layer.labels.anchor",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B276",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "不要改变画布大小 字号增加 1 pt",
+    "property": "layer.labels.size",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B277",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "不要改变画布大小 文字用深蓝色",
+    "property": "layer.labels.fill",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B278",
+    "category": "layout",
+    "language": "en",
+    "split": "development",
+    "instruction": "do not resize the canvas — make text a bit smaller",
+    "property": "layer.labels.size",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B279",
+    "category": "layout",
+    "language": "en",
+    "split": "development",
+    "instruction": "do not resize the canvas — make text a little bigger",
+    "property": "layer.labels.size",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B280",
+    "category": "layout",
+    "language": "mixed",
+    "split": "development",
+    "instruction": "不要 resize 画布 文字改成灰色",
+    "property": "layer.labels.fill",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B281",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "只改字，不动边距 字号改为 7 pt",
+    "property": "layer.labels.size",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B282",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "只改字，不动边距 文字改为蓝色",
+    "property": "layer.labels.fill",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B283",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "只改字，不动边距 把字加粗",
+    "property": "layer.labels.weight",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B284",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "只改字，不动边距 文字用斜体",
+    "property": "layer.labels.style",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B285",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "只改字，不动边距 文字居中",
+    "property": "layer.labels.anchor",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B286",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "只改字，不动边距 字号增加 1 pt",
+    "property": "layer.labels.size",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B287",
+    "category": "layout",
+    "language": "zh",
+    "split": "development",
+    "instruction": "只改字，不动边距 文字用深蓝色",
+    "property": "layer.labels.fill",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B288",
+    "category": "layout",
+    "language": "en",
+    "split": "development",
+    "instruction": "only change text — make text a bit smaller",
+    "property": "layer.labels.size",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B289",
+    "category": "layout",
+    "language": "en",
+    "split": "development",
+    "instruction": "only change text — make text a little bigger",
+    "property": "layer.labels.size",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B290",
+    "category": "layout",
+    "language": "mixed",
+    "split": "development",
+    "instruction": "只改 font 文字改成灰色",
+    "property": "layer.labels.fill",
+    "expected": "LAYOUT_INTENT_REQUIRED",
+    "actual": "LAYOUT_INTENT_REQUIRED"
+  },
+  {
+    "id": "B291",
+    "category": "resize",
+    "language": "zh",
+    "split": "development",
+    "instruction": "画布宽度增加 5%",
+    "property": "layer.labels.size",
+    "expected": "width",
+    "actual": "width"
+  },
+  {
+    "id": "B292",
+    "category": "resize",
+    "language": "zh",
+    "split": "development",
+    "instruction": "画布宽度增加 10%",
+    "property": "layer.labels.fill",
+    "expected": "width",
+    "actual": "width"
+  },
+  {
+    "id": "B293",
+    "category": "resize",
+    "language": "zh",
+    "split": "development",
+    "instruction": "画布宽度增加 15%",
+    "property": "layer.labels.weight",
+    "expected": "width",
+    "actual": "width"
+  },
+  {
+    "id": "B294",
+    "category": "resize",
+    "language": "zh",
+    "split": "development",
+    "instruction": "画布宽度增加 20%",
+    "property": "layer.labels.style",
+    "expected": "width",
+    "actual": "width"
+  },
+  {
+    "id": "B295",
+    "category": "resize",
+    "language": "zh",
+    "split": "development",
+    "instruction": "画布宽度增加 25%",
+    "property": "layer.labels.anchor",
+    "expected": "width",
+    "actual": "width"
+  },
+  {
+    "id": "B296",
+    "category": "resize",
+    "language": "zh",
+    "split": "development",
+    "instruction": "画布宽度增加 30%",
+    "property": "layer.labels.size",
+    "expected": "width",
+    "actual": "width"
+  },
+  {
+    "id": "B297",
+    "category": "resize",
+    "language": "zh",
+    "split": "development",
+    "instruction": "画布宽度增加 35%",
+    "property": "layer.labels.fill",
+    "expected": "width",
+    "actual": "width"
+  },
+  {
+    "id": "B298",
+    "category": "resize",
+    "language": "en",
+    "split": "development",
+    "instruction": "increase canvas width — 40%",
+    "property": "layer.labels.size",
+    "expected": "width",
+    "actual": "width"
+  },
+  {
+    "id": "B299",
+    "category": "resize",
+    "language": "en",
+    "split": "development",
+    "instruction": "increase canvas width — 45%",
+    "property": "layer.labels.size",
+    "expected": "width",
+    "actual": "width"
+  },
+  {
+    "id": "B300",
+    "category": "resize",
+    "language": "mixed",
+    "split": "development",
+    "instruction": "加宽 canvas 50%",
+    "property": "layer.labels.fill",
+    "expected": "width",
+    "actual": "width"
+  },
+  {
+    "id": "B301",
+    "category": "private",
+    "language": "zh",
+    "split": "development",
+    "instruction": "关闭分享后，第一条色带 字号改为 7 pt",
+    "property": "layer.labels.size",
+    "expected": "TARGET_CHANGED",
+    "actual": "TARGET_CHANGED"
+  },
+  {
+    "id": "B302",
+    "category": "private",
+    "language": "zh",
+    "split": "development",
+    "instruction": "关闭分享后，第一条色带 文字改为蓝色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_CHANGED",
+    "actual": "TARGET_CHANGED"
+  },
+  {
+    "id": "B303",
+    "category": "private",
+    "language": "zh",
+    "split": "development",
+    "instruction": "关闭分享后，第一条色带 把字加粗",
+    "property": "layer.labels.weight",
+    "expected": "TARGET_CHANGED",
+    "actual": "TARGET_CHANGED"
+  },
+  {
+    "id": "B304",
+    "category": "private",
+    "language": "zh",
+    "split": "development",
+    "instruction": "关闭分享后，第一条色带 文字用斜体",
+    "property": "layer.labels.style",
+    "expected": "TARGET_CHANGED",
+    "actual": "TARGET_CHANGED"
+  },
+  {
+    "id": "B305",
+    "category": "private",
+    "language": "zh",
+    "split": "development",
+    "instruction": "关闭分享后，第一条色带 文字居中",
+    "property": "layer.labels.anchor",
+    "expected": "TARGET_CHANGED",
+    "actual": "TARGET_CHANGED"
+  },
+  {
+    "id": "B306",
+    "category": "private",
+    "language": "zh",
+    "split": "development",
+    "instruction": "关闭分享后，第一条色带 字号增加 1 pt",
+    "property": "layer.labels.size",
+    "expected": "TARGET_CHANGED",
+    "actual": "TARGET_CHANGED"
+  },
+  {
+    "id": "B307",
+    "category": "private",
+    "language": "zh",
+    "split": "development",
+    "instruction": "关闭分享后，第一条色带 文字用深蓝色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_CHANGED",
+    "actual": "TARGET_CHANGED"
+  },
+  {
+    "id": "B308",
+    "category": "private",
+    "language": "en",
+    "split": "development",
+    "instruction": "private first layer — make text a bit smaller",
+    "property": "layer.labels.size",
+    "expected": "TARGET_CHANGED",
+    "actual": "TARGET_CHANGED"
+  },
+  {
+    "id": "B309",
+    "category": "private",
+    "language": "en",
+    "split": "development",
+    "instruction": "private first layer — make text a little bigger",
+    "property": "layer.labels.size",
+    "expected": "TARGET_CHANGED",
+    "actual": "TARGET_CHANGED"
+  },
+  {
+    "id": "B310",
+    "category": "private",
+    "language": "mixed",
+    "split": "development",
+    "instruction": "关闭分享后第一条 band 文字改成灰色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_CHANGED",
+    "actual": "TARGET_CHANGED"
+  },
+  {
+    "id": "B311",
+    "category": "source",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刷新源文件 ，保留样式",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B312",
+    "category": "source",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刷新源文件 ，保留方向",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B313",
+    "category": "source",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刷新源文件 ，不要碰源数据",
+    "property": "layer.labels.weight",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B314",
+    "category": "source",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刷新源文件 ，保留标题",
+    "property": "layer.labels.style",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B315",
+    "category": "source",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刷新源文件 ，不改配色",
+    "property": "layer.labels.anchor",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B316",
+    "category": "source",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刷新源文件 ，不改字号",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B317",
+    "category": "source",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刷新源文件 ，保留标签",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B318",
+    "category": "source",
+    "language": "en",
+    "split": "development",
+    "instruction": "refresh the source —  without resizing",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B319",
+    "category": "source",
+    "language": "en",
+    "split": "development",
+    "instruction": "refresh the source —  and keep fonts",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B320",
+    "category": "source",
+    "language": "mixed",
+    "split": "development",
+    "instruction": "刷新 workbook ，保留 layout",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B321",
+    "category": "table",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除分组表 ，保留样式",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B322",
+    "category": "table",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除分组表 ，保留方向",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B323",
+    "category": "table",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除分组表 ，不要碰源数据",
+    "property": "layer.labels.weight",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B324",
+    "category": "table",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除分组表 ，保留标题",
+    "property": "layer.labels.style",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B325",
+    "category": "table",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除分组表 ，不改配色",
+    "property": "layer.labels.anchor",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B326",
+    "category": "table",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除分组表 ，不改字号",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B327",
+    "category": "table",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除分组表 ，保留标签",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B328",
+    "category": "table",
+    "language": "en",
+    "split": "development",
+    "instruction": "delete the table —  without resizing",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B329",
+    "category": "table",
+    "language": "en",
+    "split": "development",
+    "instruction": "delete the table —  and keep fonts",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B330",
+    "category": "table",
+    "language": "mixed",
+    "split": "development",
+    "instruction": "删除 table ，保留 layout",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_SCOPE_REQUIRED",
+    "actual": "TARGET_SCOPE_REQUIRED"
+  },
+  {
+    "id": "B331",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "只改第二条 字号改为 7 pt",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B332",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "只改第二条 文字改为蓝色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B333",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "只改第二条 把字加粗",
+    "property": "layer.labels.weight",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B334",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "只改第二条 文字用斜体",
+    "property": "layer.labels.style",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B335",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "只改第二条 文字居中",
+    "property": "layer.labels.anchor",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B336",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "只改第二条 字号增加 1 pt",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B337",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "只改第二条 文字用深蓝色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B338",
+    "category": "batch",
+    "language": "en",
+    "split": "development",
+    "instruction": "only second — make text a bit smaller",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B339",
+    "category": "batch",
+    "language": "en",
+    "split": "development",
+    "instruction": "only second — make text a little bigger",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B340",
+    "category": "batch",
+    "language": "mixed",
+    "split": "development",
+    "instruction": "只改 second 文字改成灰色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B341",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "第一条色带 字号改为 7 pt",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B342",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "第一条色带 文字改为蓝色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B343",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "第一条色带 把字加粗",
+    "property": "layer.labels.weight",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B344",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "第一条色带 文字用斜体",
+    "property": "layer.labels.style",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B345",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "第一条色带 文字居中",
+    "property": "layer.labels.anchor",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B346",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "第一条色带 字号增加 1 pt",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B347",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "第一条色带 文字用深蓝色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B348",
+    "category": "batch",
+    "language": "en",
+    "split": "development",
+    "instruction": "first band — make text a bit smaller",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B349",
+    "category": "batch",
+    "language": "en",
+    "split": "development",
+    "instruction": "first band — make text a little bigger",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B350",
+    "category": "batch",
+    "language": "mixed",
+    "split": "development",
+    "instruction": "第一条 band 文字改成灰色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B351",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "全部色带 字号改为 7 pt",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B352",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "全部色带 文字改为蓝色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B353",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "全部色带 把字加粗",
+    "property": "layer.labels.weight",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B354",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "全部色带 文字用斜体",
+    "property": "layer.labels.style",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B355",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "全部色带 文字居中",
+    "property": "layer.labels.anchor",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B356",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "全部色带 字号增加 1 pt",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B357",
+    "category": "batch",
+    "language": "zh",
+    "split": "development",
+    "instruction": "全部色带 文字用深蓝色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B358",
+    "category": "batch",
+    "language": "en",
+    "split": "development",
+    "instruction": "all bands — make text a bit smaller",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B359",
+    "category": "batch",
+    "language": "en",
+    "split": "development",
+    "instruction": "all bands — make text a little bigger",
+    "property": "layer.labels.size",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  },
+  {
+    "id": "B360",
+    "category": "batch",
+    "language": "mixed",
+    "split": "development",
+    "instruction": "全部 bands 文字改成灰色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_SCOPE_CONFLICT",
+    "actual": "TARGET_SCOPE_CONFLICT"
+  }
+]

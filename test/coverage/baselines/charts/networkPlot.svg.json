@@ -1,0 +1,1848 @@
+{
+  "entry": {
+    "key": "networkPlot.svg",
+    "chartType": "networkPlot",
+    "plotType": "network_plot",
+    "name": "Network Plot",
+    "renderer": "svg",
+    "page": "/network_plot.html",
+    "agentRegistered": true,
+    "coverageLevel": "sample"
+  },
+  "features": {
+    "main.canvas.height": {
+      "support": "direct",
+      "nativePath": [
+        "canvas",
+        "Canvas scale",
+        "height"
+      ],
+      "agentPath": [
+        "canvas",
+        "Canvas scale",
+        "height"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": 100,
+            "max": null,
+            "step": 1,
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "min": 100,
+            "unit": "px",
+            "step": 1
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.canvas.Margin.bottom": {
+      "support": "direct",
+      "nativePath": [
+        "canvas",
+        "Margin",
+        "bottom"
+      ],
+      "agentPath": [
+        "canvas",
+        "Margin",
+        "bottom"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": null,
+            "max": null,
+            "step": 1,
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "unit": "px",
+            "step": 1
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.canvas.Margin.left": {
+      "support": "direct",
+      "nativePath": [
+        "canvas",
+        "Margin",
+        "left"
+      ],
+      "agentPath": [
+        "canvas",
+        "Margin",
+        "left"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": null,
+            "max": null,
+            "step": 1,
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "unit": "px",
+            "step": 1
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.canvas.Margin.right": {
+      "support": "direct",
+      "nativePath": [
+        "canvas",
+        "Margin",
+        "right"
+      ],
+      "agentPath": [
+        "canvas",
+        "Margin",
+        "right"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": null,
+            "max": null,
+            "step": 1,
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "unit": "px",
+            "step": 1
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.canvas.Margin.showMarginBox": {
+      "support": "direct",
+      "nativePath": [
+        "canvas",
+        "Margin",
+        "showMarginBox"
+      ],
+      "agentPath": [
+        "canvas",
+        "Margin",
+        "showMarginBox"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "check",
+            "hidden": false
+          },
+          "agent": {
+            "type": "boolean"
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.canvas.Margin.top": {
+      "support": "direct",
+      "nativePath": [
+        "canvas",
+        "Margin",
+        "top"
+      ],
+      "agentPath": [
+        "canvas",
+        "Margin",
+        "top"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": null,
+            "max": null,
+            "step": 1,
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "unit": "px",
+            "step": 1
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.canvas.unit": {
+      "support": "direct",
+      "nativePath": [
+        "canvas",
+        "Canvas scale",
+        "unit"
+      ],
+      "agentPath": [
+        "canvas",
+        "Canvas scale",
+        "unit"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "opt",
+            "options": [
+              "mm",
+              "px"
+            ],
+            "optionValues": [
+              "mm",
+              "px"
+            ],
+            "hidden": false
+          },
+          "agent": {
+            "type": "option",
+            "options": [
+              "mm",
+              "px"
+            ]
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.canvas.width": {
+      "support": "direct",
+      "nativePath": [
+        "canvas",
+        "Canvas scale",
+        "width"
+      ],
+      "agentPath": [
+        "canvas",
+        "Canvas scale",
+        "width"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": 100,
+            "max": null,
+            "step": 1,
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "min": 100,
+            "unit": "px",
+            "step": 1
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.export.Global_20font_20style.font-family": {
+      "support": "direct",
+      "nativePath": [
+        "export",
+        "Global font style",
+        "font-family"
+      ],
+      "agentPath": [
+        "export",
+        "Global font style",
+        "font-family"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "opt",
+            "options": [
+              "Arial",
+              "Calibri",
+              "Times New Roman",
+              "Heiti SC"
+            ],
+            "depends": [
+              "export",
+              "Global font style",
+              "switch"
+            ],
+            "hidden": false
+          },
+          "agent": {
+            "type": "option",
+            "options": [
+              "Arial",
+              "Calibri",
+              "Times New Roman",
+              "Heiti SC"
+            ],
+            "enabledBy": [
+              [
+                "export",
+                "Global font style",
+                "switch"
+              ]
+            ]
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.export.Global_20font_20style.switch": {
+      "support": "direct",
+      "nativePath": [
+        "export",
+        "Global font style",
+        "switch"
+      ],
+      "agentPath": [
+        "export",
+        "Global font style",
+        "switch"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "check",
+            "hidden": false
+          },
+          "agent": {
+            "type": "boolean"
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.export.Save_20figure.fileName": {
+      "support": "direct",
+      "nativePath": [
+        "export",
+        "Save figure",
+        "fileName"
+      ],
+      "agentPath": [
+        "export",
+        "Save figure",
+        "fileName"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "text",
+            "hidden": false
+          },
+          "agent": {
+            "type": "text"
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.export.Save_20figure.format": {
+      "support": "direct",
+      "nativePath": [
+        "export",
+        "Save figure",
+        "format"
+      ],
+      "agentPath": [
+        "export",
+        "Save figure",
+        "format"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "opt",
+            "options": [
+              "svg",
+              "pdf",
+              "eps",
+              "png",
+              "transparent png",
+              "jpg"
+            ],
+            "hidden": false
+          },
+          "agent": {
+            "type": "option",
+            "options": [
+              "svg",
+              "pdf",
+              "eps",
+              "png",
+              "transparent png",
+              "jpg"
+            ]
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.link.Link_20style.distance": {
+      "support": "direct",
+      "nativePath": [
+        "link",
+        "Link style",
+        "distance"
+      ],
+      "agentPath": [
+        "link",
+        "Link style",
+        "distance"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": 0,
+            "max": null,
+            "step": 1,
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "min": 0,
+            "unit": "px",
+            "step": 1
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.link.Link_20style.link-type": {
+      "support": "direct",
+      "nativePath": [
+        "link",
+        "Link style",
+        "link-type"
+      ],
+      "agentPath": [
+        "link",
+        "Link style",
+        "link-type"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "opt",
+            "options": [
+              "arc",
+              "line"
+            ],
+            "hidden": false
+          },
+          "agent": {
+            "type": "option",
+            "options": [
+              "arc",
+              "line"
+            ]
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.link.Link_20style.stroke": {
+      "support": "direct",
+      "nativePath": [
+        "link",
+        "Link style",
+        "stroke"
+      ],
+      "agentPath": [
+        "link",
+        "Link style",
+        "stroke"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "color",
+            "hidden": false
+          },
+          "agent": {
+            "type": "color"
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.link.Link_20style.stroke-type": {
+      "support": "direct",
+      "nativePath": [
+        "link",
+        "Link style",
+        "stroke-type"
+      ],
+      "agentPath": [
+        "link",
+        "Link style",
+        "stroke-type"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "opt",
+            "options": [
+              "uniform",
+              "source",
+              "target"
+            ],
+            "hidden": false
+          },
+          "agent": {
+            "type": "option",
+            "options": [
+              "uniform",
+              "source",
+              "target"
+            ]
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.link.Link_20style.stroke-width": {
+      "support": "direct",
+      "nativePath": [
+        "link",
+        "Link style",
+        "stroke-width"
+      ],
+      "agentPath": [
+        "link",
+        "Link style",
+        "stroke-width"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": 0,
+            "max": null,
+            "step": 1,
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "min": 0,
+            "unit": "px",
+            "step": 1
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Force.force-strength": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Force",
+        "force-strength"
+      ],
+      "agentPath": [
+        "node",
+        "Force",
+        "force-strength"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": null,
+            "max": 0,
+            "step": 1,
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "max": 0,
+            "step": 1
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Point_20style.fill": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Point style",
+        "fill"
+      ],
+      "agentPath": [
+        "node",
+        "Point style",
+        "fill"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "color",
+            "hidden": false
+          },
+          "agent": {
+            "type": "color"
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Point_20style.fill-opacity": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Point style",
+        "fill-opacity"
+      ],
+      "agentPath": [
+        "node",
+        "Point style",
+        "fill-opacity"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": 0,
+            "max": 1,
+            "step": 0.01,
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "min": 0,
+            "max": 1,
+            "step": 0.01
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Point_20style.size": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Point style",
+        "size"
+      ],
+      "agentPath": [
+        "node",
+        "Point style",
+        "size"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": 30,
+            "max": null,
+            "step": 1,
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "min": 30,
+            "step": 1
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Point_20style.stroke": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Point style",
+        "stroke"
+      ],
+      "agentPath": [
+        "node",
+        "Point style",
+        "stroke"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "color",
+            "hidden": false
+          },
+          "agent": {
+            "type": "color"
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Point_20style.stroke-width": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Point style",
+        "stroke-width"
+      ],
+      "agentPath": [
+        "node",
+        "Point style",
+        "stroke-width"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": 0,
+            "max": null,
+            "step": 1,
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "min": 0,
+            "unit": "px",
+            "step": 1
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Point_20style.type": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Point style",
+        "type"
+      ],
+      "agentPath": [
+        "node",
+        "Point style",
+        "type"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "opt",
+            "options": [
+              "symbolCircle",
+              "symbolCross",
+              "symbolDiamond",
+              "symbolSquare",
+              "symbolStar",
+              "symbolTriangle",
+              "symbolWye"
+            ],
+            "hidden": false
+          },
+          "agent": {
+            "type": "option",
+            "options": [
+              "symbolCircle",
+              "symbolCross",
+              "symbolDiamond",
+              "symbolSquare",
+              "symbolStar",
+              "symbolTriangle",
+              "symbolWye"
+            ]
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Point_20text.dx": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Point text",
+        "dx"
+      ],
+      "agentPath": [
+        "node",
+        "Point text",
+        "dx"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": null,
+            "max": null,
+            "step": 1,
+            "depends": [
+              "node",
+              "Point text",
+              "switch"
+            ],
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "enabledBy": [
+              [
+                "node",
+                "Point text",
+                "switch"
+              ]
+            ],
+            "step": 1
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Point_20text.dy": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Point text",
+        "dy"
+      ],
+      "agentPath": [
+        "node",
+        "Point text",
+        "dy"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": null,
+            "max": null,
+            "step": 1,
+            "depends": [
+              "node",
+              "Point text",
+              "switch"
+            ],
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "enabledBy": [
+              [
+                "node",
+                "Point text",
+                "switch"
+              ]
+            ],
+            "step": 1
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Point_20text.fill": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Point text",
+        "fill"
+      ],
+      "agentPath": [
+        "node",
+        "Point text",
+        "fill"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "color",
+            "depends": [
+              "node",
+              "Point text",
+              "switch"
+            ],
+            "hidden": false
+          },
+          "agent": {
+            "type": "color",
+            "enabledBy": [
+              [
+                "node",
+                "Point text",
+                "switch"
+              ]
+            ]
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Point_20text.fill-opacity": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Point text",
+        "fill-opacity"
+      ],
+      "agentPath": [
+        "node",
+        "Point text",
+        "fill-opacity"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": 0,
+            "max": 1,
+            "step": 0.01,
+            "depends": [
+              "node",
+              "Point text",
+              "switch"
+            ],
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "enabledBy": [
+              [
+                "node",
+                "Point text",
+                "switch"
+              ]
+            ],
+            "min": 0,
+            "max": 1,
+            "step": 0.01
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Point_20text.font-size": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Point text",
+        "font-size"
+      ],
+      "agentPath": [
+        "node",
+        "Point text",
+        "font-size"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": 0,
+            "max": null,
+            "step": 1,
+            "depends": [
+              "node",
+              "Point text",
+              "switch"
+            ],
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "enabledBy": [
+              [
+                "node",
+                "Point text",
+                "switch"
+              ]
+            ],
+            "min": 0,
+            "unit": "px",
+            "step": 1
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Point_20text.font-style": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Point text",
+        "font-style"
+      ],
+      "agentPath": [
+        "node",
+        "Point text",
+        "font-style"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "opt",
+            "options": [
+              "normal",
+              "italic"
+            ],
+            "depends": [
+              "node",
+              "Point text",
+              "switch"
+            ],
+            "hidden": false
+          },
+          "agent": {
+            "type": "option",
+            "options": [
+              "normal",
+              "italic"
+            ],
+            "enabledBy": [
+              [
+                "node",
+                "Point text",
+                "switch"
+              ]
+            ]
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Point_20text.font-weight": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Point text",
+        "font-weight"
+      ],
+      "agentPath": [
+        "node",
+        "Point text",
+        "font-weight"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "opt",
+            "options": [
+              "normal",
+              "bold"
+            ],
+            "depends": [
+              "node",
+              "Point text",
+              "switch"
+            ],
+            "hidden": false
+          },
+          "agent": {
+            "type": "option",
+            "options": [
+              "normal",
+              "bold"
+            ],
+            "enabledBy": [
+              [
+                "node",
+                "Point text",
+                "switch"
+              ]
+            ]
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Point_20text.switch": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Point text",
+        "switch"
+      ],
+      "agentPath": [
+        "node",
+        "Point text",
+        "switch"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "check",
+            "hidden": false
+          },
+          "agent": {
+            "type": "boolean"
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Point_20text.text-anchor": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Point text",
+        "text-anchor"
+      ],
+      "agentPath": [
+        "node",
+        "Point text",
+        "text-anchor"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "opt",
+            "options": [
+              "start",
+              "middle",
+              "end"
+            ],
+            "depends": [
+              "node",
+              "Point text",
+              "switch"
+            ],
+            "hidden": false
+          },
+          "agent": {
+            "type": "option",
+            "options": [
+              "start",
+              "middle",
+              "end"
+            ],
+            "enabledBy": [
+              [
+                "node",
+                "Point text",
+                "switch"
+              ]
+            ]
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Size_20with_20connections.max-size": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Size with connections",
+        "max-size"
+      ],
+      "agentPath": [
+        "node",
+        "Size with connections",
+        "max-size"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": 30,
+            "max": null,
+            "step": 1,
+            "depends": [
+              "node",
+              "Size with connections",
+              "switch"
+            ],
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "enabledBy": [
+              [
+                "node",
+                "Size with connections",
+                "switch"
+              ]
+            ],
+            "min": 30,
+            "step": 1
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Size_20with_20connections.min-size": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Size with connections",
+        "min-size"
+      ],
+      "agentPath": [
+        "node",
+        "Size with connections",
+        "min-size"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "seq",
+            "min": 0,
+            "max": null,
+            "step": 1,
+            "depends": [
+              "node",
+              "Size with connections",
+              "switch"
+            ],
+            "hidden": false
+          },
+          "agent": {
+            "type": "number",
+            "enabledBy": [
+              [
+                "node",
+                "Size with connections",
+                "switch"
+              ]
+            ],
+            "min": 0,
+            "step": 1
+          },
+          "instances": 1
+        }
+      }
+    },
+    "main.node.Size_20with_20connections.switch": {
+      "support": "direct",
+      "nativePath": [
+        "node",
+        "Size with connections",
+        "switch"
+      ],
+      "agentPath": [
+        "node",
+        "Size with connections",
+        "switch"
+      ],
+      "agentTool": "update_controls",
+      "variants": {
+        "base": {
+          "native": {
+            "type": "check",
+            "hidden": false
+          },
+          "agent": {
+            "type": "boolean"
+          },
+          "instances": 1
+        }
+      }
+    }
+  },
+  "types": [
+    "color categories of nodes",
+    "shape categories of nodes",
+    "color categories of links",
+    "add label",
+    "thickness of links"
+  ],
+  "controls": [
+    {
+      "path": [
+        "data",
+        "data file",
+        "select-file"
+      ],
+      "type": "file",
+      "hidden": false
+    },
+    {
+      "path": [
+        "data",
+        "data file",
+        "view"
+      ],
+      "type": "button",
+      "event": "viewMainData",
+      "hidden": false
+    },
+    {
+      "path": [
+        "data",
+        "Restore drawing state",
+        "select-file"
+      ],
+      "type": "button",
+      "event": "importOriginalJsonData",
+      "hidden": false
+    },
+    {
+      "path": [
+        "data",
+        "Example data",
+        "view"
+      ],
+      "type": "button",
+      "event": "viewEexampleData",
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Canvas scale",
+        "unit"
+      ],
+      "type": "opt",
+      "options": [
+        "mm",
+        "px"
+      ],
+      "optionValues": [
+        "mm",
+        "px"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Canvas scale",
+        "width"
+      ],
+      "type": "seq",
+      "min": 100,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Canvas scale",
+        "height"
+      ],
+      "type": "seq",
+      "min": 100,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Margin",
+        "left"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Margin",
+        "right"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Margin",
+        "top"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Margin",
+        "bottom"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Margin",
+        "showMarginBox"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Zooming",
+        "reset"
+      ],
+      "type": "button",
+      "event": "resetZooming",
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Global font style",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Global font style",
+        "font-family"
+      ],
+      "type": "opt",
+      "options": [
+        "Arial",
+        "Calibri",
+        "Times New Roman",
+        "Heiti SC"
+      ],
+      "depends": [
+        "export",
+        "Global font style",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Save figure",
+        "format"
+      ],
+      "type": "opt",
+      "options": [
+        "svg",
+        "pdf",
+        "eps",
+        "png",
+        "transparent png",
+        "jpg"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Save figure",
+        "fileName"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Save figure",
+        "save"
+      ],
+      "type": "button",
+      "event": "export",
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Save drawing state",
+        "save"
+      ],
+      "type": "button",
+      "event": "exportOriginalJsonData",
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Point style",
+        "type"
+      ],
+      "type": "opt",
+      "options": [
+        "symbolCircle",
+        "symbolCross",
+        "symbolDiamond",
+        "symbolSquare",
+        "symbolStar",
+        "symbolTriangle",
+        "symbolWye"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Point style",
+        "fill"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Point style",
+        "stroke"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Point style",
+        "stroke-width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Point style",
+        "fill-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Point style",
+        "size"
+      ],
+      "type": "seq",
+      "min": 30,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Point text",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Point text",
+        "font-size"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "node",
+        "Point text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Point text",
+        "font-weight"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "bold"
+      ],
+      "depends": [
+        "node",
+        "Point text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Point text",
+        "text-anchor"
+      ],
+      "type": "opt",
+      "options": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "depends": [
+        "node",
+        "Point text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Point text",
+        "font-style"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "italic"
+      ],
+      "depends": [
+        "node",
+        "Point text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Point text",
+        "fill"
+      ],
+      "type": "color",
+      "depends": [
+        "node",
+        "Point text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Point text",
+        "fill-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "depends": [
+        "node",
+        "Point text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Point text",
+        "dx"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "node",
+        "Point text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Point text",
+        "dy"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "node",
+        "Point text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Size with connections",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Size with connections",
+        "min-size"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "node",
+        "Size with connections",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Size with connections",
+        "max-size"
+      ],
+      "type": "seq",
+      "min": 30,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "node",
+        "Size with connections",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "node",
+        "Force",
+        "force-strength"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": 0,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "link",
+        "Link style",
+        "link-type"
+      ],
+      "type": "opt",
+      "options": [
+        "arc",
+        "line"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "link",
+        "Link style",
+        "distance"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "link",
+        "Link style",
+        "stroke-type"
+      ],
+      "type": "opt",
+      "options": [
+        "uniform",
+        "source",
+        "target"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "link",
+        "Link style",
+        "stroke"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "link",
+        "Link style",
+        "stroke-width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    }
+  ],
+  "checks": [],
+  "images": [],
+  "agentOnly": [],
+  "known": []
+}

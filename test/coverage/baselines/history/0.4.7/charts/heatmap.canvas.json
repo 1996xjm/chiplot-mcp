@@ -1,0 +1,2321 @@
+{
+  "entry": {
+    "key": "heatmap.canvas",
+    "chartType": "heatmap",
+    "plotType": "heatmap",
+    "name": "Heatmap",
+    "renderer": "canvas",
+    "page": "/canvas/heatmap.html",
+    "agentRegistered": false,
+    "coverageLevel": "sample"
+  },
+  "features": {},
+  "types": [
+    "color block of xAxis",
+    "color block of yAxis"
+  ],
+  "controls": [
+    {
+      "path": [
+        "data",
+        "data file",
+        "select-file"
+      ],
+      "type": "file",
+      "hidden": false
+    },
+    {
+      "path": [
+        "data",
+        "data file",
+        "view"
+      ],
+      "type": "button",
+      "event": "viewMainData",
+      "hidden": false
+    },
+    {
+      "path": [
+        "data",
+        "Restore drawing state",
+        "select-file"
+      ],
+      "type": "button",
+      "event": "importOriginalJsonData",
+      "hidden": false
+    },
+    {
+      "path": [
+        "data",
+        "Example data",
+        "view"
+      ],
+      "type": "button",
+      "event": "viewEexampleData",
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Canvas scale",
+        "unit"
+      ],
+      "type": "opt",
+      "options": [
+        "mm",
+        "px"
+      ],
+      "optionValues": [
+        "mm",
+        "px"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Canvas scale",
+        "width"
+      ],
+      "type": "seq",
+      "min": 100,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Canvas scale",
+        "height"
+      ],
+      "type": "seq",
+      "min": 100,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Margin",
+        "left"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Margin",
+        "right"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Margin",
+        "top"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Margin",
+        "bottom"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Margin",
+        "showMarginBox"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Zooming",
+        "reset"
+      ],
+      "type": "button",
+      "event": "resetZooming",
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Global font style",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Global font style",
+        "font-family"
+      ],
+      "type": "opt",
+      "options": [
+        "Arial",
+        "Calibri",
+        "Times New Roman",
+        "Heiti SC"
+      ],
+      "depends": [
+        "export",
+        "Global font style",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Save figure",
+        "format"
+      ],
+      "type": "opt",
+      "options": [
+        "svg",
+        "pdf",
+        "eps",
+        "png",
+        "transparent png",
+        "jpg"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Save figure",
+        "fileName"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Save figure",
+        "save"
+      ],
+      "type": "button",
+      "event": "export",
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Save drawing state",
+        "save"
+      ],
+      "type": "button",
+      "event": "exportOriginalJsonData",
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Axis",
+        "position-type"
+      ],
+      "type": "opt",
+      "options": [
+        "bottom",
+        "top"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Axis",
+        "offset"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Axis",
+        "scale-type"
+      ],
+      "type": "opt",
+      "options": [
+        "band",
+        "linear"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Text style",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Text style",
+        "rotate"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "xAxis",
+        "Text style",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Text style",
+        "font-size"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "xAxis",
+        "Text style",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Text style",
+        "fill"
+      ],
+      "type": "color",
+      "depends": [
+        "xAxis",
+        "Text style",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Text style",
+        "font-weight"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "bold"
+      ],
+      "depends": [
+        "xAxis",
+        "Text style",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Text style",
+        "text-anchor"
+      ],
+      "type": "opt",
+      "options": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "depends": [
+        "xAxis",
+        "Text style",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Text style",
+        "font-style"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "italic"
+      ],
+      "depends": [
+        "xAxis",
+        "Text style",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Text style",
+        "offset"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "xAxis",
+        "Text style",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Tick",
+        "stroke"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Tick",
+        "stroke-width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Tick",
+        "stroke-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Tick",
+        "tick-length"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Tick",
+        "tick-orientation"
+      ],
+      "type": "opt",
+      "options": [
+        "outside",
+        "inside"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Tick",
+        "tickSizeOuter"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Tick",
+        "tickValues"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Tick",
+        "tickFormat"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Tick",
+        "removePath"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Tick",
+        "removeTick"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Grid",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Grid",
+        "stroke"
+      ],
+      "type": "color",
+      "depends": [
+        "xAxis",
+        "Grid",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Grid",
+        "stroke-width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "xAxis",
+        "Grid",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Grid",
+        "stroke-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "depends": [
+        "xAxis",
+        "Grid",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Label",
+        "text"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Label",
+        "offset"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Label",
+        "font-size"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Label",
+        "fill"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Label",
+        "font-weight"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "bold"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "xAxis",
+        "Label",
+        "font-style"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "italic"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Axis",
+        "position-type"
+      ],
+      "type": "opt",
+      "options": [
+        "left",
+        "right"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Axis",
+        "offset"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Axis",
+        "scale-type"
+      ],
+      "type": "opt",
+      "options": [
+        "linear",
+        "log2",
+        "log10"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Text style",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Text style",
+        "rotate"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "yAxis",
+        "Text style",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Text style",
+        "font-size"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "yAxis",
+        "Text style",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Text style",
+        "fill"
+      ],
+      "type": "color",
+      "depends": [
+        "yAxis",
+        "Text style",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Text style",
+        "font-weight"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "bold"
+      ],
+      "depends": [
+        "yAxis",
+        "Text style",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Text style",
+        "text-anchor"
+      ],
+      "type": "opt",
+      "options": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "depends": [
+        "yAxis",
+        "Text style",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Text style",
+        "font-style"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "italic"
+      ],
+      "depends": [
+        "yAxis",
+        "Text style",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Text style",
+        "offset"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "yAxis",
+        "Text style",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Tick",
+        "stroke"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Tick",
+        "stroke-width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Tick",
+        "stroke-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Tick",
+        "tick-length"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Tick",
+        "tick-orientation"
+      ],
+      "type": "opt",
+      "options": [
+        "outside",
+        "inside"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Tick",
+        "tickSizeOuter"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Tick",
+        "tickValues"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Tick",
+        "tickFormat"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Tick",
+        "removePath"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Tick",
+        "removeTick"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Grid",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Grid",
+        "stroke"
+      ],
+      "type": "color",
+      "depends": [
+        "yAxis",
+        "Grid",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Grid",
+        "stroke-width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "yAxis",
+        "Grid",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Grid",
+        "stroke-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "depends": [
+        "yAxis",
+        "Grid",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Label",
+        "text"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Label",
+        "y"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Label",
+        "font-size"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Label",
+        "fill"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Label",
+        "font-weight"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "bold"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "yAxis",
+        "Label",
+        "font-style"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "italic"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "title",
+        "Title",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "title",
+        "Title text",
+        "text"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "title",
+        "Title text",
+        "font-size"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "title",
+        "Title text",
+        "fill"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "title",
+        "Title text",
+        "font-weight"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "bold"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "title",
+        "Title text",
+        "text-anchor"
+      ],
+      "type": "opt",
+      "options": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "title",
+        "Title text",
+        "font-style"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "italic"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "title",
+        "Title text",
+        "y"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "title",
+        "Background",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "title",
+        "Background",
+        "height"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "title",
+        "Background",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "title",
+        "Background",
+        "fill"
+      ],
+      "type": "color",
+      "depends": [
+        "title",
+        "Background",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "title",
+        "Background",
+        "fill-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "depends": [
+        "title",
+        "Background",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "title",
+        "Background",
+        "stroke"
+      ],
+      "type": "color",
+      "depends": [
+        "title",
+        "Background",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "title",
+        "Background",
+        "stroke-width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "title",
+        "Background",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "title",
+        "Background",
+        "stroke-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "depends": [
+        "title",
+        "Background",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "right title",
+        "Title",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "right title",
+        "Title text",
+        "text"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "right title",
+        "Title text",
+        "font-size"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "right title",
+        "Title text",
+        "fill"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "right title",
+        "Title text",
+        "font-weight"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "bold"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "right title",
+        "Title text",
+        "text-anchor"
+      ],
+      "type": "opt",
+      "options": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "right title",
+        "Title text",
+        "font-style"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "italic"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "right title",
+        "Title text",
+        "x"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "right title",
+        "Background",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "right title",
+        "Background",
+        "width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "right title",
+        "Background",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "right title",
+        "Background",
+        "fill"
+      ],
+      "type": "color",
+      "depends": [
+        "right title",
+        "Background",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "right title",
+        "Background",
+        "fill-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "depends": [
+        "right title",
+        "Background",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "right title",
+        "Background",
+        "stroke"
+      ],
+      "type": "color",
+      "depends": [
+        "right title",
+        "Background",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "right title",
+        "Background",
+        "stroke-width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "right title",
+        "Background",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "right title",
+        "Background",
+        "stroke-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "depends": [
+        "right title",
+        "Background",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "background",
+        "Background",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "background",
+        "Background",
+        "fill"
+      ],
+      "type": "color",
+      "depends": [
+        "background",
+        "Background",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "background",
+        "Background",
+        "fill-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "depends": [
+        "background",
+        "Background",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Color bar",
+        "color"
+      ],
+      "type": "button",
+      "event": "chooseColorBar",
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Color bar",
+        "custom-color"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Color bar",
+        "gradient-type"
+      ],
+      "type": "opt",
+      "options": [
+        "start-end",
+        "start-middle-end"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Color bar",
+        "start"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Color bar",
+        "middle"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Color bar",
+        "end"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Cell style",
+        "Transpose X/Y"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Cell style",
+        "zero-style"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "blank",
+        "only stroke"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Cell style",
+        "fill-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Cell style",
+        "stroke"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Cell style",
+        "stroke-width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Cell style",
+        "stroke-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Cell style",
+        "rx"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Cell style",
+        "ry"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Cell text",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Cell text",
+        "zero-text"
+      ],
+      "type": "check",
+      "depends": [
+        "cell",
+        "Cell text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Cell text",
+        "suffix"
+      ],
+      "type": "text",
+      "depends": [
+        "cell",
+        "Cell text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Cell text",
+        "text-format"
+      ],
+      "type": "text",
+      "depends": [
+        "cell",
+        "Cell text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Cell text",
+        "font-size"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "cell",
+        "Cell text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Cell text",
+        "fill"
+      ],
+      "type": "color",
+      "depends": [
+        "cell",
+        "Cell text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cell",
+        "Cell text",
+        "font-weight"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "bold"
+      ],
+      "depends": [
+        "cell",
+        "Cell text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cluster",
+        "xAxis",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "cluster",
+        "xAxis",
+        "y"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "cluster",
+        "xAxis",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cluster",
+        "xAxis",
+        "tree-height"
+      ],
+      "type": "seq",
+      "min": 10,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "cluster",
+        "xAxis",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cluster",
+        "xAxis",
+        "stroke"
+      ],
+      "type": "color",
+      "depends": [
+        "cluster",
+        "xAxis",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cluster",
+        "xAxis",
+        "stroke-width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "cluster",
+        "xAxis",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cluster",
+        "xAxis",
+        "stroke-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "depends": [
+        "cluster",
+        "xAxis",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cluster",
+        "yAxis",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "cluster",
+        "yAxis",
+        "x"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "cluster",
+        "yAxis",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cluster",
+        "yAxis",
+        "tree-width"
+      ],
+      "type": "seq",
+      "min": 10,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "cluster",
+        "yAxis",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cluster",
+        "yAxis",
+        "stroke"
+      ],
+      "type": "color",
+      "depends": [
+        "cluster",
+        "yAxis",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cluster",
+        "yAxis",
+        "stroke-width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "cluster",
+        "yAxis",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cluster",
+        "yAxis",
+        "stroke-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "depends": [
+        "cluster",
+        "yAxis",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cluster",
+        "Algorithm",
+        "method"
+      ],
+      "type": "opt",
+      "options": [
+        "complete",
+        "single",
+        "average",
+        "weighted",
+        "centroid",
+        "median",
+        "ward"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cluster",
+        "Algorithm",
+        "distance"
+      ],
+      "type": "opt",
+      "options": [
+        "euclidean",
+        "braycurtis",
+        "canberra",
+        "chebyshev",
+        "cityblock",
+        "correlation",
+        "cosine",
+        "dice",
+        "hamming",
+        "jaccard",
+        "jensenshannon",
+        "kulczynski1",
+        "mahalanobis",
+        "matching",
+        "minkowski",
+        "rogerstanimoto",
+        "russellrao",
+        "seuclidean",
+        "sokalmichener",
+        "sokalsneath",
+        "sqeuclidean",
+        "yule"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cluster",
+        "Algorithm",
+        "standardization"
+      ],
+      "type": "opt",
+      "options": [
+        "None",
+        "StandardScaler",
+        "MinMaxScaler",
+        "MaxAbsScaler",
+        "RobustScaler",
+        "PercentScaler"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cluster",
+        "Algorithm",
+        "std-direction"
+      ],
+      "type": "opt",
+      "options": [
+        "column",
+        "row"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "cluster",
+        "Algorithm",
+        "refresh"
+      ],
+      "type": "button",
+      "event": "reDoCluster",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend title",
+        "text"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend title",
+        "font-size"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 0.5,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend title",
+        "fill"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend title",
+        "font-weight"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "bold"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend title",
+        "font-style"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "italic"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend title",
+        "text-anchor"
+      ],
+      "type": "opt",
+      "options": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend title",
+        "x"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend title",
+        "y"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "ColorBar range",
+        "reverse"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "ColorBar range",
+        "max-value"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "ColorBar range",
+        "median-value"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "ColorBar range",
+        "min-value"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "ColorBar style",
+        "direction"
+      ],
+      "type": "opt",
+      "options": [
+        "vertical",
+        "horizontal"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "ColorBar style",
+        "width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "ColorBar style",
+        "height"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "ColorBar style",
+        "stroke"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "ColorBar style",
+        "stroke-width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Tick style",
+        "tick-length"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Tick style",
+        "stroke"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Tick style",
+        "stroke-width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Text style",
+        "position"
+      ],
+      "type": "opt",
+      "options": [
+        "left/bottom",
+        "right/top"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Text style",
+        "reverse"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Text style",
+        "tickValues"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Text style",
+        "tickFormat"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Text style",
+        "font-size"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Text style",
+        "fill"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Text style",
+        "font-weight"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "bold"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Text style",
+        "font-style"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "italic"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Text style",
+        "offset"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    }
+  ],
+  "checks": [],
+  "images": [],
+  "agentOnly": [],
+  "known": []
+}

@@ -1,0 +1,148 @@
+{
+  "source": "0.4.12",
+  "package": "0.4.12",
+  "sdk": {
+    "version": "0.4.12",
+    "instructions": {
+      "bytes": 1539,
+      "tokens": 300
+    },
+    "list": {
+      "bytes": 12953,
+      "tokens": 3058
+    },
+    "discoveryEstimate": {
+      "bytes": 23569,
+      "tokens": 4687
+    },
+    "tools": {
+      "open_canvas": {
+        "bytes": 314,
+        "tokens": 66
+      },
+      "get_canvas": {
+        "bytes": 323,
+        "tokens": 70
+      },
+      "list_chart_types": {
+        "bytes": 314,
+        "tokens": 66
+      },
+      "describe_chart": {
+        "bytes": 232,
+        "tokens": 50
+      },
+      "get_controls": {
+        "bytes": 547,
+        "tokens": 132
+      },
+      "update_controls": {
+        "bytes": 1155,
+        "tokens": 276
+      },
+      "inspect_table": {
+        "bytes": 1602,
+        "tokens": 382
+      },
+      "draw_chart": {
+        "bytes": 3535,
+        "tokens": 855
+      },
+      "manage_layers": {
+        "bytes": 3214,
+        "tokens": 779
+      },
+      "get_preview": {
+        "bytes": 128,
+        "tokens": 27
+      },
+      "restore_revision": {
+        "bytes": 230,
+        "tokens": 48
+      },
+      "create_layout": {
+        "bytes": 203,
+        "tokens": 43
+      },
+      "export_figure": {
+        "bytes": 720,
+        "tokens": 173
+      },
+      "save_json": {
+        "bytes": 411,
+        "tokens": 87
+      }
+    }
+  },
+  "protocol": 3,
+  "schemaVersion": 3,
+  "semanticVersion": 2,
+  "hashes": {
+    "barPlot": "adedcb1bbc7c1d3a",
+    "networkPlot": "986494e4c8f5a9d0"
+  },
+  "tools": [
+    "open_canvas",
+    "get_canvas",
+    "list_chart_types",
+    "describe_chart",
+    "get_controls",
+    "update_controls",
+    "inspect_table",
+    "draw_chart",
+    "manage_layers",
+    "get_preview",
+    "restore_revision",
+    "create_layout",
+    "export_figure",
+    "save_json"
+  ],
+  "schemaDigest": "cada2b59b7326c9a4b8bda745362ebfb98014d9e0999036e74a21cb65ca72a9e",
+  "guides": {
+    "barPlot": {
+      "bytes": 589,
+      "tokens": 142
+    },
+    "networkPlot": {
+      "bytes": 365,
+      "tokens": 94
+    }
+  },
+  "webSample": "0.4.12",
+  "clientSnapshot": {
+    "source": "Codex, parent session before reload",
+    "names": [
+      "create_layout",
+      "describe_chart",
+      "draw_chart",
+      "get_canvas",
+      "get_controls",
+      "get_preview",
+      "inspect_table",
+      "list_chart_types",
+      "manage_layers",
+      "open_canvas",
+      "restore_revision",
+      "save_json",
+      "update_controls"
+    ],
+    "descriptionChars": [
+      6241,
+      6189,
+      7336,
+      6066,
+      6760,
+      6065,
+      7168,
+      5958,
+      7627,
+      6361,
+      6271,
+      6253,
+      7211
+    ]
+  },
+  "missing": [
+    "export_figure"
+  ]
+}

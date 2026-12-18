@@ -1,0 +1,1295 @@
+{
+ "barPlot": {
+  "canvas.unit": [
+   "main.canvas.unit"
+  ],
+  "canvas.width": [
+   "main.canvas.width",
+   "画布宽度",
+   "整张图宽度",
+   "图宽",
+   "figure width"
+  ],
+  "canvas.height": [
+   "main.canvas.height",
+   "画布高度",
+   "整张图高度",
+   "图高",
+   "figure height"
+  ],
+  "canvas.margin.left": [
+   "main.canvas.Margin.left",
+   "左边距",
+   "左侧空白",
+   "左边界留白",
+   "左方留白",
+   "left margin"
+  ],
+  "canvas.margin.right": [
+   "main.canvas.Margin.right",
+   "右边距",
+   "右侧空白",
+   "右边界留白",
+   "右方留白",
+   "right margin"
+  ],
+  "canvas.margin.top": [
+   "main.canvas.Margin.top",
+   "上边距",
+   "上侧空白",
+   "上边界留白",
+   "上方留白",
+   "top margin"
+  ],
+  "canvas.margin.bottom": [
+   "main.canvas.Margin.bottom",
+   "下边距",
+   "下侧空白",
+   "下边界留白",
+   "下方留白",
+   "bottom margin"
+  ],
+  "canvas.margin.showMarginBox": [
+   "main.canvas.Margin.showMarginBox"
+  ],
+  "font.visible": [
+   "main.export.Global_20font_20style.switch",
+   "全局字体开关",
+   "统一字体开关",
+   "开启全局字体",
+   "global font switch"
+  ],
+  "font.family": [
+   "main.export.Global_20font_20style.font-family",
+   "全局字体",
+   "字体",
+   "font family"
+  ],
+  "export.Savefigure.format": [
+   "main.export.Save_20figure.format"
+  ],
+  "export.Savefigure.fileName": [
+   "main.export.Save_20figure.fileName"
+  ],
+  "axis.x.position-type": [
+   "main.xAxis.Axis.position-type"
+  ],
+  "axis.x.offset": [
+   "main.xAxis.Axis.offset"
+  ],
+  "axis.x.scale-type": [
+   "main.xAxis.Axis.scale-type"
+  ],
+  "axis.x.ticks.visible": [
+   "main.xAxis.Text_20style.switch"
+  ],
+  "axis.x.ticks.rotation": [
+   "main.xAxis.Text_20style.rotate",
+   "横坐标标签旋转",
+   "横坐标文字旋转",
+   "横坐标数字旋转",
+   "横坐标刻度旋转",
+   "x轴标签旋转",
+   "x轴文字旋转",
+   "x轴数字旋转",
+   "x轴刻度旋转",
+   "x tick rotation"
+  ],
+  "axis.x.ticks.size": [
+   "main.xAxis.Text_20style.font-size",
+   "横坐标刻度字号",
+   "横坐标文字大小",
+   "横坐标数字大小",
+   "横坐标刻度文字大小",
+   "横坐标数字字号",
+   "横坐标字号",
+   "x轴刻度字号",
+   "x轴文字大小",
+   "x轴数字大小",
+   "x轴刻度文字大小",
+   "x轴数字字号",
+   "x轴字号",
+   "x tick font size"
+  ],
+  "axis.x.ticks.fill": [
+   "main.xAxis.Text_20style.fill",
+   "横坐标刻度颜色",
+   "横坐标数字颜色",
+   "x轴刻度颜色",
+   "x轴数字颜色"
+  ],
+  "axis.x.ticks.weight": [
+   "main.xAxis.Text_20style.font-weight"
+  ],
+  "axis.x.ticks.anchor": [
+   "main.xAxis.Text_20style.text-anchor",
+   "横坐标文字对齐",
+   "横坐标文字居中",
+   "横坐标刻度对齐",
+   "横坐标刻度文字对齐",
+   "x轴文字对齐",
+   "x轴文字居中",
+   "x轴刻度对齐",
+   "x轴刻度文字对齐",
+   "x tick alignment"
+  ],
+  "axis.x.ticks.style": [
+   "main.xAxis.Text_20style.font-style"
+  ],
+  "axis.x.ticks.offset": [
+   "main.xAxis.Text_20style.offset"
+  ],
+  "axis.x.stroke": [
+   "main.xAxis.Tick.stroke"
+  ],
+  "axis.x.strokeWidth": [
+   "main.xAxis.Tick.stroke-width"
+  ],
+  "axis.x.strokeOpacity": [
+   "main.xAxis.Tick.stroke-opacity"
+  ],
+  "axis.x.tick-length": [
+   "main.xAxis.Tick.tick-length"
+  ],
+  "axis.x.tick-orientation": [
+   "main.xAxis.Tick.tick-orientation"
+  ],
+  "axis.x.tickSizeOuter": [
+   "main.xAxis.Tick.tickSizeOuter"
+  ],
+  "axis.x.tickValues": [
+   "main.xAxis.Tick.tickValues"
+  ],
+  "axis.x.tickFormat": [
+   "main.xAxis.Tick.tickFormat"
+  ],
+  "axis.x.removePath": [
+   "main.xAxis.Tick.removePath"
+  ],
+  "axis.x.removeTick": [
+   "main.xAxis.Tick.removeTick"
+  ],
+  "axis.x.min": [
+   "main.xAxis.Tick.min-value",
+   "横坐标最小值",
+   "横坐标下限",
+   "x轴最小值",
+   "x轴下限"
+  ],
+  "axis.x.max": [
+   "main.xAxis.Tick.max-value",
+   "横坐标最大值",
+   "横坐标上限",
+   "x轴最大值",
+   "x轴上限"
+  ],
+  "axis.x.grid.visible": [
+   "main.xAxis.Grid.switch",
+   "横坐标网格线",
+   "x轴网格线",
+   "x axis grid"
+  ],
+  "axis.x.grid.stroke": [
+   "main.xAxis.Grid.stroke"
+  ],
+  "axis.x.grid.strokeWidth": [
+   "main.xAxis.Grid.stroke-width"
+  ],
+  "axis.x.grid.strokeOpacity": [
+   "main.xAxis.Grid.stroke-opacity"
+  ],
+  "axis.x.title.text": [
+   "main.xAxis.Label.text",
+   "横坐标标题",
+   "横坐标标题内容",
+   "x轴标题",
+   "x轴标题内容",
+   "x axis title"
+  ],
+  "axis.x.title.offset": [
+   "main.xAxis.Label.offset"
+  ],
+  "axis.x.title.size": [
+   "main.xAxis.Label.font-size",
+   "横坐标标题字号",
+   "横坐标标题大小",
+   "x轴标题字号",
+   "x轴标题大小",
+   "x axis title size"
+  ],
+  "axis.x.title.fill": [
+   "main.xAxis.Label.fill"
+  ],
+  "axis.x.title.weight": [
+   "main.xAxis.Label.font-weight",
+   "横坐标标题加粗",
+   "横坐标标题粗细",
+   "x轴标题加粗",
+   "x轴标题粗细",
+   "x axis title weight"
+  ],
+  "axis.x.title.style": [
+   "main.xAxis.Label.font-style"
+  ],
+  "axis.y.position-type": [
+   "main.yAxis.Axis.position-type"
+  ],
+  "axis.value.position-type": [
+   "main.yAxis.Axis.position-type"
+  ],
+  "axis.category.position-type": [
+   "main.yAxis.Axis.position-type"
+  ],
+  "axis.y.offset": [
+   "main.yAxis.Axis.offset"
+  ],
+  "axis.value.offset": [
+   "main.yAxis.Axis.offset"
+  ],
+  "axis.category.offset": [
+   "main.yAxis.Axis.offset"
+  ],
+  "axis.y.scale-type": [
+   "main.yAxis.Axis.scale-type"
+  ],
+  "axis.value.scale-type": [
+   "main.yAxis.Axis.scale-type"
+  ],
+  "axis.category.scale-type": [
+   "main.yAxis.Axis.scale-type"
+  ],
+  "axis.y.ticks.visible": [
+   "main.yAxis.Text_20style.switch"
+  ],
+  "axis.value.ticks.visible": [
+   "main.yAxis.Text_20style.switch"
+  ],
+  "axis.category.ticks.visible": [
+   "main.yAxis.Text_20style.switch"
+  ],
+  "axis.y.ticks.rotation": [
+   "main.yAxis.Text_20style.rotate",
+   "纵坐标标签旋转",
+   "纵坐标文字旋转",
+   "纵坐标数字旋转",
+   "纵坐标刻度旋转",
+   "y轴标签旋转",
+   "y轴文字旋转",
+   "y轴数字旋转",
+   "y轴刻度旋转",
+   "y tick rotation"
+  ],
+  "axis.value.ticks.rotation": [
+   "main.yAxis.Text_20style.rotate",
+   "数值轴标签旋转",
+   "数值轴文字旋转",
+   "数值轴数字旋转",
+   "数值轴刻度旋转",
+   "value tick rotation"
+  ],
+  "axis.category.ticks.rotation": [
+   "main.yAxis.Text_20style.rotate",
+   "分类轴标签旋转",
+   "分类轴文字旋转",
+   "分类轴数字旋转",
+   "分类轴刻度旋转",
+   "category tick rotation"
+  ],
+  "axis.y.ticks.size": [
+   "main.yAxis.Text_20style.font-size",
+   "纵坐标刻度字号",
+   "纵坐标文字大小",
+   "纵坐标数字大小",
+   "纵坐标刻度文字大小",
+   "纵坐标数字字号",
+   "纵坐标字号",
+   "y轴刻度字号",
+   "y轴文字大小",
+   "y轴数字大小",
+   "y轴刻度文字大小",
+   "y轴数字字号",
+   "y轴字号",
+   "y tick font size"
+  ],
+  "axis.value.ticks.size": [
+   "main.yAxis.Text_20style.font-size",
+   "数值轴刻度字号",
+   "数值轴文字大小",
+   "数值轴数字大小",
+   "数值轴刻度文字大小",
+   "数值轴数字字号",
+   "数值轴字号",
+   "value tick font size"
+  ],
+  "axis.category.ticks.size": [
+   "main.yAxis.Text_20style.font-size",
+   "分类轴刻度字号",
+   "分类轴文字大小",
+   "分类轴数字大小",
+   "分类轴刻度文字大小",
+   "分类轴数字字号",
+   "分类轴字号",
+   "category tick font size"
+  ],
+  "axis.y.ticks.fill": [
+   "main.yAxis.Text_20style.fill",
+   "纵坐标刻度颜色",
+   "纵坐标数字颜色",
+   "y轴刻度颜色",
+   "y轴数字颜色"
+  ],
+  "axis.value.ticks.fill": [
+   "main.yAxis.Text_20style.fill",
+   "数值轴刻度颜色",
+   "数值轴数字颜色"
+  ],
+  "axis.category.ticks.fill": [
+   "main.yAxis.Text_20style.fill",
+   "分类轴刻度颜色",
+   "分类轴数字颜色"
+  ],
+  "axis.y.ticks.weight": [
+   "main.yAxis.Text_20style.font-weight"
+  ],
+  "axis.value.ticks.weight": [
+   "main.yAxis.Text_20style.font-weight"
+  ],
+  "axis.category.ticks.weight": [
+   "main.yAxis.Text_20style.font-weight"
+  ],
+  "axis.y.ticks.anchor": [
+   "main.yAxis.Text_20style.text-anchor",
+   "纵坐标文字对齐",
+   "纵坐标文字居中",
+   "纵坐标刻度对齐",
+   "纵坐标刻度文字对齐",
+   "y轴文字对齐",
+   "y轴文字居中",
+   "y轴刻度对齐",
+   "y轴刻度文字对齐",
+   "y tick alignment"
+  ],
+  "axis.value.ticks.anchor": [
+   "main.yAxis.Text_20style.text-anchor",
+   "数值轴文字对齐",
+   "数值轴文字居中",
+   "数值轴刻度对齐",
+   "数值轴刻度文字对齐",
+   "value tick alignment"
+  ],
+  "axis.category.ticks.anchor": [
+   "main.yAxis.Text_20style.text-anchor",
+   "分类轴文字对齐",
+   "分类轴文字居中",
+   "分类轴刻度对齐",
+   "分类轴刻度文字对齐",
+   "category tick alignment"
+  ],
+  "axis.y.ticks.style": [
+   "main.yAxis.Text_20style.font-style"
+  ],
+  "axis.value.ticks.style": [
+   "main.yAxis.Text_20style.font-style"
+  ],
+  "axis.category.ticks.style": [
+   "main.yAxis.Text_20style.font-style"
+  ],
+  "axis.y.ticks.offset": [
+   "main.yAxis.Text_20style.offset"
+  ],
+  "axis.value.ticks.offset": [
+   "main.yAxis.Text_20style.offset"
+  ],
+  "axis.category.ticks.offset": [
+   "main.yAxis.Text_20style.offset"
+  ],
+  "axis.y.stroke": [
+   "main.yAxis.Tick.stroke"
+  ],
+  "axis.value.stroke": [
+   "main.yAxis.Tick.stroke"
+  ],
+  "axis.category.stroke": [
+   "main.yAxis.Tick.stroke"
+  ],
+  "axis.y.strokeWidth": [
+   "main.yAxis.Tick.stroke-width"
+  ],
+  "axis.value.strokeWidth": [
+   "main.yAxis.Tick.stroke-width"
+  ],
+  "axis.category.strokeWidth": [
+   "main.yAxis.Tick.stroke-width"
+  ],
+  "axis.y.strokeOpacity": [
+   "main.yAxis.Tick.stroke-opacity"
+  ],
+  "axis.value.strokeOpacity": [
+   "main.yAxis.Tick.stroke-opacity"
+  ],
+  "axis.category.strokeOpacity": [
+   "main.yAxis.Tick.stroke-opacity"
+  ],
+  "axis.y.tick-length": [
+   "main.yAxis.Tick.tick-length"
+  ],
+  "axis.value.tick-length": [
+   "main.yAxis.Tick.tick-length"
+  ],
+  "axis.category.tick-length": [
+   "main.yAxis.Tick.tick-length"
+  ],
+  "axis.y.tick-orientation": [
+   "main.yAxis.Tick.tick-orientation"
+  ],
+  "axis.value.tick-orientation": [
+   "main.yAxis.Tick.tick-orientation"
+  ],
+  "axis.category.tick-orientation": [
+   "main.yAxis.Tick.tick-orientation"
+  ],
+  "axis.y.tickSizeOuter": [
+   "main.yAxis.Tick.tickSizeOuter"
+  ],
+  "axis.value.tickSizeOuter": [
+   "main.yAxis.Tick.tickSizeOuter"
+  ],
+  "axis.category.tickSizeOuter": [
+   "main.yAxis.Tick.tickSizeOuter"
+  ],
+  "axis.y.tickValues": [
+   "main.yAxis.Tick.tickValues"
+  ],
+  "axis.value.tickValues": [
+   "main.yAxis.Tick.tickValues"
+  ],
+  "axis.category.tickValues": [
+   "main.yAxis.Tick.tickValues"
+  ],
+  "axis.y.tickFormat": [
+   "main.yAxis.Tick.tickFormat"
+  ],
+  "axis.value.tickFormat": [
+   "main.yAxis.Tick.tickFormat"
+  ],
+  "axis.category.tickFormat": [
+   "main.yAxis.Tick.tickFormat"
+  ],
+  "axis.y.removePath": [
+   "main.yAxis.Tick.removePath"
+  ],
+  "axis.value.removePath": [
+   "main.yAxis.Tick.removePath"
+  ],
+  "axis.category.removePath": [
+   "main.yAxis.Tick.removePath"
+  ],
+  "axis.y.removeTick": [
+   "main.yAxis.Tick.removeTick"
+  ],
+  "axis.value.removeTick": [
+   "main.yAxis.Tick.removeTick"
+  ],
+  "axis.category.removeTick": [
+   "main.yAxis.Tick.removeTick"
+  ],
+  "axis.y.min": [
+   "main.yAxis.Tick.min-value",
+   "纵坐标最小值",
+   "纵坐标下限",
+   "y轴最小值",
+   "y轴下限"
+  ],
+  "axis.value.min": [
+   "main.yAxis.Tick.min-value",
+   "数值轴最小值",
+   "数值轴下限"
+  ],
+  "axis.category.min": [
+   "main.yAxis.Tick.min-value",
+   "分类轴最小值",
+   "分类轴下限"
+  ],
+  "axis.y.max": [
+   "main.yAxis.Tick.max-value",
+   "纵坐标最大值",
+   "纵坐标上限",
+   "y轴最大值",
+   "y轴上限"
+  ],
+  "axis.value.max": [
+   "main.yAxis.Tick.max-value",
+   "数值轴最大值",
+   "数值轴上限"
+  ],
+  "axis.category.max": [
+   "main.yAxis.Tick.max-value",
+   "分类轴最大值",
+   "分类轴上限"
+  ],
+  "axis.y.grid.visible": [
+   "main.yAxis.Grid.switch",
+   "纵坐标网格线",
+   "y轴网格线",
+   "y axis grid"
+  ],
+  "axis.value.grid.visible": [
+   "main.yAxis.Grid.switch",
+   "数值轴网格线",
+   "value axis grid"
+  ],
+  "axis.category.grid.visible": [
+   "main.yAxis.Grid.switch",
+   "分类轴网格线",
+   "category axis grid"
+  ],
+  "axis.y.grid.stroke": [
+   "main.yAxis.Grid.stroke"
+  ],
+  "axis.value.grid.stroke": [
+   "main.yAxis.Grid.stroke"
+  ],
+  "axis.category.grid.stroke": [
+   "main.yAxis.Grid.stroke"
+  ],
+  "axis.y.grid.strokeWidth": [
+   "main.yAxis.Grid.stroke-width"
+  ],
+  "axis.value.grid.strokeWidth": [
+   "main.yAxis.Grid.stroke-width"
+  ],
+  "axis.category.grid.strokeWidth": [
+   "main.yAxis.Grid.stroke-width"
+  ],
+  "axis.y.grid.strokeOpacity": [
+   "main.yAxis.Grid.stroke-opacity"
+  ],
+  "axis.value.grid.strokeOpacity": [
+   "main.yAxis.Grid.stroke-opacity"
+  ],
+  "axis.category.grid.strokeOpacity": [
+   "main.yAxis.Grid.stroke-opacity"
+  ],
+  "axis.y.title.text": [
+   "main.yAxis.Label.text",
+   "纵坐标标题",
+   "纵坐标标题内容",
+   "y轴标题",
+   "y轴标题内容",
+   "y axis title"
+  ],
+  "axis.value.title.text": [
+   "main.yAxis.Label.text",
+   "数值轴标题",
+   "数值轴标题内容",
+   "value axis title"
+  ],
+  "axis.category.title.text": [
+   "main.yAxis.Label.text",
+   "分类轴标题",
+   "分类轴标题内容",
+   "category axis title"
+  ],
+  "axis.y.title.y": [
+   "main.yAxis.Label.y"
+  ],
+  "axis.y.title.size": [
+   "main.yAxis.Label.font-size",
+   "纵坐标标题字号",
+   "纵坐标标题大小",
+   "y轴标题字号",
+   "y轴标题大小",
+   "y axis title size"
+  ],
+  "axis.value.title.size": [
+   "main.yAxis.Label.font-size",
+   "数值轴标题字号",
+   "数值轴标题大小",
+   "value axis title size"
+  ],
+  "axis.category.title.size": [
+   "main.yAxis.Label.font-size",
+   "分类轴标题字号",
+   "分类轴标题大小",
+   "category axis title size"
+  ],
+  "axis.y.title.fill": [
+   "main.yAxis.Label.fill"
+  ],
+  "axis.value.title.fill": [
+   "main.yAxis.Label.fill"
+  ],
+  "axis.category.title.fill": [
+   "main.yAxis.Label.fill"
+  ],
+  "axis.y.title.weight": [
+   "main.yAxis.Label.font-weight",
+   "纵坐标标题加粗",
+   "纵坐标标题粗细",
+   "y轴标题加粗",
+   "y轴标题粗细",
+   "y axis title weight"
+  ],
+  "axis.value.title.weight": [
+   "main.yAxis.Label.font-weight",
+   "数值轴标题加粗",
+   "数值轴标题粗细",
+   "value axis title weight"
+  ],
+  "axis.category.title.weight": [
+   "main.yAxis.Label.font-weight",
+   "分类轴标题加粗",
+   "分类轴标题粗细",
+   "category axis title weight"
+  ],
+  "axis.y.title.style": [
+   "main.yAxis.Label.font-style"
+  ],
+  "axis.value.title.style": [
+   "main.yAxis.Label.font-style"
+  ],
+  "axis.category.title.style": [
+   "main.yAxis.Label.font-style"
+  ],
+  "axis.y.break.visible": [
+   "main.yAxis.Axis_20break.switch",
+   "断轴",
+   "坐标轴截断",
+   "轴中断",
+   "截断坐标轴",
+   "axis break",
+   "broken axis"
+  ],
+  "yAxis.Axisbreak.start": [
+   "main.yAxis.Axis_20break.start"
+  ],
+  "yAxis.Axisbreak.end": [
+   "main.yAxis.Axis_20break.end"
+  ],
+  "yAxis.Axisbreak.gap": [
+   "main.yAxis.Axis_20break.gap"
+  ],
+  "yAxis.Axisbreak.intervals": [
+   "main.yAxis.Axis_20break.intervals"
+  ],
+  "yAxis.Axisbreak.weights": [
+   "main.yAxis.Axis_20break.weights"
+  ],
+  "title.visible": [
+   "main.title.Title.switch"
+  ],
+  "title.text": [
+   "main.title.Title_20text.text",
+   "主标题内容",
+   "标题内容",
+   "title text"
+  ],
+  "title.size": [
+   "main.title.Title_20text.font-size",
+   "标题字号",
+   "主标题字号",
+   "title font size"
+  ],
+  "title.fill": [
+   "main.title.Title_20text.fill",
+   "标题颜色",
+   "标题文字颜色",
+   "主标题颜色",
+   "title color"
+  ],
+  "title.weight": [
+   "main.title.Title_20text.font-weight",
+   "标题加粗",
+   "标题粗细",
+   "主标题字重",
+   "title weight"
+  ],
+  "title.anchor": [
+   "main.title.Title_20text.text-anchor",
+   "主标题对齐",
+   "标题对齐",
+   "标题对齐方式",
+   "title alignment"
+  ],
+  "title.style": [
+   "main.title.Title_20text.font-style"
+  ],
+  "title.y": [
+   "main.title.Title_20text.y"
+  ],
+  "title.Background.visible": [
+   "main.title.Background.switch"
+  ],
+  "title.Background.height": [
+   "main.title.Background.height"
+  ],
+  "title.Background.fill": [
+   "main.title.Background.fill"
+  ],
+  "title.Background.opacity": [
+   "main.title.Background.fill-opacity"
+  ],
+  "title.Background.stroke": [
+   "main.title.Background.stroke"
+  ],
+  "title.Background.strokeWidth": [
+   "main.title.Background.stroke-width"
+  ],
+  "title.Background.strokeOpacity": [
+   "main.title.Background.stroke-opacity"
+  ],
+  "rightTitle.visible": [
+   "main.right_20title.Title.switch"
+  ],
+  "rightTitle.text": [
+   "main.right_20title.Title_20text.text"
+  ],
+  "rightTitle.size": [
+   "main.right_20title.Title_20text.font-size"
+  ],
+  "rightTitle.fill": [
+   "main.right_20title.Title_20text.fill"
+  ],
+  "rightTitle.weight": [
+   "main.right_20title.Title_20text.font-weight"
+  ],
+  "rightTitle.anchor": [
+   "main.right_20title.Title_20text.text-anchor"
+  ],
+  "rightTitle.style": [
+   "main.right_20title.Title_20text.font-style"
+  ],
+  "rightTitle.x": [
+   "main.right_20title.Title_20text.x"
+  ],
+  "righttitle.Background.visible": [
+   "main.right_20title.Background.switch"
+  ],
+  "righttitle.Background.width": [
+   "main.right_20title.Background.width"
+  ],
+  "righttitle.Background.fill": [
+   "main.right_20title.Background.fill"
+  ],
+  "righttitle.Background.opacity": [
+   "main.right_20title.Background.fill-opacity"
+  ],
+  "righttitle.Background.stroke": [
+   "main.right_20title.Background.stroke"
+  ],
+  "righttitle.Background.strokeWidth": [
+   "main.right_20title.Background.stroke-width"
+  ],
+  "righttitle.Background.strokeOpacity": [
+   "main.right_20title.Background.stroke-opacity"
+  ],
+  "background.Background.visible": [
+   "main.background.Background.switch"
+  ],
+  "background.Background.fill": [
+   "main.background.Background.fill",
+   "背景颜色",
+   "背景色",
+   "画布背景颜色",
+   "background color"
+  ],
+  "background.Background.opacity": [
+   "main.background.Background.fill-opacity"
+  ],
+  "bar.orientation": [
+   "main.bar.orientation",
+   "柱子方向",
+   "横向",
+   "竖向",
+   "横着显示",
+   "水平",
+   "orientation",
+   "horizontal"
+  ],
+  "bar.gap": [
+   "main.bar.Bar_20style.padding",
+   "柱间距",
+   "柱子间距",
+   "bar gap"
+  ],
+  "bar.opacity": [
+   "main.bar.Bar_20style.fill-opacity",
+   "柱子透明度",
+   "柱子填充透明度",
+   "柱状图透明度",
+   "bar opacity"
+  ],
+  "bar.stroke": [
+   "main.bar.Bar_20style.stroke",
+   "柱子边框颜色",
+   "柱子边框",
+   "柱子描边",
+   "bar border",
+   "bar stroke"
+  ],
+  "bar.strokeWidth": [
+   "main.bar.Bar_20style.stroke-width",
+   "柱子边框宽度",
+   "边框粗细",
+   "柱子描边宽度",
+   "bar border width"
+  ],
+  "bar.strokeOpacity": [
+   "main.bar.Bar_20style.stroke-opacity"
+  ],
+  "bar.rx": [
+   "main.bar.Bar_20style.rx",
+   "柱子水平圆角",
+   "水平圆角半径",
+   "bar horizontal corner radius"
+  ],
+  "bar.ry": [
+   "main.bar.Bar_20style.ry"
+  ],
+  "bar.pure": [
+   "main.bar.Pure_20color.switch",
+   "纯色开关",
+   "柱子纯色",
+   "统一柱色",
+   "solid bars"
+  ],
+  "bar.fill": [
+   "main.bar.fill",
+   "柱子颜色",
+   "柱子填充",
+   "柱状图颜色",
+   "柱子填充色",
+   "bar color",
+   "bar fill"
+  ],
+  "bar.Colorset.color": [
+   "main.bar.Color_20set.color"
+  ],
+  "bar.Barcolor.visible": [
+   "main.bar.Bar_20color.switch"
+  ],
+  "bar.Barcolor.colorByKey": [
+   "main.bar.Bar_20color.{category}"
+  ],
+  "bar.labels.visible": [
+   "main.bar.Bar_20text.switch",
+   "显示数值",
+   "柱顶数字",
+   "柱子上的数字",
+   "柱顶数值标签",
+   "data labels",
+   "value labels",
+   "labels.visible"
+  ],
+  "bar.labels.size": [
+   "main.bar.Bar_20text.font-size",
+   "柱顶数字字号",
+   "数值标签字号",
+   "bar label font size"
+  ],
+  "bar.labels.fill": [
+   "main.bar.Bar_20text.fill",
+   "柱子上的数字颜色",
+   "柱顶数字颜色",
+   "数值标签颜色",
+   "bar label color"
+  ],
+  "bar.labels.weight": [
+   "main.bar.Bar_20text.font-weight"
+  ],
+  "bar.labels.style": [
+   "main.bar.Bar_20text.font-style"
+  ],
+  "bar.labels.x": [
+   "main.bar.Bar_20text.x"
+  ],
+  "bar.labels.y": [
+   "main.bar.Bar_20text.y"
+  ],
+  "bar.labels.value-format": [
+   "main.bar.Bar_20text.value-format"
+  ],
+  "bar.Patterntype.pattern": [
+   "main.bar.Pattern_20type.pattern"
+  ],
+  "bar.Patternstyle.spacing": [
+   "main.bar.Pattern_20style.spacing"
+  ],
+  "bar.Patternstyle.stroke": [
+   "main.bar.Pattern_20style.stroke"
+  ],
+  "bar.Patternstyle.fill": [
+   "main.bar.Pattern_20style.fill"
+  ],
+  "bar.Patternstyle.strokeWidth": [
+   "main.bar.Pattern_20style.stroke-width"
+  ],
+  "bar.Patternstyle.strokeOpacity": [
+   "main.bar.Pattern_20style.stroke-opacity"
+  ],
+  "color.Colorcategory.color": [
+   "layer.categoryColorBlock.color.Color_20category.color"
+  ],
+  "color.Customcolor.visible": [
+   "layer.categoryColorBlock.color.Custom_20color.switch"
+  ],
+  "color.Customcolor.colorByKey": [
+   "layer.categoryColorBlock.color.Custom_20color.{category}"
+  ],
+  "color.Colorgradient.visible": [
+   "layer.categoryColorBlock.color.Color_20gradient.switch"
+  ],
+  "color.Colorgradient.reverse": [
+   "layer.categoryColorBlock.color.Color_20gradient.reverse"
+  ],
+  "block.block.position": [
+   "layer.categoryColorBlock.block.block.position"
+  ],
+  "block.block.y": [
+   "layer.categoryColorBlock.block.block.y"
+  ],
+  "block.block.height": [
+   "layer.categoryColorBlock.block.block.height"
+  ],
+  "block.block.padding": [
+   "layer.categoryColorBlock.block.block.padding"
+  ],
+  "block.block.opacity": [
+   "layer.categoryColorBlock.block.block.fill-opacity"
+  ],
+  "block.block.stroke": [
+   "layer.categoryColorBlock.block.block.stroke"
+  ],
+  "block.block.stroke-type": [
+   "layer.categoryColorBlock.block.block.stroke-type"
+  ],
+  "block.block.strokeWidth": [
+   "layer.categoryColorBlock.block.block.stroke-width"
+  ],
+  "block.block.rx": [
+   "layer.categoryColorBlock.block.block.rx"
+  ],
+  "block.block.ry": [
+   "layer.categoryColorBlock.block.block.ry"
+  ],
+  "layer.labels.visible": [
+   "layer.categoryColorBlock.block.text.switch",
+   "显示组名",
+   "显示分组名称",
+   "分组名字",
+   "组名显示",
+   "group labels"
+  ],
+  "layer.labels.size": [
+   "layer.categoryColorBlock.block.text.font-size",
+   "组名字号",
+   "分组名称字号",
+   "group label size"
+  ],
+  "layer.labels.fill": [
+   "layer.categoryColorBlock.block.text.fill"
+  ],
+  "layer.labels.fill-as-block": [
+   "layer.categoryColorBlock.block.text.fill-as-block"
+  ],
+  "layer.labels.weight": [
+   "layer.categoryColorBlock.block.text.font-weight"
+  ],
+  "layer.labels.anchor": [
+   "layer.categoryColorBlock.block.text.text-anchor"
+  ],
+  "layer.labels.style": [
+   "layer.categoryColorBlock.block.text.font-style"
+  ],
+  "layer.labels.rotation": [
+   "layer.categoryColorBlock.block.text.rotate"
+  ],
+  "layer.labels.y": [
+   "layer.categoryColorBlock.block.text.y"
+  ],
+  "layer.legend.visible": [
+   "layer.categoryColorBlock.legend.Legend.switch",
+   "图例显示",
+   "图例开关",
+   "legend.visible"
+  ],
+  "layer.legend.title.text": [
+   "layer.categoryColorBlock.legend.Legend_20title.text"
+  ],
+  "layer.legend.title.size": [
+   "layer.categoryColorBlock.legend.Legend_20title.font-size",
+   "图例标题大小",
+   "图例标题字号",
+   "legend title font size"
+  ],
+  "layer.legend.title.fill": [
+   "layer.categoryColorBlock.legend.Legend_20title.fill"
+  ],
+  "layer.legend.title.weight": [
+   "layer.categoryColorBlock.legend.Legend_20title.font-weight",
+   "图例标题加粗",
+   "图例标题粗细",
+   "图例标题字重",
+   "legend title weight"
+  ],
+  "layer.legend.title.anchor": [
+   "layer.categoryColorBlock.legend.Legend_20title.text-anchor"
+  ],
+  "layer.legend.title.style": [
+   "layer.categoryColorBlock.legend.Legend_20title.font-style"
+  ],
+  "layer.legend.title.x": [
+   "layer.categoryColorBlock.legend.Legend_20title.x"
+  ],
+  "layer.legend.title.y": [
+   "layer.categoryColorBlock.legend.Legend_20title.y"
+  ],
+  "legend.Square.spacing": [
+   "layer.categoryColorBlock.legend.Square.spacing"
+  ],
+  "legend.Square.size": [
+   "layer.categoryColorBlock.legend.Square.size"
+  ],
+  "legend.Square.opacity": [
+   "layer.categoryColorBlock.legend.Square.fill-opacity"
+  ],
+  "legend.Square.stroke": [
+   "layer.categoryColorBlock.legend.Square.stroke"
+  ],
+  "legend.Square.strokeWidth": [
+   "layer.categoryColorBlock.legend.Square.stroke-width"
+  ],
+  "legend.Square.strokeOpacity": [
+   "layer.categoryColorBlock.legend.Square.stroke-opacity"
+  ],
+  "legend.Square.rx": [
+   "layer.categoryColorBlock.legend.Square.rx"
+  ],
+  "legend.Square.ry": [
+   "layer.categoryColorBlock.legend.Square.ry"
+  ],
+  "layer.legend.items.size": [
+   "layer.categoryColorBlock.legend.Text_20style.font-size",
+   "图例条目字号",
+   "图例字号",
+   "legend.items.size",
+   "legend font size"
+  ],
+  "layer.legend.items.fill": [
+   "layer.categoryColorBlock.legend.Text_20style.fill"
+  ],
+  "layer.legend.items.weight": [
+   "layer.categoryColorBlock.legend.Text_20style.font-weight",
+   "图例条目加粗",
+   "图例里的字加粗",
+   "图例条目粗细",
+   "legend item weight"
+  ],
+  "layer.legend.items.anchor": [
+   "layer.categoryColorBlock.legend.Text_20style.text-anchor"
+  ],
+  "layer.legend.items.style": [
+   "layer.categoryColorBlock.legend.Text_20style.font-style"
+  ],
+  "layer.legend.items.x": [
+   "layer.categoryColorBlock.legend.Text_20style.x"
+  ],
+  "legend.Layout.columns": [
+   "layer.categoryColorBlock.legend.Layout.columns"
+  ],
+  "legend.Layout.spacing": [
+   "layer.categoryColorBlock.legend.Layout.spacing"
+  ],
+  "legend.Layout.reverseOrder": [
+   "layer.categoryColorBlock.legend.Layout.reverseOrder"
+  ],
+  "legend.Position.x": [
+   "layer.categoryColorBlock.legend.Position.x"
+  ],
+  "legend.Position.y": [
+   "layer.categoryColorBlock.legend.Position.y"
+  ],
+  "block.block.x": [
+   "layer.categoryColorBlock.block.block.x"
+  ],
+  "block.block.width": [
+   "layer.categoryColorBlock.block.block.width"
+  ],
+  "layer.labels.x": [
+   "layer.categoryColorBlock.block.text.x"
+  ]
+ },
+ "networkPlot": {
+  "canvas.unit": [
+   "main.canvas.unit"
+  ],
+  "canvas.width": [
+   "main.canvas.width",
+   "画布宽度",
+   "整张图宽度",
+   "图宽",
+   "figure width"
+  ],
+  "canvas.height": [
+   "main.canvas.height",
+   "画布高度",
+   "整张图高度",
+   "图高",
+   "figure height"
+  ],
+  "canvas.margin.left": [
+   "main.canvas.Margin.left",
+   "左边距",
+   "左侧空白",
+   "左边界留白",
+   "左方留白",
+   "left margin"
+  ],
+  "canvas.margin.right": [
+   "main.canvas.Margin.right",
+   "右边距",
+   "右侧空白",
+   "右边界留白",
+   "右方留白",
+   "right margin"
+  ],
+  "canvas.margin.top": [
+   "main.canvas.Margin.top",
+   "上边距",
+   "上侧空白",
+   "上边界留白",
+   "上方留白",
+   "top margin"
+  ],
+  "canvas.margin.bottom": [
+   "main.canvas.Margin.bottom",
+   "下边距",
+   "下侧空白",
+   "下边界留白",
+   "下方留白",
+   "bottom margin"
+  ],
+  "canvas.margin.showMarginBox": [
+   "main.canvas.Margin.showMarginBox"
+  ],
+  "font.visible": [
+   "main.export.Global_20font_20style.switch",
+   "全局字体开关",
+   "统一字体开关",
+   "开启全局字体",
+   "global font switch"
+  ],
+  "font.family": [
+   "main.export.Global_20font_20style.font-family",
+   "全局字体",
+   "字体",
+   "font family"
+  ],
+  "export.Savefigure.format": [
+   "main.export.Save_20figure.format"
+  ],
+  "export.Savefigure.fileName": [
+   "main.export.Save_20figure.fileName"
+  ],
+  "node.type": [
+   "main.node.Point_20style.type"
+  ],
+  "node.fill": [
+   "main.node.Point_20style.fill",
+   "节点颜色",
+   "节点填充",
+   "node color"
+  ],
+  "node.stroke": [
+   "main.node.Point_20style.stroke",
+   "节点轮廓",
+   "节点描边",
+   "节点边框",
+   "node border"
+  ],
+  "node.strokeWidth": [
+   "main.node.Point_20style.stroke-width",
+   "节点边框宽度",
+   "节点描边粗细",
+   "节点描边宽度",
+   "node border width"
+  ],
+  "node.opacity": [
+   "main.node.Point_20style.fill-opacity"
+  ],
+  "node.size": [
+   "main.node.Point_20style.size",
+   "节点大小",
+   "节点尺寸",
+   "node size"
+  ],
+  "node.labels.visible": [
+   "main.node.Point_20text.switch",
+   "显示节点标签",
+   "节点名称",
+   "node labels"
+  ],
+  "node.labels.size": [
+   "main.node.Point_20text.font-size",
+   "节点名字大小",
+   "节点标签字号",
+   "node label size"
+  ],
+  "node.labels.weight": [
+   "main.node.Point_20text.font-weight"
+  ],
+  "node.labels.anchor": [
+   "main.node.Point_20text.text-anchor"
+  ],
+  "node.labels.style": [
+   "main.node.Point_20text.font-style"
+  ],
+  "node.labels.fill": [
+   "main.node.Point_20text.fill"
+  ],
+  "node.labels.opacity": [
+   "main.node.Point_20text.fill-opacity"
+  ],
+  "node.labels.dx": [
+   "main.node.Point_20text.dx"
+  ],
+  "node.labels.dy": [
+   "main.node.Point_20text.dy"
+  ],
+  "node.Sizewithconnections.visible": [
+   "main.node.Size_20with_20connections.switch"
+  ],
+  "node.Sizewithconnections.min-size": [
+   "main.node.Size_20with_20connections.min-size"
+  ],
+  "node.Sizewithconnections.max-size": [
+   "main.node.Size_20with_20connections.max-size"
+  ],
+  "node.Force.force-strength": [
+   "main.node.Force.force-strength"
+  ],
+  "edge.link-type": [
+   "main.link.Link_20style.link-type"
+  ],
+  "edge.distance": [
+   "main.link.Link_20style.distance"
+  ],
+  "edge.stroke-type": [
+   "main.link.Link_20style.stroke-type"
+  ],
+  "edge.color": [
+   "main.link.Link_20style.stroke",
+   "连线颜色",
+   "边颜色",
+   "edge stroke",
+   "link color"
+  ],
+  "edge.width": [
+   "main.link.Link_20style.stroke-width",
+   "连线宽度",
+   "边宽",
+   "连线粗细",
+   "link width"
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+  "barPlot": [
+    "横向柱状图",
+    "普通柱形图",
+    "horizontal bar chart",
+    "竖向柱状图",
+    "纵向柱状图",
+    "垂直柱形图",
+    "vertical bar chart",
+    "横向的柱形图",
+    "横着显示的柱状图"
+  ],
+  "networkPlot": [
+    "网络关系图",
+    "关系网络图",
+    "网络关系",
+    "network diagram",
+    "关系网络",
+    "节点边图"
+  ],
+  "groupBarPlot": [
+    "分组柱状图",
+    "分组柱形图",
+    "grouped bar chart",
+    "分组柱图",
+    "分组的柱图",
+    "并列柱图",
+    "分组条形图",
+    "grouped bars"
+  ],
+  "stackedBarPlot": [
+    "堆叠柱状图",
+    "堆积柱状图",
+    "stacked bar chart",
+    "堆积的条形图"
+  ],
+  "groupErrorBarPlot": [
+    "分组误差柱状图",
+    "带误差棒的分组柱状图",
+    "分组误差棒柱状图",
+    "grouped bars with error bars"
+  ],
+  "errorBarPlot": [
+    "带误差棒柱状图",
+    "误差棒柱状图",
+    "柱状图带误差棒"
+  ],
+  "piePlot": [
+    "饼图",
+    "饼状图",
+    "pie chart",
+    "扇形统计图"
+  ],
+  "heatmap": [
+    "热图",
+    "热力图",
+    "heat map",
+    "矩阵热图"
+  ]
+}

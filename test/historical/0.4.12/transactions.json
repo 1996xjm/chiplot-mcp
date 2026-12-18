@@ -1,0 +1,236 @@
+{
+  "bindings": {
+    "get_controls": 149,
+    "manage_layers": 53
+  },
+  "cases": [
+    {
+      "name": "ambiguity",
+      "tokens": 123,
+      "revision": 10
+    },
+    {
+      "name": "joint search",
+      "tokens": 78,
+      "revision": 10
+    },
+    {
+      "rejected": "TARGET_SCOPE_REQUIRED",
+      "revision": 10
+    },
+    {
+      "rejected": "TARGET_SCOPE_CONFLICT",
+      "revision": 10
+    },
+    {
+      "rejected": "TARGET_COUNT_MISMATCH",
+      "revision": 10
+    },
+    {
+      "rejected": "LAYOUT_INTENT_REQUIRED",
+      "revision": 10
+    },
+    {
+      "name": "update_controls",
+      "ids": [
+        "layer.legend.items.size"
+      ],
+      "revision": 11,
+      "tokens": 73
+    },
+    {
+      "rejected": "CLARIFICATION_EXPIRED",
+      "revision": 11
+    },
+    {
+      "name": "update_controls",
+      "ids": [
+        "layer.legend.items.size"
+      ],
+      "revision": 13,
+      "tokens": 91
+    },
+    {
+      "name": "update_controls",
+      "ids": [
+        "layer.legend.items.size"
+      ],
+      "revision": 14,
+      "tokens": 68
+    },
+    {
+      "name": "update_controls",
+      "ids": [
+        "柱子颜色",
+        "bar.orientation",
+        "layer.labels.visible",
+        "layer.labels.size"
+      ],
+      "revision": 16,
+      "tokens": 65
+    },
+    {
+      "rejected": "REVISION_CONFLICT",
+      "revision": 16
+    },
+    {
+      "rejected": "VALIDATION_ERROR",
+      "revision": 16
+    },
+    {
+      "rejected": "VALIDATION_ERROR",
+      "revision": 16
+    },
+    {
+      "rejected": "LAYER_CONTROL_ERROR",
+      "revision": 16
+    },
+    {
+      "name": "update_controls",
+      "ids": [
+        "layer.labels.size"
+      ],
+      "revision": 17,
+      "tokens": 69
+    },
+    {
+      "name": "update_controls",
+      "ids": [
+        "last"
+      ],
+      "revision": 18,
+      "tokens": 70
+    },
+    {
+      "name": "update_controls",
+      "ids": [
+        "axis.y.ticks.size"
+      ],
+      "revision": 19,
+      "tokens": 43
+    },
+    {
+      "name": "update_controls",
+      "ids": [
+        "last"
+      ],
+      "revision": 20,
+      "tokens": 63
+    },
+    {
+      "rejected": "VALIDATION_ERROR",
+      "revision": 20
+    },
+    {
+      "name": "update_controls",
+      "ids": [
+        "last"
+      ],
+      "revision": 21,
+      "tokens": 67
+    },
+    {
+      "rejected": "TARGET_SCOPE_CONFLICT",
+      "revision": 22
+    },
+    {
+      "name": "draw_chart",
+      "ids": [
+        "bar.fill",
+        "layer.labels.visible"
+      ],
+      "revision": 23,
+      "tokens": 111
+    },
+    {
+      "name": "update_controls",
+      "ids": [
+        "axis.value.max"
+      ],
+      "revision": 24,
+      "tokens": 42
+    },
+    {
+      "rejected": "DATA_STYLE_CONFLICT",
+      "revision": 24
+    },
+    {
+      "name": "draw_chart",
+      "ids": [
+        "axis.value.max",
+        "layer.labels.size"
+      ],
+      "revision": 25,
+      "tokens": 136
+    },
+    {
+      "name": "update_controls",
+      "ids": [
+        "axis.value.ticks.rotation",
+        "bar.orientation"
+      ],
+      "revision": 26,
+      "tokens": 44
+    },
+    {
+      "rejected": "TARGET_NOT_FOUND",
+      "revision": 27
+    },
+    {
+      "name": "restore_revision",
+      "revision": 28,
+      "ids": [
+        "stable layer identity"
+      ]
+    },
+    {
+      "name": "update_controls",
+      "rejected": "TARGET_AMBIGUOUS",
+      "revision": 29
+    },
+    {
+      "name": "update_controls",
+      "rejected": "EDIT_SCOPE_CONFLICT",
+      "revision": 29
+    },
+    {
+      "name": "update_controls",
+      "rejected": "TARGET_COUNT_MISMATCH",
+      "revision": 29
+    },
+    {
+      "name": "manage_layers",
+      "rejected": "TARGET_SCOPE_REQUIRED",
+      "revision": 29
+    },
+    {
+      "name": "manage_layers",
+      "rejected": "EDIT_SCOPE_CONFLICT",
+      "revision": 29
+    },
+    {
+      "name": "draw_chart",
+      "rejected": "TARGET_SCOPE_REQUIRED",
+      "revision": 29
+    },
+    {
+      "name": "update_controls",
+      "rejected": "TARGET_SCOPE_REQUIRED",
+      "revision": 29
+    },
+    {
+      "name": "update_controls",
+      "rejected": "VALIDATION_ERROR",
+      "revision": 29
+    },
+    {
+      "name": "three layers / native order / historical identity / SVG, JSON and file unchanged on refusal",
+      "revision": 35
+    }
+  ],
+  "files": [
+    "svg",
+    "transparent_png"
+  ],
+  "status": "passed"
+}

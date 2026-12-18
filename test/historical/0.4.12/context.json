@@ -1,0 +1,602 @@
+[
+  {
+    "id": "B161",
+    "category": "reordered",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除第一条后，修改第二条色带 字号改为 7 pt",
+    "property": "layer.labels.size",
+    "expected": "3",
+    "actual": "3"
+  },
+  {
+    "id": "B162",
+    "category": "reordered",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除第一条后，修改第二条色带 文字改为蓝色",
+    "property": "layer.labels.fill",
+    "expected": "3",
+    "actual": "3"
+  },
+  {
+    "id": "B163",
+    "category": "reordered",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除第一条后，修改第二条色带 把字加粗",
+    "property": "layer.labels.weight",
+    "expected": "3",
+    "actual": "3"
+  },
+  {
+    "id": "B164",
+    "category": "reordered",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除第一条后，修改第二条色带 文字用斜体",
+    "property": "layer.labels.style",
+    "expected": "3",
+    "actual": "3"
+  },
+  {
+    "id": "B165",
+    "category": "reordered",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除第一条后，修改第二条色带 文字居中",
+    "property": "layer.labels.anchor",
+    "expected": "3",
+    "actual": "3"
+  },
+  {
+    "id": "B166",
+    "category": "reordered",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除第一条后，修改第二条色带 字号增加 1 pt",
+    "property": "layer.labels.size",
+    "expected": "3",
+    "actual": "3"
+  },
+  {
+    "id": "B167",
+    "category": "reordered",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除第一条后，修改第二条色带 文字用深蓝色",
+    "property": "layer.labels.fill",
+    "expected": "3",
+    "actual": "3"
+  },
+  {
+    "id": "B168",
+    "category": "reordered",
+    "language": "en",
+    "split": "development",
+    "instruction": "after deletion, second band — make text a bit smaller",
+    "property": "layer.labels.size",
+    "expected": "3",
+    "actual": "3"
+  },
+  {
+    "id": "B169",
+    "category": "reordered",
+    "language": "en",
+    "split": "development",
+    "instruction": "after deletion, second band — make text a little bigger",
+    "property": "layer.labels.size",
+    "expected": "3",
+    "actual": "3"
+  },
+  {
+    "id": "B170",
+    "category": "reordered",
+    "language": "mixed",
+    "split": "development",
+    "instruction": "删除后第二条 band 文字改成灰色",
+    "property": "layer.labels.fill",
+    "expected": "3",
+    "actual": "3"
+  },
+  {
+    "id": "B211",
+    "category": "context",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刚才那条色带 字号改为 7 pt",
+    "property": "layer.labels.size",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B212",
+    "category": "context",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刚才那条色带 文字改为蓝色",
+    "property": "layer.labels.fill",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B213",
+    "category": "context",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刚才那条色带 把字加粗",
+    "property": "layer.labels.weight",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B214",
+    "category": "context",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刚才那条色带 文字用斜体",
+    "property": "layer.labels.style",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B215",
+    "category": "context",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刚才那条色带 文字居中",
+    "property": "layer.labels.anchor",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B216",
+    "category": "context",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刚才那条色带 字号增加 1 pt",
+    "property": "layer.labels.size",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B217",
+    "category": "context",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刚才那条色带 文字用深蓝色",
+    "property": "layer.labels.fill",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B218",
+    "category": "context",
+    "language": "en",
+    "split": "development",
+    "instruction": "previous one — make text a bit smaller",
+    "property": "layer.labels.size",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B219",
+    "category": "context",
+    "language": "en",
+    "split": "development",
+    "instruction": "previous one — make text a little bigger",
+    "property": "layer.labels.size",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B220",
+    "category": "context",
+    "language": "mixed",
+    "split": "development",
+    "instruction": "刚才那个 band 文字改成灰色",
+    "property": "layer.labels.fill",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B221",
+    "category": "context",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刚才那两条色带 字号改为 7 pt",
+    "property": "layer.labels.size",
+    "expected": "12",
+    "actual": "12"
+  },
+  {
+    "id": "B222",
+    "category": "context",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刚才那两条色带 文字改为蓝色",
+    "property": "layer.labels.fill",
+    "expected": "12",
+    "actual": "12"
+  },
+  {
+    "id": "B223",
+    "category": "context",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刚才那两条色带 把字加粗",
+    "property": "layer.labels.weight",
+    "expected": "12",
+    "actual": "12"
+  },
+  {
+    "id": "B224",
+    "category": "context",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刚才那两条色带 文字用斜体",
+    "property": "layer.labels.style",
+    "expected": "12",
+    "actual": "12"
+  },
+  {
+    "id": "B225",
+    "category": "context",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刚才那两条色带 文字居中",
+    "property": "layer.labels.anchor",
+    "expected": "12",
+    "actual": "12"
+  },
+  {
+    "id": "B226",
+    "category": "context",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刚才那两条色带 字号增加 1 pt",
+    "property": "layer.labels.size",
+    "expected": "12",
+    "actual": "12"
+  },
+  {
+    "id": "B227",
+    "category": "context",
+    "language": "zh",
+    "split": "development",
+    "instruction": "刚才那两条色带 文字用深蓝色",
+    "property": "layer.labels.fill",
+    "expected": "12",
+    "actual": "12"
+  },
+  {
+    "id": "B228",
+    "category": "context",
+    "language": "en",
+    "split": "development",
+    "instruction": "previous both — make text a bit smaller",
+    "property": "layer.labels.size",
+    "expected": "12",
+    "actual": "12"
+  },
+  {
+    "id": "B229",
+    "category": "context",
+    "language": "en",
+    "split": "development",
+    "instruction": "previous both — make text a little bigger",
+    "property": "layer.labels.size",
+    "expected": "12",
+    "actual": "12"
+  },
+  {
+    "id": "B230",
+    "category": "context",
+    "language": "mixed",
+    "split": "development",
+    "instruction": "刚才那两条 bands 文字改成灰色",
+    "property": "layer.labels.fill",
+    "expected": "12",
+    "actual": "12"
+  },
+  {
+    "id": "B231",
+    "category": "expired",
+    "language": "zh",
+    "split": "development",
+    "instruction": "恢复历史后，刚才那个 字号改为 7 pt",
+    "property": "layer.labels.size",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B232",
+    "category": "expired",
+    "language": "zh",
+    "split": "development",
+    "instruction": "恢复历史后，刚才那个 文字改为蓝色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B233",
+    "category": "expired",
+    "language": "zh",
+    "split": "development",
+    "instruction": "恢复历史后，刚才那个 把字加粗",
+    "property": "layer.labels.weight",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B234",
+    "category": "expired",
+    "language": "zh",
+    "split": "development",
+    "instruction": "恢复历史后，刚才那个 文字用斜体",
+    "property": "layer.labels.style",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B235",
+    "category": "expired",
+    "language": "zh",
+    "split": "development",
+    "instruction": "恢复历史后，刚才那个 文字居中",
+    "property": "layer.labels.anchor",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B236",
+    "category": "expired",
+    "language": "zh",
+    "split": "development",
+    "instruction": "恢复历史后，刚才那个 字号增加 1 pt",
+    "property": "layer.labels.size",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B237",
+    "category": "expired",
+    "language": "zh",
+    "split": "development",
+    "instruction": "恢复历史后，刚才那个 文字用深蓝色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B238",
+    "category": "expired",
+    "language": "en",
+    "split": "development",
+    "instruction": "after restoring, previous one — make text a bit smaller",
+    "property": "layer.labels.size",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B239",
+    "category": "expired",
+    "language": "en",
+    "split": "development",
+    "instruction": "after restoring, previous one — make text a little bigger",
+    "property": "layer.labels.size",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B240",
+    "category": "expired",
+    "language": "mixed",
+    "split": "development",
+    "instruction": "恢复后刚才那个 band 文字改成灰色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B241",
+    "category": "expired",
+    "language": "zh",
+    "split": "development",
+    "instruction": "重连后，刚才那两条 字号改为 7 pt",
+    "property": "layer.labels.size",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B242",
+    "category": "expired",
+    "language": "zh",
+    "split": "development",
+    "instruction": "重连后，刚才那两条 文字改为蓝色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B243",
+    "category": "expired",
+    "language": "zh",
+    "split": "development",
+    "instruction": "重连后，刚才那两条 把字加粗",
+    "property": "layer.labels.weight",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B244",
+    "category": "expired",
+    "language": "zh",
+    "split": "development",
+    "instruction": "重连后，刚才那两条 文字用斜体",
+    "property": "layer.labels.style",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B245",
+    "category": "expired",
+    "language": "zh",
+    "split": "development",
+    "instruction": "重连后，刚才那两条 文字居中",
+    "property": "layer.labels.anchor",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B246",
+    "category": "expired",
+    "language": "zh",
+    "split": "development",
+    "instruction": "重连后，刚才那两条 字号增加 1 pt",
+    "property": "layer.labels.size",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B247",
+    "category": "expired",
+    "language": "zh",
+    "split": "development",
+    "instruction": "重连后，刚才那两条 文字用深蓝色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B248",
+    "category": "expired",
+    "language": "en",
+    "split": "development",
+    "instruction": "on reconnect, previous both — make text a bit smaller",
+    "property": "layer.labels.size",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B249",
+    "category": "expired",
+    "language": "en",
+    "split": "development",
+    "instruction": "on reconnect, previous both — make text a little bigger",
+    "property": "layer.labels.size",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B250",
+    "category": "expired",
+    "language": "mixed",
+    "split": "development",
+    "instruction": "重连后刚才那两条 bands 文字改成灰色",
+    "property": "layer.labels.fill",
+    "expected": "TARGET_CONTEXT_EXPIRED",
+    "actual": "TARGET_CONTEXT_EXPIRED"
+  },
+  {
+    "id": "B251",
+    "category": "historical",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除第一条后，刚才的第二条 字号改为 7 pt",
+    "property": "layer.labels.size",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B252",
+    "category": "historical",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除第一条后，刚才的第二条 文字改为蓝色",
+    "property": "layer.labels.fill",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B253",
+    "category": "historical",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除第一条后，刚才的第二条 把字加粗",
+    "property": "layer.labels.weight",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B254",
+    "category": "historical",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除第一条后，刚才的第二条 文字用斜体",
+    "property": "layer.labels.style",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B255",
+    "category": "historical",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除第一条后，刚才的第二条 文字居中",
+    "property": "layer.labels.anchor",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B256",
+    "category": "historical",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除第一条后，刚才的第二条 字号增加 1 pt",
+    "property": "layer.labels.size",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B257",
+    "category": "historical",
+    "language": "zh",
+    "split": "development",
+    "instruction": "删除第一条后，刚才的第二条 文字用深蓝色",
+    "property": "layer.labels.fill",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B258",
+    "category": "historical",
+    "language": "en",
+    "split": "development",
+    "instruction": "after deletion, previous second — make text a bit smaller",
+    "property": "layer.labels.size",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B259",
+    "category": "historical",
+    "language": "en",
+    "split": "development",
+    "instruction": "after deletion, previous second — make text a little bigger",
+    "property": "layer.labels.size",
+    "expected": "2",
+    "actual": "2"
+  },
+  {
+    "id": "B260",
+    "category": "historical",
+    "language": "mixed",
+    "split": "development",
+    "instruction": "删除后刚才的第二条 band 文字改成灰色",
+    "property": "layer.labels.fill",
+    "expected": "2",
+    "actual": "2"
+  }
+]

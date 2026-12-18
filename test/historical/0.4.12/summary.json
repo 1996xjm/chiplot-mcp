@@ -1,0 +1,108 @@
+{
+  "version": "0.4.12",
+  "mode": "full",
+  "charts": 57,
+  "pages": 92,
+  "registered": 2,
+  "result": "passed",
+  "gaps": 13,
+  "errors": [],
+  "issues": [],
+  "reports": [
+    {
+      "key": "barPlot.svg",
+      "result": "passed",
+      "rates": {
+        "classified": {
+          "passed": 260,
+          "total": 260
+        },
+        "supported": {
+          "passed": 235,
+          "total": 248
+        },
+        "parameters": {
+          "passed": 199,
+          "total": 199
+        },
+        "main": {
+          "passed": 144,
+          "total": 144
+        },
+        "layers": {
+          "passed": 55,
+          "total": 55
+        },
+        "base": {
+          "passed": 146,
+          "total": 146
+        },
+        "x": {
+          "passed": 53,
+          "total": 53
+        },
+        "y": {
+          "passed": 53,
+          "total": 53
+        },
+        "render": {
+          "passed": 23,
+          "total": 23
+        },
+        "formats": {
+          "passed": 4,
+          "total": 6
+        },
+        "files_formats": {
+          "passed": 1,
+          "total": 1
+        },
+        "files_dimensions": {
+          "passed": 1,
+          "total": 1
+        },
+        "files_layers": {
+          "passed": 1,
+          "total": 1
+        },
+        "files_safety": {
+          "passed": 1,
+          "total": 1
+        },
+        "dataManagement": {
+          "passed": 4,
+          "total": 4
+        },
+        "operations": {
+          "passed": 18,
+          "total": 18
+        }
+      },
+      "durationMs": 29557
+    },
+    {
+      "key": "heatmap.svg",
+      "result": "sample",
+      "rates": null,
+      "durationMs": 350
+    },
+    {
+      "key": "networkPlot.svg",
+      "result": "sample",
+      "rates": null,
+      "durationMs": 925
+    },
+    {
+      "key": "piePlot.svg",
+      "result": "sample",
+      "rates": null,
+      "durationMs": 321
+    },
+    {
+      "key": "heatmap.canvas",
+      "result": "sample",
+      "rates": null,
+      "durationMs": 700
+    }
+  ]
+}

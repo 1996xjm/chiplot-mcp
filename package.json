@@ -1,0 +1,78 @@
+{
+  "name": "@chiplot/mcp",
+  "version": "0.4.13",
+  "description": "Local stdio bridge for the native ChiPlot editors",
+  "type": "module",
+  "bin": {
+    "chiplot-mcp": "server.mjs"
+  },
+  "files": [
+    "contracts",
+    "file-access",
+    "data-management",
+    "examples",
+    "server.mjs",
+    "prompts.mjs",
+    "connection.mjs",
+    "discovery.mjs",
+    "charts.mjs",
+    "layers.mjs",
+    "controls.mjs",
+    "figure-export.mjs",
+    "files.mjs",
+    "tables.mjs",
+    "registry",
+    "semantics",
+    "session",
+    "schema",
+    "bridge.mjs",
+    "targets",
+    "geometry",
+    "guard",
+    "DEVELOPMENT.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:native": "node test/native.mjs && node test/reuse.mjs",
+    "test:layers": "node test/barLayers.mjs && node test/layerReuse.mjs",
+    "test:network": "node test/network.mjs",
+    "test:export": "node test/figureExport.mjs",
+    "test:data": "node test/dataManagement.mjs",
+    "test:browser": "node test/browser.mjs",
+    "benchmark": "node test/workflow.mjs",
+    "test:budget": "node --test test/efficiency.test.mjs",
+    "coverage": "node test/coverage/cli.mjs",
+    "coverage:all": "npm test && node test/agent-behavior/report.mjs --auto && npm run registry:check && npm run test:semantics && npm run test:budget && npm run test:transactions && npm run doctor && npm run coverage -- --all --full && node test/evaluation.mjs && npm run benchmark:geometry && node test/geometry-report.mjs",
+    "coverage:baseline": "node test/coverage/cli.mjs --baseline --full",
+    "coverage:inventory": "node test/coverage/cli.mjs --inventory",
+    "registry:build": "node test/registry.mjs --write",
+    "registry:check": "node test/registry.mjs",
+    "test:semantics": "node test/semantics/run.mjs",
+    "test:transactions": "node test/workflow.mjs --transactions && node test/workflow.mjs --network",
+    "benchmark:context": "node test/workflow.mjs",
+    "doctor": "node test/doctor.mjs",
+    "test:scope": "node --test test/scope.test.mjs",
+    "test:context": "node --test test/context.test.mjs",
+    "test:guard": "node --test test/guard.test.mjs",
+    "test:agent-behavior": "node --test test/agent-behavior.test.mjs",
+    "benchmark:agent": "node test/agent-behavior/report.mjs",
+    "test:geometry": "node --test test/geometry.test.mjs",
+    "test:overlap": "npm run test:geometry",
+    "test:placement": "node test/workflow.mjs --transactions",
+    "test:targets": "npm run test:scope && npm run test:guard && npm run test:geometry",
+    "test:recovery": "node --test test/bridge.test.mjs test/context.test.mjs && npm run test:placement",
+    "benchmark:geometry": "node test/workflow.mjs --geometry && node test/workflow.mjs --geometry --network"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "ws": "8.23.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "gpt-tokenizer": "3.4.0"
+  }
+}

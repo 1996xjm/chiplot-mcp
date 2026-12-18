@@ -1,0 +1,10 @@
+{
+  "tables": 16,
+  "bytes": 4194304,
+  "sheets": 100,
+  "uncompressedBytes": 33554432,
+  "archiveEntries": 1000,
+  "cells": 250000,
+  "columns": 512,
+  "worksheetRows": 10000
+}

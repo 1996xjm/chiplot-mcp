@@ -1,0 +1,980 @@
+{
+  "entry": {
+    "key": "piePlot.svg",
+    "chartType": "piePlot",
+    "plotType": "piePlot",
+    "name": "Pie Chart",
+    "renderer": "svg",
+    "page": "/piePlot.html",
+    "agentRegistered": false,
+    "coverageLevel": "sample"
+  },
+  "features": {},
+  "types": [],
+  "controls": [
+    {
+      "path": [
+        "data",
+        "data file",
+        "select-file"
+      ],
+      "type": "file",
+      "hidden": false
+    },
+    {
+      "path": [
+        "data",
+        "data file",
+        "view"
+      ],
+      "type": "button",
+      "event": "viewMainData",
+      "hidden": false
+    },
+    {
+      "path": [
+        "data",
+        "Restore drawing state",
+        "select-file"
+      ],
+      "type": "button",
+      "event": "importOriginalJsonData",
+      "hidden": false
+    },
+    {
+      "path": [
+        "data",
+        "Example data",
+        "view"
+      ],
+      "type": "button",
+      "event": "viewEexampleData",
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Canvas scale",
+        "unit"
+      ],
+      "type": "opt",
+      "options": [
+        "mm",
+        "px"
+      ],
+      "optionValues": [
+        "mm",
+        "px"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Canvas scale",
+        "width"
+      ],
+      "type": "seq",
+      "min": 100,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Canvas scale",
+        "height"
+      ],
+      "type": "seq",
+      "min": 100,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Margin",
+        "left"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Margin",
+        "right"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Margin",
+        "top"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Margin",
+        "bottom"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Margin",
+        "showMarginBox"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "canvas",
+        "Zooming",
+        "reset"
+      ],
+      "type": "button",
+      "event": "resetZooming",
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Global font style",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Global font style",
+        "font-family"
+      ],
+      "type": "opt",
+      "options": [
+        "Arial",
+        "Calibri",
+        "Times New Roman",
+        "Heiti SC"
+      ],
+      "depends": [
+        "export",
+        "Global font style",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Save figure",
+        "format"
+      ],
+      "type": "opt",
+      "options": [
+        "svg",
+        "pdf",
+        "eps",
+        "png",
+        "transparent png",
+        "jpg"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Save figure",
+        "fileName"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Save figure",
+        "save"
+      ],
+      "type": "button",
+      "event": "export",
+      "hidden": false
+    },
+    {
+      "path": [
+        "export",
+        "Save drawing state",
+        "save"
+      ],
+      "type": "button",
+      "event": "exportOriginalJsonData",
+      "hidden": false
+    },
+    {
+      "path": [
+        "background",
+        "Background",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "background",
+        "Background",
+        "fill"
+      ],
+      "type": "color",
+      "depends": [
+        "background",
+        "Background",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "background",
+        "Background",
+        "fill-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "depends": [
+        "background",
+        "Background",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Color set",
+        "color"
+      ],
+      "type": "palette",
+      "event": "chooseColor",
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Color set",
+        "color gradient"
+      ],
+      "type": "button",
+      "event": "chooseColorBar",
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Custom color",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Custom color",
+        "{category}"
+      ],
+      "type": "color",
+      "depends": [
+        "pie",
+        "Custom color",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Custom color",
+        "{category}"
+      ],
+      "type": "color",
+      "depends": [
+        "pie",
+        "Custom color",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Custom color",
+        "{category}"
+      ],
+      "type": "color",
+      "depends": [
+        "pie",
+        "Custom color",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Custom color",
+        "{category}"
+      ],
+      "type": "color",
+      "depends": [
+        "pie",
+        "Custom color",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Custom color",
+        "{category}"
+      ],
+      "type": "color",
+      "depends": [
+        "pie",
+        "Custom color",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Custom color",
+        "{category}"
+      ],
+      "type": "color",
+      "depends": [
+        "pie",
+        "Custom color",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Custom color",
+        "{category}"
+      ],
+      "type": "color",
+      "depends": [
+        "pie",
+        "Custom color",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Custom color",
+        "{category}"
+      ],
+      "type": "color",
+      "depends": [
+        "pie",
+        "Custom color",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Pie style",
+        "innerRadius"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Pie style",
+        "fill-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Pie style",
+        "stroke"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Pie style",
+        "stroke-width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Pie style",
+        "stroke-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Pie text",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Pie text",
+        "only_percentage"
+      ],
+      "type": "check",
+      "depends": [
+        "pie",
+        "Pie text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Pie text",
+        "round-decimals"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "pie",
+        "Pie text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Pie text",
+        "radius"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "pie",
+        "Pie text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Pie text",
+        "offest-X"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "pie",
+        "Pie text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Pie text",
+        "font-size"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "pie",
+        "Pie text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Pie text",
+        "fill"
+      ],
+      "type": "color",
+      "depends": [
+        "pie",
+        "Pie text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Pie text",
+        "font-weight"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "bold"
+      ],
+      "depends": [
+        "pie",
+        "Pie text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Pie text",
+        "font-style"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "italic"
+      ],
+      "depends": [
+        "pie",
+        "Pie text",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Text line",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Text line",
+        "stroke"
+      ],
+      "type": "color",
+      "depends": [
+        "pie",
+        "Text line",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Text line",
+        "stroke-width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "depends": [
+        "pie",
+        "Text line",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "pie",
+        "Text line",
+        "stroke-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "depends": [
+        "pie",
+        "Text line",
+        "switch"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend",
+        "switch"
+      ],
+      "type": "check",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend title",
+        "text"
+      ],
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend title",
+        "font-size"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend title",
+        "fill"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend title",
+        "font-weight"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "bold"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend title",
+        "text-anchor"
+      ],
+      "type": "opt",
+      "options": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend title",
+        "font-style"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "italic"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend title",
+        "x"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Legend title",
+        "y"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Square",
+        "spacing"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Square",
+        "size"
+      ],
+      "type": "seq",
+      "min": 1,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Square",
+        "fill-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Square",
+        "stroke"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Square",
+        "stroke-width"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Square",
+        "stroke-opacity"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Square",
+        "rx"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Square",
+        "ry"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Text style",
+        "font-size"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Text style",
+        "fill"
+      ],
+      "type": "color",
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Text style",
+        "font-weight"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "bold"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Text style",
+        "text-anchor"
+      ],
+      "type": "opt",
+      "options": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Text style",
+        "font-style"
+      ],
+      "type": "opt",
+      "options": [
+        "normal",
+        "italic"
+      ],
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Text style",
+        "x"
+      ],
+      "type": "seq",
+      "min": null,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Layout",
+        "columns"
+      ],
+      "type": "seq",
+      "min": 1,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Layout",
+        "spacing"
+      ],
+      "type": "seq",
+      "min": 0,
+      "max": null,
+      "step": 1,
+      "hidden": false
+    },
+    {
+      "path": [
+        "legend",
+        "Layout",
+        "reverseOrder"
+      ],
+      "type": "check",
+      "hidden": false
+    }
+  ],
+  "checks": [],
+  "images": [],
+  "agentOnly": [],
+  "known": []
+}

@@ -1,0 +1,11 @@
+{
+  "canvas": {
+    "width":["canvas","Canvas scale","width"], "height":["canvas","Canvas scale","height"],
+    "left":["canvas","Margin","left"], "right":["canvas","Margin","right"],
+    "top":["canvas","Margin","top"], "bottom":["canvas","Margin","bottom"]
+  },
+  "xyAxis":{"rotateX":["xAxis","Text style","rotate"]},
+  "typography":{"font":["export","Global font style","font-family"]},
+  "legend":{"legend":["legend","Legend","switch"]},
+  "categoryColorBlock":{"showText":["block","text","switch"],"fontSize":["block","text","font-size"]}
+}

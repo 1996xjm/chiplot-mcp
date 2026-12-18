@@ -1,0 +1,81 @@
+{
+  "barPlot.svg": {
+    "status": "verified",
+    "adapter": "nativeBar",
+    "profile": "categoricalXY",
+    "approved": [
+      "semanticControls",
+      "stableReferences",
+      "relativeChanges",
+      "compactResults",
+      "compoundEdit",
+      "figureExport",
+      "layerManagement",
+      "dataManagement",
+      "objectRegistry",
+      "structuredTargets",
+      "agentManagedLayout",
+      "objectDelta",
+      "batchControlQuery",
+      "graphicGeometry",
+      "geometryIssues",
+      "historySummary",
+      "operationStatus",
+      "precisePlacement"
+    ],
+    "quick": [
+      "bar.fill",
+      "bar.orientation",
+      "bar.labels.visible",
+      "axis.x.ticks.rotation",
+      "axis.y.ticks.anchor",
+      "axis.value.max",
+      "layer.labels.visible",
+      "bar.strokeWidth",
+      "bar.labels.size",
+      "layer.labels.size",
+      "layer.legend.visible",
+      "axis.y.ticks.size"
+    ]
+  },
+  "networkPlot.svg": {
+    "status": "verified",
+    "adapter": "nativeNetwork",
+    "profile": "network",
+    "approved": [
+      "semanticControls",
+      "stableReferences",
+      "relativeChanges",
+      "compactResults",
+      "compoundEdit",
+      "figureExport",
+      "objectRegistry",
+      "structuredTargets",
+      "agentManagedLayout",
+      "objectDelta",
+      "batchControlQuery",
+      "graphicGeometry",
+      "geometryIssues",
+      "historySummary",
+      "operationStatus"
+    ],
+    "quick": [
+      "node.fill",
+      "node.size",
+      "edge.width",
+      "edge.color",
+      "node.stroke",
+      "node.labels.visible",
+      "node.labels.size"
+    ]
+  },
+  "heatmap.svg": {
+    "status": "experimental"
+  },
+  "heatmap.canvas": {
+    "status": "experimental"
+  },
+  "piePlot.svg": {
+    "status": "experimental"
+  }
+}

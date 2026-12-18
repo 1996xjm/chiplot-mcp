@@ -1,0 +1,326 @@
+{
+ "canvas.unit": {
+  "path": [
+   "canvas",
+   "Canvas scale",
+   "unit"
+  ],
+  "feature": "main.canvas.unit",
+  "type": "opt"
+ },
+ "canvas.width": {
+  "path": [
+   "canvas",
+   "Canvas scale",
+   "width"
+  ],
+  "feature": "main.canvas.width",
+  "type": "seq"
+ },
+ "canvas.height": {
+  "path": [
+   "canvas",
+   "Canvas scale",
+   "height"
+  ],
+  "feature": "main.canvas.height",
+  "type": "seq"
+ },
+ "canvas.margin.left": {
+  "path": [
+   "canvas",
+   "Margin",
+   "left"
+  ],
+  "feature": "main.canvas.Margin.left",
+  "type": "seq"
+ },
+ "canvas.margin.right": {
+  "path": [
+   "canvas",
+   "Margin",
+   "right"
+  ],
+  "feature": "main.canvas.Margin.right",
+  "type": "seq"
+ },
+ "canvas.margin.top": {
+  "path": [
+   "canvas",
+   "Margin",
+   "top"
+  ],
+  "feature": "main.canvas.Margin.top",
+  "type": "seq"
+ },
+ "canvas.margin.bottom": {
+  "path": [
+   "canvas",
+   "Margin",
+   "bottom"
+  ],
+  "feature": "main.canvas.Margin.bottom",
+  "type": "seq"
+ },
+ "canvas.margin.showMarginBox": {
+  "path": [
+   "canvas",
+   "Margin",
+   "showMarginBox"
+  ],
+  "feature": "main.canvas.Margin.showMarginBox",
+  "type": "check"
+ },
+ "font.visible": {
+  "path": [
+   "export",
+   "Global font style",
+   "switch"
+  ],
+  "feature": "main.export.Global_20font_20style.switch",
+  "type": "check"
+ },
+ "font.family": {
+  "path": [
+   "export",
+   "Global font style",
+   "font-family"
+  ],
+  "feature": "main.export.Global_20font_20style.font-family",
+  "type": "opt"
+ },
+ "export.Savefigure.format": {
+  "path": [
+   "export",
+   "Save figure",
+   "format"
+  ],
+  "feature": "main.export.Save_20figure.format",
+  "type": "opt"
+ },
+ "export.Savefigure.fileName": {
+  "path": [
+   "export",
+   "Save figure",
+   "fileName"
+  ],
+  "feature": "main.export.Save_20figure.fileName",
+  "type": "text"
+ },
+ "node.type": {
+  "path": [
+   "node",
+   "Point style",
+   "type"
+  ],
+  "feature": "main.node.Point_20style.type",
+  "type": "opt"
+ },
+ "node.fill": {
+  "path": [
+   "node",
+   "Point style",
+   "fill"
+  ],
+  "feature": "main.node.Point_20style.fill",
+  "type": "color"
+ },
+ "node.stroke": {
+  "path": [
+   "node",
+   "Point style",
+   "stroke"
+  ],
+  "feature": "main.node.Point_20style.stroke",
+  "type": "color"
+ },
+ "node.strokeWidth": {
+  "path": [
+   "node",
+   "Point style",
+   "stroke-width"
+  ],
+  "feature": "main.node.Point_20style.stroke-width",
+  "type": "seq"
+ },
+ "node.opacity": {
+  "path": [
+   "node",
+   "Point style",
+   "fill-opacity"
+  ],
+  "feature": "main.node.Point_20style.fill-opacity",
+  "type": "seq"
+ },
+ "node.size": {
+  "path": [
+   "node",
+   "Point style",
+   "size"
+  ],
+  "feature": "main.node.Point_20style.size",
+  "type": "seq"
+ },
+ "node.labels.visible": {
+  "path": [
+   "node",
+   "Point text",
+   "switch"
+  ],
+  "feature": "main.node.Point_20text.switch",
+  "type": "check"
+ },
+ "node.labels.size": {
+  "path": [
+   "node",
+   "Point text",
+   "font-size"
+  ],
+  "feature": "main.node.Point_20text.font-size",
+  "type": "seq"
+ },
+ "node.labels.weight": {
+  "path": [
+   "node",
+   "Point text",
+   "font-weight"
+  ],
+  "feature": "main.node.Point_20text.font-weight",
+  "type": "opt"
+ },
+ "node.labels.anchor": {
+  "path": [
+   "node",
+   "Point text",
+   "text-anchor"
+  ],
+  "feature": "main.node.Point_20text.text-anchor",
+  "type": "opt"
+ },
+ "node.labels.style": {
+  "path": [
+   "node",
+   "Point text",
+   "font-style"
+  ],
+  "feature": "main.node.Point_20text.font-style",
+  "type": "opt"
+ },
+ "node.labels.fill": {
+  "path": [
+   "node",
+   "Point text",
+   "fill"
+  ],
+  "feature": "main.node.Point_20text.fill",
+  "type": "color"
+ },
+ "node.labels.opacity": {
+  "path": [
+   "node",
+   "Point text",
+   "fill-opacity"
+  ],
+  "feature": "main.node.Point_20text.fill-opacity",
+  "type": "seq"
+ },
+ "node.labels.dx": {
+  "path": [
+   "node",
+   "Point text",
+   "dx"
+  ],
+  "feature": "main.node.Point_20text.dx",
+  "type": "seq"
+ },
+ "node.labels.dy": {
+  "path": [
+   "node",
+   "Point text",
+   "dy"
+  ],
+  "feature": "main.node.Point_20text.dy",
+  "type": "seq"
+ },
+ "node.Sizewithconnections.visible": {
+  "path": [
+   "node",
+   "Size with connections",
+   "switch"
+  ],
+  "feature": "main.node.Size_20with_20connections.switch",
+  "type": "check"
+ },
+ "node.Sizewithconnections.min-size": {
+  "path": [
+   "node",
+   "Size with connections",
+   "min-size"
+  ],
+  "feature": "main.node.Size_20with_20connections.min-size",
+  "type": "seq"
+ },
+ "node.Sizewithconnections.max-size": {
+  "path": [
+   "node",
+   "Size with connections",
+   "max-size"
+  ],
+  "feature": "main.node.Size_20with_20connections.max-size",
+  "type": "seq"
+ },
+ "node.Force.force-strength": {
+  "path": [
+   "node",
+   "Force",
+   "force-strength"
+  ],
+  "feature": "main.node.Force.force-strength",
+  "type": "seq"
+ },
+ "edge.link-type": {
+  "path": [
+   "link",
+   "Link style",
+   "link-type"
+  ],
+  "feature": "main.link.Link_20style.link-type",
+  "type": "opt"
+ },
+ "edge.distance": {
+  "path": [
+   "link",
+   "Link style",
+   "distance"
+  ],
+  "feature": "main.link.Link_20style.distance",
+  "type": "seq"
+ },
+ "edge.stroke-type": {
+  "path": [
+   "link",
+   "Link style",
+   "stroke-type"
+  ],
+  "feature": "main.link.Link_20style.stroke-type",
+  "type": "opt"
+ },
+ "edge.color": {
+  "path": [
+   "link",
+   "Link style",
+   "stroke"
+  ],
+  "feature": "main.link.Link_20style.stroke",
+  "type": "color"
+ },
+ "edge.width": {
+  "path": [
+   "link",
+   "Link style",
+   "stroke-width"
+  ],
+  "feature": "main.link.Link_20style.stroke-width",
+  "type": "seq"
+ }
+}

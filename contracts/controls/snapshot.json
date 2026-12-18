@@ -1,0 +1,266 @@
+{
+  "barPlot": {
+    "orientation": {
+      "path": [
+        "bar",
+        "Orientation",
+        "type"
+      ],
+      "type": "option",
+      "options": [
+        "vertical",
+        "horizontal"
+      ]
+    },
+    "fill": {
+      "path": [
+        "bar",
+        "Pure color",
+        "fill"
+      ],
+      "type": "color"
+    },
+    "showValues": {
+      "path": [
+        "bar",
+        "Bar text",
+        "switch"
+      ],
+      "type": "boolean"
+    },
+    "width": {
+      "path": [
+        "canvas",
+        "Canvas scale",
+        "width"
+      ],
+      "type": "number",
+      "unit": "px",
+      "min": 100
+    },
+    "height": {
+      "path": [
+        "canvas",
+        "Canvas scale",
+        "height"
+      ],
+      "type": "number",
+      "unit": "px",
+      "min": 100
+    },
+    "left": {
+      "path": [
+        "canvas",
+        "Margin",
+        "left"
+      ],
+      "type": "number",
+      "unit": "px"
+    },
+    "right": {
+      "path": [
+        "canvas",
+        "Margin",
+        "right"
+      ],
+      "type": "number",
+      "unit": "px"
+    },
+    "top": {
+      "path": [
+        "canvas",
+        "Margin",
+        "top"
+      ],
+      "type": "number",
+      "unit": "px"
+    },
+    "bottom": {
+      "path": [
+        "canvas",
+        "Margin",
+        "bottom"
+      ],
+      "type": "number",
+      "unit": "px"
+    },
+    "rotateX": {
+      "path": [
+        "xAxis",
+        "Text style",
+        "rotate"
+      ],
+      "type": "number",
+      "unit": "deg",
+      "enabledBy": [
+        [
+          "xAxis",
+          "Text style",
+          "switch"
+        ]
+      ]
+    },
+    "font": {
+      "path": [
+        "export",
+        "Global font style",
+        "font-family"
+      ],
+      "type": "option",
+      "options": [
+        "Arial",
+        "Calibri",
+        "Times New Roman",
+        "Heiti SC"
+      ],
+      "enabledBy": [
+        [
+          "export",
+          "Global font style",
+          "switch"
+        ]
+      ]
+    }
+  },
+  "categoryColorBlock": {
+    "showText": {
+      "path": [
+        "block",
+        "text",
+        "switch"
+      ],
+      "type": "boolean"
+    },
+    "fontSize": {
+      "path": [
+        "block",
+        "text",
+        "font-size"
+      ],
+      "type": "number",
+      "unit": "px",
+      "enabledBy": [
+        [
+          "block",
+          "text",
+          "switch"
+        ]
+      ],
+      "min": 0
+    },
+    "legend": {
+      "path": [
+        "legend",
+        "Legend",
+        "switch"
+      ],
+      "type": "boolean"
+    }
+  },
+  "networkPlot": {
+    "nodeColor": {
+      "path": [
+        "node",
+        "Point style",
+        "fill"
+      ],
+      "type": "color"
+    },
+    "nodeSize": {
+      "path": [
+        "node",
+        "Point style",
+        "size"
+      ],
+      "type": "number",
+      "min": 30
+    },
+    "linkWidth": {
+      "path": [
+        "link",
+        "Link style",
+        "stroke-width"
+      ],
+      "type": "number",
+      "unit": "px",
+      "min": 0
+    },
+    "width": {
+      "path": [
+        "canvas",
+        "Canvas scale",
+        "width"
+      ],
+      "type": "number",
+      "unit": "px",
+      "min": 100
+    },
+    "height": {
+      "path": [
+        "canvas",
+        "Canvas scale",
+        "height"
+      ],
+      "type": "number",
+      "unit": "px",
+      "min": 100
+    },
+    "left": {
+      "path": [
+        "canvas",
+        "Margin",
+        "left"
+      ],
+      "type": "number",
+      "unit": "px"
+    },
+    "right": {
+      "path": [
+        "canvas",
+        "Margin",
+        "right"
+      ],
+      "type": "number",
+      "unit": "px"
+    },
+    "top": {
+      "path": [
+        "canvas",
+        "Margin",
+        "top"
+      ],
+      "type": "number",
+      "unit": "px"
+    },
+    "bottom": {
+      "path": [
+        "canvas",
+        "Margin",
+        "bottom"
+      ],
+      "type": "number",
+      "unit": "px"
+    },
+    "font": {
+      "path": [
+        "export",
+        "Global font style",
+        "font-family"
+      ],
+      "type": "option",
+      "options": [
+        "Arial",
+        "Calibri",
+        "Times New Roman",
+        "Heiti SC"
+      ],
+      "enabledBy": [
+        [
+          "export",
+          "Global font style",
+          "switch"
+        ]
+      ]
+    }
+  }
+}

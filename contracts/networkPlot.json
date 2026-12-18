@@ -1,0 +1,30 @@
+{
+  "geometry": {"canvas":true,"objectBounds":true,"overflow":true,"overlap":true,"placement":[]},
+  "objectSets": ["canvas", "nodes", "edges"],
+  "policies": ["explicitTarget", "agentManagedLayout", "stableIdentity"],
+  "export": {"profile":"nativeSvg","verified":["svg","png","transparent_png","jpg"]},
+  "chartType": "networkPlot", "name": "Network Plot", "page": "/network_plot.html",
+  "nameZh": "网络图", "aliases": ["关系网络图","network","network graph"],
+  "category": "network", "summary": "通过节点表和边表展示网络关系",
+  "controlSets": ["canvas","typography"],
+  "quickControls": {
+    "nodeColor": ["node","Point style","fill"], "nodeSize": ["node","Point style","size"],
+    "linkWidth": ["link","Link style","stroke-width"]
+  },
+  "filePrefix": "network", "requiredGroup": "node",
+  "tables": [
+    {
+      "role": "nodes", "minCount": 1, "maxCount": 1, "maxRows": 2000,
+      "requiredColumns": ["id"], "optionalColumns": [], "unique": ["id"]
+    },
+    {
+      "role": "edges", "minCount": 1, "maxCount": 1, "maxRows": 5000,
+      "requiredColumns": ["source", "target"], "optionalColumns": ["id"], "unique": ["id"]
+    }
+  ],
+  "relations": [
+    {"type": "foreignKey", "from": ["edges", "source"], "to": ["nodes", "id"]},
+    {"type": "foreignKey", "from": ["edges", "target"], "to": ["nodes", "id"]}
+  ],
+  "repairs": {"missingNodes": ["reject", "drop_edges", "add_nodes"]}
+}

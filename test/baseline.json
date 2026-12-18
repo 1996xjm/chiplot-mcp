@@ -1,0 +1,453 @@
+{
+  "version": "0.4.5",
+  "instructions": {
+    "bytes": 5775,
+    "tokens": 1175
+  },
+  "list": {
+    "bytes": 28077,
+    "tokens": 7224
+  },
+  "discoveryEstimate": {
+    "bytes": 79165,
+    "tokens": 16092
+  },
+  "tools": {
+    "open_canvas": {
+      "bytes": 727,
+      "tokens": 159
+    },
+    "get_canvas": {
+      "bytes": 379,
+      "tokens": 80
+    },
+    "list_chart_types": {
+      "bytes": 271,
+      "tokens": 60
+    },
+    "describe_chart": {
+      "bytes": 524,
+      "tokens": 113
+    },
+    "get_controls": {
+      "bytes": 1352,
+      "tokens": 303
+    },
+    "update_controls": {
+      "bytes": 2402,
+      "tokens": 612
+    },
+    "inspect_table": {
+      "bytes": 2525,
+      "tokens": 601
+    },
+    "draw_chart": {
+      "bytes": 7465,
+      "tokens": 1878
+    },
+    "manage_layers": {
+      "bytes": 9309,
+      "tokens": 2576
+    },
+    "get_preview": {
+      "bytes": 378,
+      "tokens": 86
+    },
+    "restore_revision": {
+      "bytes": 969,
+      "tokens": 270
+    },
+    "create_layout": {
+      "bytes": 870,
+      "tokens": 240
+    },
+    "save_json": {
+      "bytes": 882,
+      "tokens": 242
+    }
+  },
+  "calls": 5091,
+  "total": 13490,
+  "trace": [
+    {
+      "name": "get_canvas",
+      "ms": 3,
+      "request": {
+        "bytes": 36,
+        "tokens": 10
+      },
+      "response": {
+        "bytes": 580,
+        "tokens": 160
+      }
+    },
+    {
+      "name": "list_chart_types",
+      "ms": 1,
+      "request": {
+        "bytes": 42,
+        "tokens": 11
+      },
+      "response": {
+        "bytes": 210,
+        "tokens": 53
+      }
+    },
+    {
+      "name": "open_canvas",
+      "ms": 1,
+      "request": {
+        "bytes": 78,
+        "tokens": 18
+      },
+      "response": {
+        "bytes": 82,
+        "tokens": 23
+      }
+    },
+    {
+      "name": "get_canvas",
+      "ms": 1,
+      "revision": 0,
+      "request": {
+        "bytes": 36,
+        "tokens": 10
+      },
+      "response": {
+        "bytes": 890,
+        "tokens": 240
+      }
+    },
+    {
+      "name": "describe_chart",
+      "ms": 3,
+      "revision": 0,
+      "request": {
+        "bytes": 61,
+        "tokens": 14
+      },
+      "response": {
+        "bytes": 4803,
+        "tokens": 1173
+      }
+    },
+    {
+      "name": "inspect_table",
+      "ms": 35,
+      "request": {
+        "bytes": 63,
+        "tokens": 14
+      },
+      "response": {
+        "bytes": 91,
+        "tokens": 25
+      }
+    },
+    {
+      "name": "inspect_table",
+      "ms": 26,
+      "request": {
+        "bytes": 80,
+        "tokens": 18
+      },
+      "response": {
+        "bytes": 152,
+        "tokens": 43
+      }
+    },
+    {
+      "name": "get_controls",
+      "ms": 2,
+      "revision": 0,
+      "request": {
+        "bytes": 72,
+        "tokens": 17
+      },
+      "response": {
+        "bytes": 797,
+        "tokens": 212
+      }
+    },
+    {
+      "name": "draw_chart",
+      "ms": 78,
+      "revision": 1,
+      "request": {
+        "bytes": 586,
+        "tokens": 147
+      },
+      "response": {
+        "bytes": 309,
+        "tokens": 81
+      },
+      "image": {
+        "bytes": 49861,
+        "width": 1024,
+        "height": 831
+      }
+    },
+    {
+      "name": "manage_layers",
+      "ms": 2,
+      "revision": 1,
+      "request": {
+        "bytes": 54,
+        "tokens": 12
+      },
+      "response": {
+        "bytes": 578,
+        "tokens": 150
+      }
+    },
+    {
+      "name": "manage_layers",
+      "ms": 36,
+      "revision": 2,
+      "request": {
+        "bytes": 250,
+        "tokens": 67
+      },
+      "response": {
+        "bytes": 438,
+        "tokens": 118
+      },
+      "image": {
+        "bytes": 56513,
+        "width": 1024,
+        "height": 903
+      }
+    },
+    {
+      "name": "manage_layers",
+      "ms": 23,
+      "revision": 3,
+      "request": {
+        "bytes": 195,
+        "tokens": 59
+      },
+      "response": {
+        "bytes": 440,
+        "tokens": 120
+      },
+      "image": {
+        "bytes": 56511,
+        "width": 1024,
+        "height": 903
+      }
+    },
+    {
+      "name": "manage_layers",
+      "ms": 7,
+      "revision": 3,
+      "request": {
+        "bytes": 102,
+        "tokens": 27
+      },
+      "response": {
+        "bytes": 1883,
+        "tokens": 518
+      }
+    },
+    {
+      "name": "manage_layers",
+      "ms": 28,
+      "revision": 4,
+      "request": {
+        "bytes": 262,
+        "tokens": 75
+      },
+      "response": {
+        "bytes": 442,
+        "tokens": 122
+      },
+      "image": {
+        "bytes": 63086,
+        "width": 1024,
+        "height": 903
+      }
+    },
+    {
+      "name": "manage_layers",
+      "ms": 22,
+      "revision": 5,
+      "request": {
+        "bytes": 140,
+        "tokens": 40
+      },
+      "response": {
+        "bytes": 445,
+        "tokens": 124
+      },
+      "image": {
+        "bytes": 58197,
+        "width": 1024,
+        "height": 903
+      }
+    },
+    {
+      "name": "get_controls",
+      "ms": 1,
+      "revision": 5,
+      "request": {
+        "bytes": 71,
+        "tokens": 16
+      },
+      "response": {
+        "bytes": 415,
+        "tokens": 120
+      }
+    },
+    {
+      "name": "update_controls",
+      "ms": 36,
+      "revision": 6,
+      "request": {
+        "bytes": 178,
+        "tokens": 43
+      },
+      "response": {
+        "bytes": 447,
+        "tokens": 126
+      },
+      "image": {
+        "bytes": 51134,
+        "width": 1024,
+        "height": 804
+      }
+    },
+    {
+      "name": "manage_layers",
+      "ms": 30,
+      "revision": 7,
+      "request": {
+        "bytes": 140,
+        "tokens": 40
+      },
+      "response": {
+        "bytes": 448,
+        "tokens": 128
+      },
+      "image": {
+        "bytes": 53352,
+        "width": 1024,
+        "height": 756
+      }
+    },
+    {
+      "name": "manage_layers",
+      "ms": 20,
+      "revision": 8,
+      "request": {
+        "bytes": 142,
+        "tokens": 40
+      },
+      "response": {
+        "bytes": 320,
+        "tokens": 96
+      },
+      "image": {
+        "bytes": 40660,
+        "width": 1024,
+        "height": 756
+      }
+    },
+    {
+      "name": "restore_revision",
+      "ms": 28,
+      "revision": 9,
+      "request": {
+        "bytes": 93,
+        "tokens": 24
+      },
+      "response": {
+        "bytes": 452,
+        "tokens": 132
+      },
+      "image": {
+        "bytes": 63086,
+        "width": 1024,
+        "height": 903
+      }
+    },
+    {
+      "name": "save_json",
+      "ms": 6,
+      "revision": 9,
+      "request": {
+        "bytes": 73,
+        "tokens": 20
+      },
+      "response": {
+        "bytes": 161,
+        "tokens": 56
+      }
+    },
+    {
+      "name": "get_preview",
+      "ms": 3,
+      "revision": 9,
+      "request": {
+        "bytes": 37,
+        "tokens": 10
+      },
+      "response": {
+        "bytes": 452,
+        "tokens": 132
+      },
+      "image": {
+        "bytes": 63086,
+        "width": 1024,
+        "height": 903
+      }
+    },
+    {
+      "name": "draw_chart",
+      "ms": 30,
+      "revision": 10,
+      "request": {
+        "bytes": 129,
+        "tokens": 38
+      },
+      "response": {
+        "bytes": 456,
+        "tokens": 134
+      },
+      "image": {
+        "bytes": 63086,
+        "width": 1024,
+        "height": 903
+      }
+    },
+    {
+      "name": "create_layout",
+      "ms": 11,
+      "revision": 10,
+      "request": {
+        "bytes": 78,
+        "tokens": 20
+      },
+      "response": {
+        "bytes": 213,
+        "tokens": 71
+      }
+    },
+    {
+      "name": "get_preview",
+      "ms": 1,
+      "revision": 10,
+      "request": {
+        "bytes": 37,
+        "tokens": 10
+      },
+      "response": {
+        "bytes": 456,
+        "tokens": 134
+      },
+      "image": {
+        "bytes": 63086,
+        "width": 1024,
+        "height": 903
+      }
+    }
+  ]
+}

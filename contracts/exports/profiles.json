@@ -1,0 +1,6 @@
+{
+  "nativeSvg": ["svg", "png", "transparent_png", "jpg"],
+  "customSvg": ["svg", "png", "transparent_png", "jpg"],
+  "nativeCanvas": ["svg", "png", "transparent_png", "jpg"],
+  "rasterOnly": ["png", "transparent_png", "jpg"]
+}

@@ -1,0 +1,41 @@
+{
+  "geometry": {"canvas":true,"objectBounds":true,"overflow":true,"overlap":true,"placement":["layer.legend"]},
+  "objectSets": ["canvas", "xyAxes", "bars", "categoryColorBlocks", "layerLegends"],
+  "policies": ["explicitTarget", "agentManagedLayout", "stableIdentity"],
+  "dataManagement": {
+    "version":1,"profile":"categoricalXY","mainRoles":["main"],"identity":{"main":["label"]},
+    "refresh":true,"replace":true,"layerTables":true,"rebind":true,
+    "workflow":"Use draw_chart refresh for changed files, scope main for main alone. Replace targets by targetTableId, or scope source + sourceId for a workbook. Validate first with validate_refresh/validate_replace. Use manage_layers list_tables or describe_table for current IDs and dependencies. After approval repeat the same request with validationId and onMissingKeys=drop_rows, onStyleConflict=reset or delete_table.onDependents=delete_layers. Tick bounds accept auto.",
+    "styleMigration":["static","categoryColors","axisRange","layerStyles"]
+  },
+  "export": {"profile":"nativeSvg","verified":["svg","png","transparent_png","jpg"]},
+  "chartType": "barPlot", "name": "Bar chart", "page": "/bar_plot.html",
+  "nameZh": "柱状图", "aliases": ["普通柱状图","柱形图","bar plot","bar chart"],
+  "category": "comparison", "summary": "按分类标签展示单个数值",
+  "controlSets": ["canvas","xyAxis","typography"],
+  "quickControls": {
+    "orientation": ["bar","Orientation","type"], "fill": ["bar","Pure color","fill"],
+    "showValues": ["bar","Bar text","switch"]
+  },
+  "filePrefix": "bar", "requiredGroup": "bar",
+  "tables": [
+    {
+      "role": "main", "positional": true, "minCount": 1, "maxCount": 1, "maxRows": 2000,
+      "requiredColumns": ["label", "value"], "optionalColumns": [],
+      "unique": ["label"], "finiteNumber": ["value"],
+      "prepare": {"duplicates": ["sum", "mean"], "missing": ["drop"]}
+    }
+  ],
+  "layerTable": {
+    "role": "layer", "minCount": 0, "maxCount": 16, "maxRows": 2000,
+    "requiredColumns": [], "optionalColumns": [], "unique": []
+  },
+  "layers": [
+    {
+      "type": "categoryColorBlock", "target": "category",
+      "nativeTypes": { "vertical": "color block of xAxis", "horizontal": "color block of yAxis" },
+      "key": ["main", "label"], "multiple": true, "followOrientation": true
+    }
+  ],
+  "relations": [], "repairs": {}
+}

@@ -1,0 +1,1793 @@
+{
+ "canvas.unit": {
+  "path": [
+   "canvas",
+   "Canvas scale",
+   "unit"
+  ],
+  "feature": "main.canvas.unit",
+  "type": "opt"
+ },
+ "canvas.width": {
+  "path": [
+   "canvas",
+   "Canvas scale",
+   "width"
+  ],
+  "feature": "main.canvas.width",
+  "type": "seq"
+ },
+ "canvas.height": {
+  "path": [
+   "canvas",
+   "Canvas scale",
+   "height"
+  ],
+  "feature": "main.canvas.height",
+  "type": "seq"
+ },
+ "canvas.margin.left": {
+  "path": [
+   "canvas",
+   "Margin",
+   "left"
+  ],
+  "feature": "main.canvas.Margin.left",
+  "type": "seq"
+ },
+ "canvas.margin.right": {
+  "path": [
+   "canvas",
+   "Margin",
+   "right"
+  ],
+  "feature": "main.canvas.Margin.right",
+  "type": "seq"
+ },
+ "canvas.margin.top": {
+  "path": [
+   "canvas",
+   "Margin",
+   "top"
+  ],
+  "feature": "main.canvas.Margin.top",
+  "type": "seq"
+ },
+ "canvas.margin.bottom": {
+  "path": [
+   "canvas",
+   "Margin",
+   "bottom"
+  ],
+  "feature": "main.canvas.Margin.bottom",
+  "type": "seq"
+ },
+ "canvas.margin.showMarginBox": {
+  "path": [
+   "canvas",
+   "Margin",
+   "showMarginBox"
+  ],
+  "feature": "main.canvas.Margin.showMarginBox",
+  "type": "check"
+ },
+ "font.visible": {
+  "path": [
+   "export",
+   "Global font style",
+   "switch"
+  ],
+  "feature": "main.export.Global_20font_20style.switch",
+  "type": "check"
+ },
+ "font.family": {
+  "path": [
+   "export",
+   "Global font style",
+   "font-family"
+  ],
+  "feature": "main.export.Global_20font_20style.font-family",
+  "type": "opt"
+ },
+ "export.Savefigure.format": {
+  "path": [
+   "export",
+   "Save figure",
+   "format"
+  ],
+  "feature": "main.export.Save_20figure.format",
+  "type": "opt"
+ },
+ "export.Savefigure.fileName": {
+  "path": [
+   "export",
+   "Save figure",
+   "fileName"
+  ],
+  "feature": "main.export.Save_20figure.fileName",
+  "type": "text"
+ },
+ "axis.x.position-type": {
+  "path": [
+   "xAxis",
+   "Axis",
+   "position-type"
+  ],
+  "feature": "main.xAxis.Axis.position-type",
+  "type": "opt"
+ },
+ "axis.x.offset": {
+  "path": [
+   "xAxis",
+   "Axis",
+   "offset"
+  ],
+  "feature": "main.xAxis.Axis.offset",
+  "type": "seq"
+ },
+ "axis.x.scale-type": {
+  "path": [
+   "xAxis",
+   "Axis",
+   "scale-type"
+  ],
+  "feature": "main.xAxis.Axis.scale-type",
+  "type": "opt"
+ },
+ "axis.x.ticks.visible": {
+  "path": [
+   "xAxis",
+   "Text style",
+   "switch"
+  ],
+  "feature": "main.xAxis.Text_20style.switch",
+  "type": "check"
+ },
+ "axis.x.ticks.rotation": {
+  "path": [
+   "xAxis",
+   "Text style",
+   "rotate"
+  ],
+  "feature": "main.xAxis.Text_20style.rotate",
+  "type": "seq"
+ },
+ "axis.x.ticks.size": {
+  "path": [
+   "xAxis",
+   "Text style",
+   "font-size"
+  ],
+  "feature": "main.xAxis.Text_20style.font-size",
+  "type": "seq"
+ },
+ "axis.x.ticks.fill": {
+  "path": [
+   "xAxis",
+   "Text style",
+   "fill"
+  ],
+  "feature": "main.xAxis.Text_20style.fill",
+  "type": "color"
+ },
+ "axis.x.ticks.weight": {
+  "path": [
+   "xAxis",
+   "Text style",
+   "font-weight"
+  ],
+  "feature": "main.xAxis.Text_20style.font-weight",
+  "type": "opt"
+ },
+ "axis.x.ticks.anchor": {
+  "path": [
+   "xAxis",
+   "Text style",
+   "text-anchor"
+  ],
+  "feature": "main.xAxis.Text_20style.text-anchor",
+  "type": "opt"
+ },
+ "axis.x.ticks.style": {
+  "path": [
+   "xAxis",
+   "Text style",
+   "font-style"
+  ],
+  "feature": "main.xAxis.Text_20style.font-style",
+  "type": "opt"
+ },
+ "axis.x.ticks.offset": {
+  "path": [
+   "xAxis",
+   "Text style",
+   "offset"
+  ],
+  "feature": "main.xAxis.Text_20style.offset",
+  "type": "seq"
+ },
+ "axis.x.stroke": {
+  "path": [
+   "xAxis",
+   "Tick",
+   "stroke"
+  ],
+  "feature": "main.xAxis.Tick.stroke",
+  "type": "color"
+ },
+ "axis.x.strokeWidth": {
+  "path": [
+   "xAxis",
+   "Tick",
+   "stroke-width"
+  ],
+  "feature": "main.xAxis.Tick.stroke-width",
+  "type": "seq"
+ },
+ "axis.x.strokeOpacity": {
+  "path": [
+   "xAxis",
+   "Tick",
+   "stroke-opacity"
+  ],
+  "feature": "main.xAxis.Tick.stroke-opacity",
+  "type": "seq"
+ },
+ "axis.x.tick-length": {
+  "path": [
+   "xAxis",
+   "Tick",
+   "tick-length"
+  ],
+  "feature": "main.xAxis.Tick.tick-length",
+  "type": "seq"
+ },
+ "axis.x.tick-orientation": {
+  "path": [
+   "xAxis",
+   "Tick",
+   "tick-orientation"
+  ],
+  "feature": "main.xAxis.Tick.tick-orientation",
+  "type": "opt"
+ },
+ "axis.x.tickSizeOuter": {
+  "path": [
+   "xAxis",
+   "Tick",
+   "tickSizeOuter"
+  ],
+  "feature": "main.xAxis.Tick.tickSizeOuter",
+  "type": "check"
+ },
+ "axis.x.tickValues": {
+  "path": [
+   "xAxis",
+   "Tick",
+   "tickValues"
+  ],
+  "feature": "main.xAxis.Tick.tickValues",
+  "type": "text"
+ },
+ "axis.x.tickFormat": {
+  "path": [
+   "xAxis",
+   "Tick",
+   "tickFormat"
+  ],
+  "feature": "main.xAxis.Tick.tickFormat",
+  "type": "text"
+ },
+ "axis.x.removePath": {
+  "path": [
+   "xAxis",
+   "Tick",
+   "removePath"
+  ],
+  "feature": "main.xAxis.Tick.removePath",
+  "type": "check"
+ },
+ "axis.x.removeTick": {
+  "path": [
+   "xAxis",
+   "Tick",
+   "removeTick"
+  ],
+  "feature": "main.xAxis.Tick.removeTick",
+  "type": "check"
+ },
+ "axis.x.min": {
+  "path": [
+   "xAxis",
+   "Tick",
+   "min-value"
+  ],
+  "feature": "main.xAxis.Tick.min-value",
+  "type": "seq"
+ },
+ "axis.x.max": {
+  "path": [
+   "xAxis",
+   "Tick",
+   "max-value"
+  ],
+  "feature": "main.xAxis.Tick.max-value",
+  "type": "seq"
+ },
+ "axis.x.grid.visible": {
+  "path": [
+   "xAxis",
+   "Grid",
+   "switch"
+  ],
+  "feature": "main.xAxis.Grid.switch",
+  "type": "check"
+ },
+ "axis.x.grid.stroke": {
+  "path": [
+   "xAxis",
+   "Grid",
+   "stroke"
+  ],
+  "feature": "main.xAxis.Grid.stroke",
+  "type": "color"
+ },
+ "axis.x.grid.strokeWidth": {
+  "path": [
+   "xAxis",
+   "Grid",
+   "stroke-width"
+  ],
+  "feature": "main.xAxis.Grid.stroke-width",
+  "type": "seq"
+ },
+ "axis.x.grid.strokeOpacity": {
+  "path": [
+   "xAxis",
+   "Grid",
+   "stroke-opacity"
+  ],
+  "feature": "main.xAxis.Grid.stroke-opacity",
+  "type": "seq"
+ },
+ "axis.x.title.text": {
+  "path": [
+   "xAxis",
+   "Label",
+   "text"
+  ],
+  "feature": "main.xAxis.Label.text",
+  "type": "text"
+ },
+ "axis.x.title.offset": {
+  "path": [
+   "xAxis",
+   "Label",
+   "offset"
+  ],
+  "feature": "main.xAxis.Label.offset",
+  "type": "seq"
+ },
+ "axis.x.title.size": {
+  "path": [
+   "xAxis",
+   "Label",
+   "font-size"
+  ],
+  "feature": "main.xAxis.Label.font-size",
+  "type": "seq"
+ },
+ "axis.x.title.fill": {
+  "path": [
+   "xAxis",
+   "Label",
+   "fill"
+  ],
+  "feature": "main.xAxis.Label.fill",
+  "type": "color"
+ },
+ "axis.x.title.weight": {
+  "path": [
+   "xAxis",
+   "Label",
+   "font-weight"
+  ],
+  "feature": "main.xAxis.Label.font-weight",
+  "type": "opt"
+ },
+ "axis.x.title.style": {
+  "path": [
+   "xAxis",
+   "Label",
+   "font-style"
+  ],
+  "feature": "main.xAxis.Label.font-style",
+  "type": "opt"
+ },
+ "axis.y.position-type": {
+  "path": [
+   "yAxis",
+   "Axis",
+   "position-type"
+  ],
+  "feature": "main.yAxis.Axis.position-type",
+  "type": "opt"
+ },
+ "axis.y.offset": {
+  "path": [
+   "yAxis",
+   "Axis",
+   "offset"
+  ],
+  "feature": "main.yAxis.Axis.offset",
+  "type": "seq"
+ },
+ "axis.y.scale-type": {
+  "path": [
+   "yAxis",
+   "Axis",
+   "scale-type"
+  ],
+  "feature": "main.yAxis.Axis.scale-type",
+  "type": "opt"
+ },
+ "axis.y.ticks.visible": {
+  "path": [
+   "yAxis",
+   "Text style",
+   "switch"
+  ],
+  "feature": "main.yAxis.Text_20style.switch",
+  "type": "check"
+ },
+ "axis.y.ticks.rotation": {
+  "path": [
+   "yAxis",
+   "Text style",
+   "rotate"
+  ],
+  "feature": "main.yAxis.Text_20style.rotate",
+  "type": "seq"
+ },
+ "axis.y.ticks.size": {
+  "path": [
+   "yAxis",
+   "Text style",
+   "font-size"
+  ],
+  "feature": "main.yAxis.Text_20style.font-size",
+  "type": "seq"
+ },
+ "axis.y.ticks.fill": {
+  "path": [
+   "yAxis",
+   "Text style",
+   "fill"
+  ],
+  "feature": "main.yAxis.Text_20style.fill",
+  "type": "color"
+ },
+ "axis.y.ticks.weight": {
+  "path": [
+   "yAxis",
+   "Text style",
+   "font-weight"
+  ],
+  "feature": "main.yAxis.Text_20style.font-weight",
+  "type": "opt"
+ },
+ "axis.y.ticks.anchor": {
+  "path": [
+   "yAxis",
+   "Text style",
+   "text-anchor"
+  ],
+  "feature": "main.yAxis.Text_20style.text-anchor",
+  "type": "opt"
+ },
+ "axis.y.ticks.style": {
+  "path": [
+   "yAxis",
+   "Text style",
+   "font-style"
+  ],
+  "feature": "main.yAxis.Text_20style.font-style",
+  "type": "opt"
+ },
+ "axis.y.ticks.offset": {
+  "path": [
+   "yAxis",
+   "Text style",
+   "offset"
+  ],
+  "feature": "main.yAxis.Text_20style.offset",
+  "type": "seq"
+ },
+ "axis.y.stroke": {
+  "path": [
+   "yAxis",
+   "Tick",
+   "stroke"
+  ],
+  "feature": "main.yAxis.Tick.stroke",
+  "type": "color"
+ },
+ "axis.y.strokeWidth": {
+  "path": [
+   "yAxis",
+   "Tick",
+   "stroke-width"
+  ],
+  "feature": "main.yAxis.Tick.stroke-width",
+  "type": "seq"
+ },
+ "axis.y.strokeOpacity": {
+  "path": [
+   "yAxis",
+   "Tick",
+   "stroke-opacity"
+  ],
+  "feature": "main.yAxis.Tick.stroke-opacity",
+  "type": "seq"
+ },
+ "axis.y.tick-length": {
+  "path": [
+   "yAxis",
+   "Tick",
+   "tick-length"
+  ],
+  "feature": "main.yAxis.Tick.tick-length",
+  "type": "seq"
+ },
+ "axis.y.tick-orientation": {
+  "path": [
+   "yAxis",
+   "Tick",
+   "tick-orientation"
+  ],
+  "feature": "main.yAxis.Tick.tick-orientation",
+  "type": "opt"
+ },
+ "axis.y.tickSizeOuter": {
+  "path": [
+   "yAxis",
+   "Tick",
+   "tickSizeOuter"
+  ],
+  "feature": "main.yAxis.Tick.tickSizeOuter",
+  "type": "check"
+ },
+ "axis.y.tickValues": {
+  "path": [
+   "yAxis",
+   "Tick",
+   "tickValues"
+  ],
+  "feature": "main.yAxis.Tick.tickValues",
+  "type": "text"
+ },
+ "axis.y.tickFormat": {
+  "path": [
+   "yAxis",
+   "Tick",
+   "tickFormat"
+  ],
+  "feature": "main.yAxis.Tick.tickFormat",
+  "type": "text"
+ },
+ "axis.y.removePath": {
+  "path": [
+   "yAxis",
+   "Tick",
+   "removePath"
+  ],
+  "feature": "main.yAxis.Tick.removePath",
+  "type": "check"
+ },
+ "axis.y.removeTick": {
+  "path": [
+   "yAxis",
+   "Tick",
+   "removeTick"
+  ],
+  "feature": "main.yAxis.Tick.removeTick",
+  "type": "check"
+ },
+ "axis.y.min": {
+  "path": [
+   "yAxis",
+   "Tick",
+   "min-value"
+  ],
+  "feature": "main.yAxis.Tick.min-value",
+  "type": "seq"
+ },
+ "axis.y.max": {
+  "path": [
+   "yAxis",
+   "Tick",
+   "max-value"
+  ],
+  "feature": "main.yAxis.Tick.max-value",
+  "type": "seq"
+ },
+ "axis.y.grid.visible": {
+  "path": [
+   "yAxis",
+   "Grid",
+   "switch"
+  ],
+  "feature": "main.yAxis.Grid.switch",
+  "type": "check"
+ },
+ "axis.y.grid.stroke": {
+  "path": [
+   "yAxis",
+   "Grid",
+   "stroke"
+  ],
+  "feature": "main.yAxis.Grid.stroke",
+  "type": "color"
+ },
+ "axis.y.grid.strokeWidth": {
+  "path": [
+   "yAxis",
+   "Grid",
+   "stroke-width"
+  ],
+  "feature": "main.yAxis.Grid.stroke-width",
+  "type": "seq"
+ },
+ "axis.y.grid.strokeOpacity": {
+  "path": [
+   "yAxis",
+   "Grid",
+   "stroke-opacity"
+  ],
+  "feature": "main.yAxis.Grid.stroke-opacity",
+  "type": "seq"
+ },
+ "axis.y.title.text": {
+  "path": [
+   "yAxis",
+   "Label",
+   "text"
+  ],
+  "feature": "main.yAxis.Label.text",
+  "type": "text"
+ },
+ "axis.y.title.y": {
+  "path": [
+   "yAxis",
+   "Label",
+   "y"
+  ],
+  "feature": "main.yAxis.Label.y",
+  "type": "seq"
+ },
+ "axis.y.title.size": {
+  "path": [
+   "yAxis",
+   "Label",
+   "font-size"
+  ],
+  "feature": "main.yAxis.Label.font-size",
+  "type": "seq"
+ },
+ "axis.y.title.fill": {
+  "path": [
+   "yAxis",
+   "Label",
+   "fill"
+  ],
+  "feature": "main.yAxis.Label.fill",
+  "type": "color"
+ },
+ "axis.y.title.weight": {
+  "path": [
+   "yAxis",
+   "Label",
+   "font-weight"
+  ],
+  "feature": "main.yAxis.Label.font-weight",
+  "type": "opt"
+ },
+ "axis.y.title.style": {
+  "path": [
+   "yAxis",
+   "Label",
+   "font-style"
+  ],
+  "feature": "main.yAxis.Label.font-style",
+  "type": "opt"
+ },
+ "axis.y.break.visible": {
+  "path": [
+   "yAxis",
+   "Axis break",
+   "switch"
+  ],
+  "feature": "main.yAxis.Axis_20break.switch",
+  "type": "check"
+ },
+ "yAxis.Axisbreak.start": {
+  "path": [
+   "yAxis",
+   "Axis break",
+   "start"
+  ],
+  "feature": "main.yAxis.Axis_20break.start",
+  "type": "seq"
+ },
+ "yAxis.Axisbreak.end": {
+  "path": [
+   "yAxis",
+   "Axis break",
+   "end"
+  ],
+  "feature": "main.yAxis.Axis_20break.end",
+  "type": "seq"
+ },
+ "yAxis.Axisbreak.gap": {
+  "path": [
+   "yAxis",
+   "Axis break",
+   "gap"
+  ],
+  "feature": "main.yAxis.Axis_20break.gap",
+  "type": "seq"
+ },
+ "yAxis.Axisbreak.intervals": {
+  "path": [
+   "yAxis",
+   "Axis break",
+   "intervals"
+  ],
+  "feature": "main.yAxis.Axis_20break.intervals",
+  "type": "intervals"
+ },
+ "yAxis.Axisbreak.weights": {
+  "path": [
+   "yAxis",
+   "Axis break",
+   "weights"
+  ],
+  "feature": "main.yAxis.Axis_20break.weights",
+  "type": "weights"
+ },
+ "title.visible": {
+  "path": [
+   "title",
+   "Title",
+   "switch"
+  ],
+  "feature": "main.title.Title.switch",
+  "type": "check"
+ },
+ "title.text": {
+  "path": [
+   "title",
+   "Title text",
+   "text"
+  ],
+  "feature": "main.title.Title_20text.text",
+  "type": "text"
+ },
+ "title.size": {
+  "path": [
+   "title",
+   "Title text",
+   "font-size"
+  ],
+  "feature": "main.title.Title_20text.font-size",
+  "type": "seq"
+ },
+ "title.fill": {
+  "path": [
+   "title",
+   "Title text",
+   "fill"
+  ],
+  "feature": "main.title.Title_20text.fill",
+  "type": "color"
+ },
+ "title.weight": {
+  "path": [
+   "title",
+   "Title text",
+   "font-weight"
+  ],
+  "feature": "main.title.Title_20text.font-weight",
+  "type": "opt"
+ },
+ "title.anchor": {
+  "path": [
+   "title",
+   "Title text",
+   "text-anchor"
+  ],
+  "feature": "main.title.Title_20text.text-anchor",
+  "type": "opt"
+ },
+ "title.style": {
+  "path": [
+   "title",
+   "Title text",
+   "font-style"
+  ],
+  "feature": "main.title.Title_20text.font-style",
+  "type": "opt"
+ },
+ "title.y": {
+  "path": [
+   "title",
+   "Title text",
+   "y"
+  ],
+  "feature": "main.title.Title_20text.y",
+  "type": "seq"
+ },
+ "title.Background.visible": {
+  "path": [
+   "title",
+   "Background",
+   "switch"
+  ],
+  "feature": "main.title.Background.switch",
+  "type": "check"
+ },
+ "title.Background.height": {
+  "path": [
+   "title",
+   "Background",
+   "height"
+  ],
+  "feature": "main.title.Background.height",
+  "type": "seq"
+ },
+ "title.Background.fill": {
+  "path": [
+   "title",
+   "Background",
+   "fill"
+  ],
+  "feature": "main.title.Background.fill",
+  "type": "color"
+ },
+ "title.Background.opacity": {
+  "path": [
+   "title",
+   "Background",
+   "fill-opacity"
+  ],
+  "feature": "main.title.Background.fill-opacity",
+  "type": "seq"
+ },
+ "title.Background.stroke": {
+  "path": [
+   "title",
+   "Background",
+   "stroke"
+  ],
+  "feature": "main.title.Background.stroke",
+  "type": "color"
+ },
+ "title.Background.strokeWidth": {
+  "path": [
+   "title",
+   "Background",
+   "stroke-width"
+  ],
+  "feature": "main.title.Background.stroke-width",
+  "type": "seq"
+ },
+ "title.Background.strokeOpacity": {
+  "path": [
+   "title",
+   "Background",
+   "stroke-opacity"
+  ],
+  "feature": "main.title.Background.stroke-opacity",
+  "type": "seq"
+ },
+ "rightTitle.visible": {
+  "path": [
+   "right title",
+   "Title",
+   "switch"
+  ],
+  "feature": "main.right_20title.Title.switch",
+  "type": "check"
+ },
+ "rightTitle.text": {
+  "path": [
+   "right title",
+   "Title text",
+   "text"
+  ],
+  "feature": "main.right_20title.Title_20text.text",
+  "type": "text"
+ },
+ "rightTitle.size": {
+  "path": [
+   "right title",
+   "Title text",
+   "font-size"
+  ],
+  "feature": "main.right_20title.Title_20text.font-size",
+  "type": "seq"
+ },
+ "rightTitle.fill": {
+  "path": [
+   "right title",
+   "Title text",
+   "fill"
+  ],
+  "feature": "main.right_20title.Title_20text.fill",
+  "type": "color"
+ },
+ "rightTitle.weight": {
+  "path": [
+   "right title",
+   "Title text",
+   "font-weight"
+  ],
+  "feature": "main.right_20title.Title_20text.font-weight",
+  "type": "opt"
+ },
+ "rightTitle.anchor": {
+  "path": [
+   "right title",
+   "Title text",
+   "text-anchor"
+  ],
+  "feature": "main.right_20title.Title_20text.text-anchor",
+  "type": "opt"
+ },
+ "rightTitle.style": {
+  "path": [
+   "right title",
+   "Title text",
+   "font-style"
+  ],
+  "feature": "main.right_20title.Title_20text.font-style",
+  "type": "opt"
+ },
+ "rightTitle.x": {
+  "path": [
+   "right title",
+   "Title text",
+   "x"
+  ],
+  "feature": "main.right_20title.Title_20text.x",
+  "type": "seq"
+ },
+ "righttitle.Background.visible": {
+  "path": [
+   "right title",
+   "Background",
+   "switch"
+  ],
+  "feature": "main.right_20title.Background.switch",
+  "type": "check"
+ },
+ "righttitle.Background.width": {
+  "path": [
+   "right title",
+   "Background",
+   "width"
+  ],
+  "feature": "main.right_20title.Background.width",
+  "type": "seq"
+ },
+ "righttitle.Background.fill": {
+  "path": [
+   "right title",
+   "Background",
+   "fill"
+  ],
+  "feature": "main.right_20title.Background.fill",
+  "type": "color"
+ },
+ "righttitle.Background.opacity": {
+  "path": [
+   "right title",
+   "Background",
+   "fill-opacity"
+  ],
+  "feature": "main.right_20title.Background.fill-opacity",
+  "type": "seq"
+ },
+ "righttitle.Background.stroke": {
+  "path": [
+   "right title",
+   "Background",
+   "stroke"
+  ],
+  "feature": "main.right_20title.Background.stroke",
+  "type": "color"
+ },
+ "righttitle.Background.strokeWidth": {
+  "path": [
+   "right title",
+   "Background",
+   "stroke-width"
+  ],
+  "feature": "main.right_20title.Background.stroke-width",
+  "type": "seq"
+ },
+ "righttitle.Background.strokeOpacity": {
+  "path": [
+   "right title",
+   "Background",
+   "stroke-opacity"
+  ],
+  "feature": "main.right_20title.Background.stroke-opacity",
+  "type": "seq"
+ },
+ "background.Background.visible": {
+  "path": [
+   "background",
+   "Background",
+   "switch"
+  ],
+  "feature": "main.background.Background.switch",
+  "type": "check"
+ },
+ "background.Background.fill": {
+  "path": [
+   "background",
+   "Background",
+   "fill"
+  ],
+  "feature": "main.background.Background.fill",
+  "type": "color"
+ },
+ "background.Background.opacity": {
+  "path": [
+   "background",
+   "Background",
+   "fill-opacity"
+  ],
+  "feature": "main.background.Background.fill-opacity",
+  "type": "seq"
+ },
+ "bar.orientation": {
+  "path": [
+   "bar",
+   "Orientation",
+   "type"
+  ],
+  "feature": "main.bar.orientation",
+  "type": "opt"
+ },
+ "bar.gap": {
+  "path": [
+   "bar",
+   "Bar style",
+   "padding"
+  ],
+  "feature": "main.bar.Bar_20style.padding",
+  "type": "seq"
+ },
+ "bar.opacity": {
+  "path": [
+   "bar",
+   "Bar style",
+   "fill-opacity"
+  ],
+  "feature": "main.bar.Bar_20style.fill-opacity",
+  "type": "seq"
+ },
+ "bar.stroke": {
+  "path": [
+   "bar",
+   "Bar style",
+   "stroke"
+  ],
+  "feature": "main.bar.Bar_20style.stroke",
+  "type": "color"
+ },
+ "bar.strokeWidth": {
+  "path": [
+   "bar",
+   "Bar style",
+   "stroke-width"
+  ],
+  "feature": "main.bar.Bar_20style.stroke-width",
+  "type": "seq"
+ },
+ "bar.strokeOpacity": {
+  "path": [
+   "bar",
+   "Bar style",
+   "stroke-opacity"
+  ],
+  "feature": "main.bar.Bar_20style.stroke-opacity",
+  "type": "seq"
+ },
+ "bar.rx": {
+  "path": [
+   "bar",
+   "Bar style",
+   "rx"
+  ],
+  "feature": "main.bar.Bar_20style.rx",
+  "type": "seq"
+ },
+ "bar.ry": {
+  "path": [
+   "bar",
+   "Bar style",
+   "ry"
+  ],
+  "feature": "main.bar.Bar_20style.ry",
+  "type": "seq"
+ },
+ "bar.pure": {
+  "path": [
+   "bar",
+   "Pure color",
+   "switch"
+  ],
+  "feature": "main.bar.Pure_20color.switch",
+  "type": "check"
+ },
+ "bar.fill": {
+  "path": [
+   "bar",
+   "Pure color",
+   "fill"
+  ],
+  "feature": "main.bar.fill",
+  "type": "color"
+ },
+ "bar.Colorset.color": {
+  "path": [
+   "bar",
+   "Color set",
+   "color"
+  ],
+  "feature": "main.bar.Color_20set.color",
+  "type": "palette"
+ },
+ "bar.Barcolor.visible": {
+  "path": [
+   "bar",
+   "Bar color",
+   "switch"
+  ],
+  "feature": "main.bar.Bar_20color.switch",
+  "type": "check"
+ },
+ "bar.Barcolor.colorByKey": {
+  "path": [
+   "bar",
+   "Bar color",
+   "{category}"
+  ],
+  "feature": "main.bar.Bar_20color.{category}",
+  "type": "color"
+ },
+ "bar.labels.visible": {
+  "path": [
+   "bar",
+   "Bar text",
+   "switch"
+  ],
+  "feature": "main.bar.Bar_20text.switch",
+  "type": "check"
+ },
+ "bar.labels.size": {
+  "path": [
+   "bar",
+   "Bar text",
+   "font-size"
+  ],
+  "feature": "main.bar.Bar_20text.font-size",
+  "type": "seq"
+ },
+ "bar.labels.fill": {
+  "path": [
+   "bar",
+   "Bar text",
+   "fill"
+  ],
+  "feature": "main.bar.Bar_20text.fill",
+  "type": "color"
+ },
+ "bar.labels.weight": {
+  "path": [
+   "bar",
+   "Bar text",
+   "font-weight"
+  ],
+  "feature": "main.bar.Bar_20text.font-weight",
+  "type": "opt"
+ },
+ "bar.labels.style": {
+  "path": [
+   "bar",
+   "Bar text",
+   "font-style"
+  ],
+  "feature": "main.bar.Bar_20text.font-style",
+  "type": "opt"
+ },
+ "bar.labels.x": {
+  "path": [
+   "bar",
+   "Bar text",
+   "x"
+  ],
+  "feature": "main.bar.Bar_20text.x",
+  "type": "seq"
+ },
+ "bar.labels.y": {
+  "path": [
+   "bar",
+   "Bar text",
+   "y"
+  ],
+  "feature": "main.bar.Bar_20text.y",
+  "type": "seq"
+ },
+ "bar.labels.value-format": {
+  "path": [
+   "bar",
+   "Bar text",
+   "value-format"
+  ],
+  "feature": "main.bar.Bar_20text.value-format",
+  "type": "text"
+ },
+ "bar.Patterntype.pattern": {
+  "path": [
+   "bar",
+   "Pattern type",
+   "pattern"
+  ],
+  "feature": "main.bar.Pattern_20type.pattern",
+  "type": "opt"
+ },
+ "bar.Patternstyle.spacing": {
+  "path": [
+   "bar",
+   "Pattern style",
+   "spacing"
+  ],
+  "feature": "main.bar.Pattern_20style.spacing",
+  "type": "seq"
+ },
+ "bar.Patternstyle.stroke": {
+  "path": [
+   "bar",
+   "Pattern style",
+   "stroke"
+  ],
+  "feature": "main.bar.Pattern_20style.stroke",
+  "type": "color"
+ },
+ "bar.Patternstyle.fill": {
+  "path": [
+   "bar",
+   "Pattern style",
+   "fill"
+  ],
+  "feature": "main.bar.Pattern_20style.fill",
+  "type": "color"
+ },
+ "bar.Patternstyle.strokeWidth": {
+  "path": [
+   "bar",
+   "Pattern style",
+   "stroke-width"
+  ],
+  "feature": "main.bar.Pattern_20style.stroke-width",
+  "type": "seq"
+ },
+ "bar.Patternstyle.strokeOpacity": {
+  "path": [
+   "bar",
+   "Pattern style",
+   "stroke-opacity"
+  ],
+  "feature": "main.bar.Pattern_20style.stroke-opacity",
+  "type": "seq"
+ },
+ "color.Colorcategory.color": {
+  "path": [
+   "color",
+   "Color category",
+   "color"
+  ],
+  "feature": "layer.categoryColorBlock.color.Color_20category.color",
+  "type": "palette"
+ },
+ "color.Customcolor.visible": {
+  "path": [
+   "color",
+   "Custom color",
+   "switch"
+  ],
+  "feature": "layer.categoryColorBlock.color.Custom_20color.switch",
+  "type": "check"
+ },
+ "color.Customcolor.colorByKey": {
+  "path": [
+   "color",
+   "Custom color",
+   "{category}"
+  ],
+  "feature": "layer.categoryColorBlock.color.Custom_20color.{category}",
+  "type": "color"
+ },
+ "color.Colorgradient.visible": {
+  "path": [
+   "color",
+   "Color gradient",
+   "switch"
+  ],
+  "feature": "layer.categoryColorBlock.color.Color_20gradient.switch",
+  "type": "check"
+ },
+ "color.Colorgradient.reverse": {
+  "path": [
+   "color",
+   "Color gradient",
+   "reverse"
+  ],
+  "feature": "layer.categoryColorBlock.color.Color_20gradient.reverse",
+  "type": "check"
+ },
+ "block.block.position": {
+  "path": [
+   "block",
+   "block",
+   "position"
+  ],
+  "feature": "layer.categoryColorBlock.block.block.position",
+  "type": "opt"
+ },
+ "block.block.y": {
+  "path": [
+   "block",
+   "block",
+   "y"
+  ],
+  "feature": "layer.categoryColorBlock.block.block.y",
+  "type": "seq"
+ },
+ "block.block.height": {
+  "path": [
+   "block",
+   "block",
+   "height"
+  ],
+  "feature": "layer.categoryColorBlock.block.block.height",
+  "type": "seq"
+ },
+ "block.block.padding": {
+  "path": [
+   "block",
+   "block",
+   "padding"
+  ],
+  "feature": "layer.categoryColorBlock.block.block.padding",
+  "type": "seq"
+ },
+ "block.block.opacity": {
+  "path": [
+   "block",
+   "block",
+   "fill-opacity"
+  ],
+  "feature": "layer.categoryColorBlock.block.block.fill-opacity",
+  "type": "seq"
+ },
+ "block.block.stroke": {
+  "path": [
+   "block",
+   "block",
+   "stroke"
+  ],
+  "feature": "layer.categoryColorBlock.block.block.stroke",
+  "type": "color"
+ },
+ "block.block.stroke-type": {
+  "path": [
+   "block",
+   "block",
+   "stroke-type"
+  ],
+  "feature": "layer.categoryColorBlock.block.block.stroke-type",
+  "type": "opt"
+ },
+ "block.block.strokeWidth": {
+  "path": [
+   "block",
+   "block",
+   "stroke-width"
+  ],
+  "feature": "layer.categoryColorBlock.block.block.stroke-width",
+  "type": "seq"
+ },
+ "block.block.rx": {
+  "path": [
+   "block",
+   "block",
+   "rx"
+  ],
+  "feature": "layer.categoryColorBlock.block.block.rx",
+  "type": "seq"
+ },
+ "block.block.ry": {
+  "path": [
+   "block",
+   "block",
+   "ry"
+  ],
+  "feature": "layer.categoryColorBlock.block.block.ry",
+  "type": "seq"
+ },
+ "layer.labels.visible": {
+  "path": [
+   "block",
+   "text",
+   "switch"
+  ],
+  "feature": "layer.categoryColorBlock.block.text.switch",
+  "type": "check"
+ },
+ "layer.labels.size": {
+  "path": [
+   "block",
+   "text",
+   "font-size"
+  ],
+  "feature": "layer.categoryColorBlock.block.text.font-size",
+  "type": "seq"
+ },
+ "layer.labels.fill": {
+  "path": [
+   "block",
+   "text",
+   "fill"
+  ],
+  "feature": "layer.categoryColorBlock.block.text.fill",
+  "type": "color"
+ },
+ "layer.labels.fill-as-block": {
+  "path": [
+   "block",
+   "text",
+   "fill-as-block"
+  ],
+  "feature": "layer.categoryColorBlock.block.text.fill-as-block",
+  "type": "check"
+ },
+ "layer.labels.weight": {
+  "path": [
+   "block",
+   "text",
+   "font-weight"
+  ],
+  "feature": "layer.categoryColorBlock.block.text.font-weight",
+  "type": "opt"
+ },
+ "layer.labels.anchor": {
+  "path": [
+   "block",
+   "text",
+   "text-anchor"
+  ],
+  "feature": "layer.categoryColorBlock.block.text.text-anchor",
+  "type": "opt"
+ },
+ "layer.labels.style": {
+  "path": [
+   "block",
+   "text",
+   "font-style"
+  ],
+  "feature": "layer.categoryColorBlock.block.text.font-style",
+  "type": "opt"
+ },
+ "layer.labels.rotation": {
+  "path": [
+   "block",
+   "text",
+   "rotate"
+  ],
+  "feature": "layer.categoryColorBlock.block.text.rotate",
+  "type": "seq"
+ },
+ "layer.labels.y": {
+  "path": [
+   "block",
+   "text",
+   "y"
+  ],
+  "feature": "layer.categoryColorBlock.block.text.y",
+  "type": "seq"
+ },
+ "layer.legend.visible": {
+  "path": [
+   "legend",
+   "Legend",
+   "switch"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Legend.switch",
+  "type": "check"
+ },
+ "layer.legend.title.text": {
+  "path": [
+   "legend",
+   "Legend title",
+   "text"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Legend_20title.text",
+  "type": "text"
+ },
+ "layer.legend.title.size": {
+  "path": [
+   "legend",
+   "Legend title",
+   "font-size"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Legend_20title.font-size",
+  "type": "seq"
+ },
+ "layer.legend.title.fill": {
+  "path": [
+   "legend",
+   "Legend title",
+   "fill"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Legend_20title.fill",
+  "type": "color"
+ },
+ "layer.legend.title.weight": {
+  "path": [
+   "legend",
+   "Legend title",
+   "font-weight"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Legend_20title.font-weight",
+  "type": "opt"
+ },
+ "layer.legend.title.anchor": {
+  "path": [
+   "legend",
+   "Legend title",
+   "text-anchor"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Legend_20title.text-anchor",
+  "type": "opt"
+ },
+ "layer.legend.title.style": {
+  "path": [
+   "legend",
+   "Legend title",
+   "font-style"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Legend_20title.font-style",
+  "type": "opt"
+ },
+ "layer.legend.title.x": {
+  "path": [
+   "legend",
+   "Legend title",
+   "x"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Legend_20title.x",
+  "type": "seq"
+ },
+ "layer.legend.title.y": {
+  "path": [
+   "legend",
+   "Legend title",
+   "y"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Legend_20title.y",
+  "type": "seq"
+ },
+ "legend.Square.spacing": {
+  "path": [
+   "legend",
+   "Square",
+   "spacing"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Square.spacing",
+  "type": "seq"
+ },
+ "legend.Square.size": {
+  "path": [
+   "legend",
+   "Square",
+   "size"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Square.size",
+  "type": "seq"
+ },
+ "legend.Square.opacity": {
+  "path": [
+   "legend",
+   "Square",
+   "fill-opacity"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Square.fill-opacity",
+  "type": "seq"
+ },
+ "legend.Square.stroke": {
+  "path": [
+   "legend",
+   "Square",
+   "stroke"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Square.stroke",
+  "type": "color"
+ },
+ "legend.Square.strokeWidth": {
+  "path": [
+   "legend",
+   "Square",
+   "stroke-width"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Square.stroke-width",
+  "type": "seq"
+ },
+ "legend.Square.strokeOpacity": {
+  "path": [
+   "legend",
+   "Square",
+   "stroke-opacity"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Square.stroke-opacity",
+  "type": "seq"
+ },
+ "legend.Square.rx": {
+  "path": [
+   "legend",
+   "Square",
+   "rx"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Square.rx",
+  "type": "seq"
+ },
+ "legend.Square.ry": {
+  "path": [
+   "legend",
+   "Square",
+   "ry"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Square.ry",
+  "type": "seq"
+ },
+ "layer.legend.items.size": {
+  "path": [
+   "legend",
+   "Text style",
+   "font-size"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Text_20style.font-size",
+  "type": "seq"
+ },
+ "layer.legend.items.fill": {
+  "path": [
+   "legend",
+   "Text style",
+   "fill"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Text_20style.fill",
+  "type": "color"
+ },
+ "layer.legend.items.weight": {
+  "path": [
+   "legend",
+   "Text style",
+   "font-weight"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Text_20style.font-weight",
+  "type": "opt"
+ },
+ "layer.legend.items.anchor": {
+  "path": [
+   "legend",
+   "Text style",
+   "text-anchor"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Text_20style.text-anchor",
+  "type": "opt"
+ },
+ "layer.legend.items.style": {
+  "path": [
+   "legend",
+   "Text style",
+   "font-style"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Text_20style.font-style",
+  "type": "opt"
+ },
+ "layer.legend.items.x": {
+  "path": [
+   "legend",
+   "Text style",
+   "x"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Text_20style.x",
+  "type": "seq"
+ },
+ "legend.Layout.columns": {
+  "path": [
+   "legend",
+   "Layout",
+   "columns"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Layout.columns",
+  "type": "seq"
+ },
+ "legend.Layout.spacing": {
+  "path": [
+   "legend",
+   "Layout",
+   "spacing"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Layout.spacing",
+  "type": "seq"
+ },
+ "legend.Layout.reverseOrder": {
+  "path": [
+   "legend",
+   "Layout",
+   "reverseOrder"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Layout.reverseOrder",
+  "type": "check"
+ },
+ "legend.Position.x": {
+  "path": [
+   "legend",
+   "Position",
+   "x"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Position.x",
+  "type": "seq"
+ },
+ "legend.Position.y": {
+  "path": [
+   "legend",
+   "Position",
+   "y"
+  ],
+  "feature": "layer.categoryColorBlock.legend.Position.y",
+  "type": "seq"
+ },
+ "block.block.x": {
+  "path": [
+   "block",
+   "block",
+   "x"
+  ],
+  "feature": "layer.categoryColorBlock.block.block.x",
+  "type": "seq"
+ },
+ "block.block.width": {
+  "path": [
+   "block",
+   "block",
+   "width"
+  ],
+  "feature": "layer.categoryColorBlock.block.block.width",
+  "type": "seq"
+ },
+ "layer.labels.x": {
+  "path": [
+   "block",
+   "text",
+   "x"
+  ],
+  "feature": "layer.categoryColorBlock.block.text.x",
+  "type": "seq"
+ }
+}
