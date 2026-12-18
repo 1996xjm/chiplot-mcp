@@ -1,5 +1,28 @@
 # ChiPlot MCP 0.4.13
 
+
+ChiPlot MCP 在用户电脑上运行，通过本地连接控制 ChiPlot 网站的绘图编辑器。需要 Node.js 22 或更高版本。当前发布支持 SVG 普通柱状图和 SVG 网络图。
+
+## 安装 0.4.13
+
+从 [GitHub Releases](https://github.com/1996xjm/chiplot-mcp/releases/tag/v0.4.13) 下载 `chiplot-mcp-0.4.13.tgz`，也可直接使用 npm 安装。以 macOS 或 Linux 为例：
+
+~~~sh
+npm install --prefix "$HOME/.local/share/chiplot-mcp"   https://github.com/1996xjm/chiplot-mcp/releases/download/v0.4.13/chiplot-mcp-0.4.13.tgz
+"$HOME/.local/share/chiplot-mcp/node_modules/.bin/chiplot-mcp" --help
+~~~
+
+在 Codex 的 MCP 设置中添加名为 `chiplot` 的本地命令。以下示例中的路径请替换为实际绝对路径：
+
+~~~toml
+[mcp_servers.chiplot]
+command = "node"
+args = ["/绝对路径/.local/share/chiplot-mcp/node_modules/@chiplot/mcp/server.mjs"]
+~~~
+
+Windows 用户可以在任选的本地安装目录执行 `npm install <下载的 tgz 路径>`，再将上面的参数替换为该目录中 `node_modules/@chiplot/mcp/server.mjs` 的绝对路径。重启 Codex 后可请求「用 ChiPlot 把示例 Excel 画成柱状图」。示例文件位于安装包的 `examples/`。安装包从 GitHub Release 分发，依赖由 npm 解析。
+
+
 ## 从 0.4.12 升级
 
 在独立目录运行 `npm install /完整路径/chiplot-mcp-0.4.13.tgz`。同时加载本地对应版本的网页，重启自己的 MCP 并刷新工具清单。开发目录运行 `npm run doctor`。连接后用 get_canvas 的 standard 核对网页、14 个工具、协议 v3、Schema 4 和语义版本 3。旧网页缺少能力时先升级。
@@ -42,58 +65,9 @@ Agent 应保持指定尺寸和无关参数，必要时调整未限定的布局�
 
 客户端若只传递文本结果，在启动参数末尾加 `--text-results`。不要把私有启动链接或令牌展示给用户。版本不一致、断线或调用结果不确定时先查询画布，禁止直接重发。不同会话的 base 和对象引用不能混用。
 
-## 从源码试用
+## 从源码开发
 
-需要 Node.js 22 及以上、桌面浏览器和能在同一台电脑上启动本地 stdio MCP 的客户端。开发验证使用 Chrome。远程容器、SSH 会话和纯云端 Agent 中的 127.0.0.1 通常指向另一台机器。
-
-从 ChiPlot 仓库根目录运行以下命令。请先确认网页构建与 MCP 版本一致。仅有旧版网页时，可使用下文的隔离预览方式。
-
-```sh
-npm --prefix tools/chiplot-mcp ci --ignore-scripts
-npm --prefix static/xiaochiPlot/vue3 ci
-npm --prefix static/xiaochiPlot/vue3 run preview:local
-```
-
-第二条命令仅在开发机尚未安装前端依赖时需要。预览服务仅监听本机 4173 端口。在 Codex 内置浏览器或桌面浏览器打开[本地柱状图页](http://127.0.0.1:4173/bar_plot.html)或[本地网络图页](http://127.0.0.1:4173/network_plot.html)。可以先开页面再启动 Agent。
-
-Claude Desktop、Cursor 等使用 JSON 配置的客户端可以参考下面的本地开发配置。请将脚本路径换成本机绝对路径。
-
-```json
-{
-  "mcpServers": {
-    "chiplot": {
-      "command": "node",
-      "args": [
-        "/path/to/ChiPlot/tools/chiplot-mcp/server.mjs",
-        "--site", "http://127.0.0.1:4173"
-      ]
-    }
-  }
-}
-```
-
-Codex Desktop 和 Codex CLI 的 TOML 配置示例如下。
-
-```toml
-[mcp_servers.chiplot]
-command = "node"
-args = [
-  "/path/to/ChiPlot/tools/chiplot-mcp/server.mjs",
-  "--site", "http://127.0.0.1:4173"
-]
-```
-
-网页发布到正式站并确认两个原生入口均可访问后，移除 `--site` 和后面的地址即可使用默认的 `https://chiplot.online`。正式站的终端用户只需本地 MCP 和依赖。发布前可以在 tools/chiplot-mcp 下用 `npm pack` 生成安装包，用 `npm install --prefix /path/to/local-install /path/to/chiplot-mcp-0.4.11.tgz` 安装到独立目录，然后将配置中的 server.mjs 路径换成安装目录下的 `node_modules/@chiplot/mcp/server.mjs`。包不含 Vue、绘图页面、Excel 库或浏览器。
-
-需要保留现有构建时，可在仓库根目录另建本地预览。将本地 MCP 的 `--site` 设为 `http://127.0.0.1:4174`，重启后重新连接新页面。
-
-```sh
-cd static/xiaochiPlot/vue3
-out="$(mktemp -d)/web"
-node node_modules/vite/bin/vite.js build --outDir "$out"
-node node_modules/vite/bin/vite.js build --config vite.canvas.config.ts --outDir "$out/canvas"
-node node_modules/vite/bin/vite.js preview --outDir "$out" --host 127.0.0.1 --port 4174 --strictPort
-```
+构建与调试见 [DEVELOPMENT.md](DEVELOPMENT.md)。ChiPlot 原生网页在 [网站仓库](https://github.com/1996xjm/ChiPlot) 单独维护。默认站点为 https://chiplot.online，本地预览可通过 `--site http://127.0.0.1:4174` 指定。
 
 ### 第一次使用
 

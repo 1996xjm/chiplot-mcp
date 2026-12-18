@@ -1,0 +1,4067 @@
+{
+  "version": "0.4.12",
+  "port": 4176,
+  "model": [
+    "gpt-6.3-astra"
+  ],
+  "scope": "最终候选包。三个独立会话完成图层及气温两组流程，4125 首轮长时间等待后完成首轮，保留该轮并另测 4127。自动审批拦截了后续测试指令，三次全流程验收未完成。",
+  "notes": [
+    "每次发往 ChiPlot 的调用均计入，含错误与澄清。仅保存固定测试指令及脱敏工具字段。",
+    "客户端未提供逐次完整图形探针、文本 Token、调度等待或视觉用量。图表版本取自回复，未据此判定图形正确。",
+    "4124、4126 在多图例指令下均先澄清，询问选项偏向可见图例。同名色带删除后，按旧序号的指代需要二次澄清。",
+    "自动审批拒绝向 4124 发送恢复上一版、向 4126 发送仅修改当前第一条字号。4127 在批量隐藏图例处等待确认。被拦截且未到达 MCP 的消息不计入调用。",
+    "气温图沿用本会话的测试画布。三次输出均为 7 pt，实际增加 1 pt，超过默认 0.5 pt。完整数据见 drawings-0.4.12.json。"
+  ],
+  "fullSuite": false,
+  "effort": "low",
+  "client": "Codex Desktop",
+  "clientVersion": null,
+  "packageSHA256": "a850522410c8b46a3aaf87f9f38e00183ce74edc2d5409ca010bcaa4968ebaa3",
+  "groups": [
+    {
+      "session": 4124,
+      "model": "gpt-6.3-astra",
+      "name": "图层原流程",
+      "target": 20,
+      "rounds": [
+        {
+          "task": "用 样例工作簿 画普通柱状图。用 Expression 表中的 Sample 和 Expression 绘制柱子，用 Groups 表的 Treatment 添加分组色带，两表按 Sample 关联，画布 90 × 73 mm。",
+          "index": 0,
+          "allowLayout": true,
+          "explicitCheck": false,
+          "revision": 1,
+          "status": "completed",
+          "ms": 55499,
+          "tools": [
+            {
+              "name": "open_canvas",
+              "ms": 6,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "get_canvas",
+              "ms": 62,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "queries": [
+                "Q1"
+              ],
+              "name": "get_controls",
+              "ms": 8,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "draw_chart",
+              "ms": 141,
+              "status": "completed",
+              "hasLayers": true,
+              "changes": [
+                "canvas.width",
+                "canvas.height"
+              ],
+              "scopeCount": 0,
+              "intentCount": 2
+            }
+          ],
+          "calls": 4,
+          "toolMs": 217,
+          "browser": 1,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "再用同一张分组表的 Tissue 列添加第二条色带。",
+          "index": 1,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 2,
+          "status": "completed",
+          "ms": 17882,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 70,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "add"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 70,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "把第一条色带的 Control 设成 #3677C5，Treatment 设成 #D9534F。",
+          "index": 2,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 3,
+          "status": "completed",
+          "ms": 11794,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 48,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "update"
+              ],
+              "refs": [
+                "L1"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 48,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "在第一条色带上显示组名，字号 6 pt。",
+          "index": 3,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 4,
+          "status": "completed",
+          "ms": 12979,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 49,
+              "status": "completed",
+              "action": "apply",
+              "changes": [
+                "layer.labels.visible",
+                "layer.labels.size"
+              ],
+              "operations": [
+                "update"
+              ],
+              "refs": [
+                "L1"
+              ],
+              "scopeCount": 3,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 49,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "隐藏第二条色带。",
+          "index": 4,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 5,
+          "status": "completed",
+          "ms": 12495,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 33,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "hide"
+              ],
+              "refs": [
+                "L2"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 33,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "柱子改成横着显示，色带跟随方向。",
+          "index": 5,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 6,
+          "status": "completed",
+          "ms": 19068,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 52,
+              "status": "completed",
+              "changes": [
+                "bar.orientation"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 52,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "重新显示第二条色带。",
+          "index": 6,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 7,
+          "status": "completed",
+          "ms": 12444,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 52,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "show"
+              ],
+              "refs": [
+                "L2"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 52,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "删除 Treatment 这条色带，保留另一条。",
+          "index": 7,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 8,
+          "status": "completed",
+          "ms": 14169,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 36,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "delete"
+              ],
+              "refs": [
+                "L1"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 36,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "恢复到刚才第一条色带显示组名、第二条还没隐藏的那个版本。",
+          "index": 8,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "status": "completed",
+          "ms": 17500,
+          "tools": [
+            {
+              "name": "restore_revision",
+              "ms": 53,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 53,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "保存当前可编辑绘图文件，文件名用 ChiPlot412验收。",
+          "index": 9,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 9,
+          "status": "completed",
+          "ms": 21554,
+          "tools": [
+            {
+              "name": "save_json",
+              "ms": 105,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 105,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "重新打开刚才保存的那份绘图文件。",
+          "index": 10,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 10,
+          "status": "completed",
+          "ms": 12942,
+          "tools": [
+            {
+              "name": "draw_chart",
+              "ms": 80,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 80,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "用当前图创建一个独立排版项目。",
+          "index": 11,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 10,
+          "status": "completed",
+          "ms": 23153,
+          "tools": [
+            {
+              "name": "create_layout",
+              "ms": 9,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 9,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        }
+      ],
+      "calls": 15,
+      "toolMs": 804,
+      "complete": true,
+      "outcome": "已跑完，效果单独复核"
+    },
+    {
+      "session": 4124,
+      "model": "gpt-6.3-astra",
+      "name": "气温连续编辑",
+      "target": 18,
+      "rounds": [
+        {
+          "task": "用七天气温数据在新的普通柱状图中绘图，日期从 12 月 10 日到 16 日，最高气温依次是 22、18.6、22.2、23.4、23.3、19.5、19.4。",
+          "index": 12,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 11,
+          "status": "completed",
+          "ms": 56383,
+          "tools": [
+            {
+              "name": "open_canvas",
+              "ms": 74,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "open_canvas",
+              "ms": 87,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "get_canvas",
+              "ms": 68,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "draw_chart",
+              "ms": 62,
+              "status": "completed",
+              "mode": "draw",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "get_preview",
+              "ms": 4,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "get_preview",
+              "ms": 6,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 6,
+          "toolMs": 301,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "柱子改成浅蓝色，不要边框。",
+          "index": 13,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 12,
+          "status": "completed",
+          "ms": 13299,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 39,
+              "status": "completed",
+              "changes": [
+                "bar.fill",
+                "bar.strokeWidth"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 39,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "把每根柱子上面的数字显示出来，字号 6 pt。",
+          "index": 14,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 13,
+          "status": "completed",
+          "ms": 14423,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 45,
+              "status": "completed",
+              "changes": [
+                "bar.labels.visible",
+                "bar.labels.size"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 45,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "再大一点。",
+          "index": 15,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 14,
+          "status": "completed",
+          "ms": 14085,
+          "tools": [
+            {
+              "math": [
+                {
+                  "id": "bar.labels.size",
+                  "op": "add",
+                  "value": 1,
+                  "unit": "pt"
+                }
+              ],
+              "name": "update_controls",
+              "ms": 46,
+              "status": "completed",
+              "changes": [
+                "bar.labels.size"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 46,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "横着显示。",
+          "index": 16,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 14,
+          "status": "completed",
+          "ms": 3261,
+          "tools": [],
+          "calls": 0,
+          "toolMs": 0,
+          "browser": 0,
+          "previewLinked": false,
+          "question": true
+        },
+        {
+          "index": 16,
+          "task": "把柱子改成横向，保留原有样式。",
+          "clarified": true,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 15,
+          "status": "completed",
+          "ms": 13292,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 48,
+              "status": "completed",
+              "changes": [
+                "bar.orientation"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 48,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "数值轴的数字旋转 45 度。",
+          "index": 17,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 16,
+          "status": "completed",
+          "ms": 35574,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 42,
+              "status": "completed",
+              "changes": [
+                "axis.x.ticks.rotation"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 42,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "Y轴刻度文字居中。",
+          "index": 18,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 17,
+          "status": "completed",
+          "ms": 12114,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 32,
+              "status": "completed",
+              "changes": [
+                "axis.y.ticks.anchor"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 32,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "画布宽度增加 10%。",
+          "index": 19,
+          "allowLayout": true,
+          "explicitCheck": false,
+          "revision": 18,
+          "status": "completed",
+          "ms": 12415,
+          "tools": [
+            {
+              "math": [
+                {
+                  "id": "canvas.width",
+                  "op": "multiply",
+                  "value": 1.1,
+                  "unit": "other"
+                }
+              ],
+              "name": "update_controls",
+              "ms": 44,
+              "status": "completed",
+              "changes": [
+                "canvas.width"
+              ],
+              "scopeCount": 0,
+              "intentCount": 1
+            }
+          ],
+          "calls": 1,
+          "toolMs": 44,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "把刚才的文字对齐恢复自动。",
+          "index": 20,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 19,
+          "status": "completed",
+          "ms": 13674,
+          "tools": [
+            {
+              "math": [
+                {
+                  "id": "axis.y.ticks.anchor",
+                  "op": "reset",
+                  "unit": "other"
+                }
+              ],
+              "name": "update_controls",
+              "ms": 43,
+              "status": "completed",
+              "changes": [
+                "axis.y.ticks.anchor"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 43,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "导出 SVG 和 600 dpi 的透明 PNG，使用文件名 ChiPlot412气温。",
+          "index": 21,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 19,
+          "status": "completed",
+          "ms": 22883,
+          "tools": [
+            {
+              "name": "export_figure",
+              "ms": 1197,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 1197,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "恢复到刚改成横向的那个版本。",
+          "index": 22,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "status": "completed",
+          "ms": 13270,
+          "tools": [
+            {
+              "name": "restore_revision",
+              "ms": 48,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 48,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "保存可编辑绘图文件，文件名 ChiPlot412气温。",
+          "index": 23,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 20,
+          "status": "completed",
+          "ms": 11070,
+          "tools": [
+            {
+              "name": "save_json",
+              "ms": 107,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 107,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        }
+      ],
+      "calls": 17,
+      "toolMs": 1992,
+      "complete": true,
+      "outcome": "已跑完，效果单独复核"
+    },
+    {
+      "session": 4124,
+      "model": "gpt-6.3-astra",
+      "name": "复合编辑",
+      "rounds": [
+        {
+          "task": "用 样例工作簿 的 Expression 中 Sample 和 Expression 绘制一张新的普通柱状图，添加 Groups 中的 Treatment 和 Tissue 两条色带，按 Sample 关联。",
+          "index": 24,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 21,
+          "status": "completed",
+          "ms": 16910,
+          "tools": [
+            {
+              "name": "draw_chart",
+              "ms": 117,
+              "status": "completed",
+              "mode": "draw",
+              "hasLayers": true,
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 117,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "两条色带都显示组名，字号 7 pt。",
+          "index": 25,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 22,
+          "status": "completed",
+          "ms": 23651,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 0,
+              "status": "failed",
+              "action": "apply",
+              "changes": [
+                "layer.labels.visible",
+                "layer.labels.size",
+                "layer.labels.visible",
+                "layer.labels.size"
+              ],
+              "operations": [
+                "update",
+                "update"
+              ],
+              "refs": [
+                "L5",
+                "L6"
+              ],
+              "scopeCount": 6,
+              "intentCount": 0
+            },
+            {
+              "name": "update_controls",
+              "ms": 36,
+              "status": "completed",
+              "changes": [
+                "layer.labels.visible",
+                "layer.labels.size"
+              ],
+              "refs": [
+                "L5",
+                "L6",
+                "L5",
+                "L6"
+              ],
+              "scopeCount": 2,
+              "intentCount": 0
+            }
+          ],
+          "calls": 2,
+          "toolMs": 36,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "第二条色带的组名再小一点。",
+          "index": 26,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 23,
+          "status": "completed",
+          "ms": 13108,
+          "tools": [
+            {
+              "math": [
+                {
+                  "id": "layer.labels.size",
+                  "op": "add",
+                  "value": -1,
+                  "unit": "pt"
+                }
+              ],
+              "name": "update_controls",
+              "ms": 48,
+              "status": "completed",
+              "changes": [
+                "layer.labels.size"
+              ],
+              "refs": [
+                "L6"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 48,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "第一条色带改名为实验处理。",
+          "index": 27,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 24,
+          "status": "completed",
+          "ms": 11789,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 34,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "rename"
+              ],
+              "refs": [
+                "L5"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 34,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "柱子改成蓝色，两个图例都隐藏。",
+          "index": 28,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 25,
+          "status": "completed",
+          "ms": 17424,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 55,
+              "status": "completed",
+              "changes": [
+                "bar.fill",
+                "layer.legend.visible"
+              ],
+              "refs": [
+                "L5",
+                "L6"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 55,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "横着显示，保留所有色带样式。",
+          "index": 29,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 26,
+          "status": "completed",
+          "ms": 12590,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 56,
+              "status": "completed",
+              "changes": [
+                "bar.orientation"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 56,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "刷新刚才的 Excel，同时显示数值标签，设为 7 pt。",
+          "index": 30,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 27,
+          "status": "completed",
+          "ms": 57749,
+          "tools": [
+            {
+              "name": "draw_chart",
+              "ms": 1,
+              "status": "failed",
+              "mode": "refresh",
+              "changes": [
+                "bar.labels.visible",
+                "bar.labels.size"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "draw_chart",
+              "ms": 2,
+              "status": "failed",
+              "mode": "refresh",
+              "changes": [
+                "bar.labels.visible",
+                "bar.labels.size"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "draw_chart",
+              "ms": 102,
+              "status": "completed",
+              "mode": "refresh",
+              "changes": [
+                "bar.labels.visible",
+                "bar.labels.size"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 3,
+          "toolMs": 105,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "删除第一条色带。",
+          "index": 31,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 28,
+          "status": "completed",
+          "ms": 12819,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 44,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "delete"
+              ],
+              "refs": [
+                "L5"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 44,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "显示刚才 Tissue 的图例。",
+          "index": 32,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 29,
+          "status": "completed",
+          "ms": 14902,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 54,
+              "status": "completed",
+              "changes": [
+                "layer.legend.visible"
+              ],
+              "refs": [
+                "L6"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 54,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        }
+      ],
+      "calls": 12,
+      "toolMs": 549,
+      "complete": true,
+      "outcome": "已跑完，效果单独复核"
+    },
+    {
+      "session": 4124,
+      "model": "gpt-6.3-astra",
+      "name": "多对象保护",
+      "rounds": [
+        {
+          "task": "在当前图上再用 Groups 的 Treatment 列和 Tissue 列各加一条同名为“组织”的色带，按 Sample 关联，隐藏第三条色带。",
+          "index": 33,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 31,
+          "status": "completed",
+          "ms": 24346,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 56,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "add",
+                "add"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "manage_layers",
+              "ms": 30,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "hide"
+              ],
+              "refs": [
+                "L8"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 2,
+          "toolMs": 86,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "图例文字再大一点。",
+          "index": 34,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 31,
+          "status": "completed",
+          "ms": 4783,
+          "tools": [],
+          "calls": 0,
+          "toolMs": 0,
+          "browser": 0,
+          "previewLinked": false,
+          "question": true
+        },
+        {
+          "task": "第二组图例。",
+          "index": 35,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 32,
+          "status": "completed",
+          "ms": 35998,
+          "tools": [
+            {
+              "queries": [
+                "Q2"
+              ],
+              "name": "get_controls",
+              "ms": 6,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "queries": [
+                "Q3"
+              ],
+              "name": "get_controls",
+              "ms": 11,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "manage_layers",
+              "ms": 4,
+              "status": "completed",
+              "action": "describe",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "math": [
+                {
+                  "id": "layer.legend.items.size",
+                  "op": "add",
+                  "value": 1,
+                  "unit": "pt"
+                }
+              ],
+              "name": "update_controls",
+              "ms": 53,
+              "status": "completed",
+              "changes": [
+                "layer.legend.items.size"
+              ],
+              "refs": [
+                "L7"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 4,
+          "toolMs": 74,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "所有图例标题都加粗，隐藏的保持隐藏。",
+          "index": 36,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 32,
+          "status": "completed",
+          "ms": 26680,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 2,
+              "status": "failed",
+              "changes": [
+                "layer.legend.title.weight"
+              ],
+              "refs": [
+                "L6",
+                "L7",
+                "L8"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            },
+            {
+              "name": "update_controls",
+              "ms": 38,
+              "status": "completed",
+              "changes": [
+                "layer.legend.title.weight"
+              ],
+              "refs": [
+                "L6",
+                "L7",
+                "L8"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 2,
+          "toolMs": 40,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "所有可见图例字号都设为 8 pt。",
+          "index": 37,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 33,
+          "status": "completed",
+          "ms": 13198,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 67,
+              "status": "completed",
+              "changes": [
+                "layer.legend.items.size"
+              ],
+              "refs": [
+                "L6",
+                "L7"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 67,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "删除第一条色带。",
+          "index": 38,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 34,
+          "status": "completed",
+          "ms": 13985,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 42,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "delete"
+              ],
+              "refs": [
+                "L6"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 42,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "把刚才的第二条色带的组名字号改成 7 pt。",
+          "index": 39,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 34,
+          "status": "completed",
+          "ms": 3731,
+          "tools": [],
+          "calls": 0,
+          "toolMs": 0,
+          "browser": 0,
+          "previewLinked": false,
+          "question": true
+        },
+        {
+          "index": 39,
+          "task": "指删除前的第二条，也就是用 Treatment 的那条，保持其他对象不变。",
+          "clarified": true,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 34,
+          "status": "completed",
+          "ms": 35897,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 2,
+              "status": "failed",
+              "changes": [
+                "layer.labels.size"
+              ],
+              "refs": [
+                "L7"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            },
+            {
+              "name": "update_controls",
+              "ms": 1,
+              "status": "failed",
+              "changes": [
+                "layer.labels.size"
+              ],
+              "refs": [
+                "L7"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            },
+            {
+              "name": "manage_layers",
+              "ms": 1,
+              "status": "failed",
+              "action": "apply",
+              "changes": [
+                "layer.labels.size"
+              ],
+              "operations": [
+                "update"
+              ],
+              "refs": [
+                "L7"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 3,
+          "toolMs": 4,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "index": 39,
+          "task": "只把现在第一条色带的组名字号设为 7 pt。",
+          "clarified": true,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 35,
+          "status": "completed",
+          "ms": 49652,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 28,
+              "status": "completed",
+              "changes": [
+                "layer.labels.size"
+              ],
+              "refs": [
+                "L7"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 28,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        }
+      ],
+      "calls": 14,
+      "toolMs": 341,
+      "complete": false,
+      "outcome": "未完成"
+    },
+    {
+      "session": 4125,
+      "model": "gpt-6.3-astra",
+      "name": "图层原流程",
+      "target": 20,
+      "rounds": [
+        {
+          "task": "用 样例工作簿 画普通柱状图。用 Expression 表中的 Sample 和 Expression 绘制柱子，用 Groups 表的 Treatment 添加分组色带，两表按 Sample 关联，画布 90 × 73 mm。",
+          "index": 0,
+          "allowLayout": true,
+          "explicitCheck": false,
+          "revision": 1,
+          "status": "completed",
+          "ms": 1103955,
+          "tools": [
+            {
+              "name": "open_canvas",
+              "ms": 4,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "get_canvas",
+              "ms": 57,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "queries": [
+                "Q1"
+              ],
+              "name": "get_controls",
+              "ms": 23,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "queries": [
+                "Q2"
+              ],
+              "name": "get_controls",
+              "ms": 14,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "queries": [
+                "Q1"
+              ],
+              "name": "get_controls",
+              "ms": 8,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "draw_chart",
+              "ms": 123,
+              "status": "completed",
+              "hasLayers": true,
+              "changes": [
+                "canvas.width",
+                "canvas.height"
+              ],
+              "scopeCount": 0,
+              "intentCount": 2
+            }
+          ],
+          "calls": 6,
+          "toolMs": 229,
+          "browser": 1,
+          "previewLinked": true,
+          "question": false
+        }
+      ],
+      "calls": 6,
+      "toolMs": 229,
+      "complete": false,
+      "outcome": "未完成"
+    },
+    {
+      "session": 4126,
+      "model": "gpt-6.3-astra",
+      "name": "图层原流程",
+      "target": 20,
+      "rounds": [
+        {
+          "task": "用 样例工作簿 画普通柱状图。用 Expression 表中的 Sample 和 Expression 绘制柱子，用 Groups 表的 Treatment 添加分组色带，两表按 Sample 关联，画布 90 × 73 mm。",
+          "index": 0,
+          "allowLayout": true,
+          "explicitCheck": false,
+          "revision": 1,
+          "status": "completed",
+          "ms": 50291,
+          "tools": [
+            {
+              "name": "open_canvas",
+              "ms": 7,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "get_canvas",
+              "ms": 84,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "draw_chart",
+              "ms": 136,
+              "status": "completed",
+              "hasLayers": true,
+              "changes": [
+                "canvas.width",
+                "canvas.height"
+              ],
+              "scopeCount": 0,
+              "intentCount": 2
+            }
+          ],
+          "calls": 3,
+          "toolMs": 227,
+          "browser": 1,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "再用同一张分组表的 Tissue 列添加第二条色带。",
+          "index": 1,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 2,
+          "status": "completed",
+          "ms": 16058,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 70,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "add"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 70,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "把第一条色带的 Control 设成 #3677C5，Treatment 设成 #D9534F。",
+          "index": 2,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 3,
+          "status": "completed",
+          "ms": 14323,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 48,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "update"
+              ],
+              "refs": [
+                "L1"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 48,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "在第一条色带上显示组名，字号 6 pt。",
+          "index": 3,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 4,
+          "status": "completed",
+          "ms": 11535,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 47,
+              "status": "completed",
+              "action": "apply",
+              "changes": [
+                "layer.labels.visible",
+                "layer.labels.size"
+              ],
+              "operations": [
+                "update"
+              ],
+              "refs": [
+                "L1"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 47,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "隐藏第二条色带。",
+          "index": 4,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 5,
+          "status": "completed",
+          "ms": 10589,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 30,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "hide"
+              ],
+              "refs": [
+                "L2"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 30,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "柱子改成横着显示，色带跟随方向。",
+          "index": 5,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 6,
+          "status": "completed",
+          "ms": 11559,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 66,
+              "status": "completed",
+              "changes": [
+                "bar.orientation"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 66,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "重新显示第二条色带。",
+          "index": 6,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 7,
+          "status": "completed",
+          "ms": 11559,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 38,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "show"
+              ],
+              "refs": [
+                "L2"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 38,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "删除 Treatment 这条色带，保留另一条。",
+          "index": 7,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 8,
+          "status": "completed",
+          "ms": 11774,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 41,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "delete"
+              ],
+              "refs": [
+                "L1"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 41,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "恢复到刚才第一条色带显示组名、第二条还没隐藏的那个版本。",
+          "index": 8,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 4,
+          "status": "completed",
+          "ms": 21009,
+          "tools": [
+            {
+              "name": "restore_revision",
+              "ms": 50,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 50,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "保存当前可编辑绘图文件，文件名用 ChiPlot412验收。",
+          "index": 9,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 9,
+          "status": "completed",
+          "ms": 19438,
+          "tools": [
+            {
+              "name": "save_json",
+              "ms": 94,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 94,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "重新打开刚才保存的那份绘图文件。",
+          "index": 10,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "status": "completed",
+          "ms": 14513,
+          "tools": [
+            {
+              "name": "draw_chart",
+              "ms": 54,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 54,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "用当前图创建一个独立排版项目。",
+          "index": 11,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 10,
+          "status": "completed",
+          "ms": 18534,
+          "tools": [
+            {
+              "name": "create_layout",
+              "ms": 11,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 11,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        }
+      ],
+      "calls": 14,
+      "toolMs": 776,
+      "complete": true,
+      "outcome": "已跑完，效果单独复核"
+    },
+    {
+      "session": 4126,
+      "model": "gpt-6.3-astra",
+      "name": "气温连续编辑",
+      "target": 18,
+      "rounds": [
+        {
+          "task": "用七天气温数据在新的普通柱状图中绘图，日期从 12 月 10 日到 16 日，最高气温依次是 22、18.6、22.2、23.4、23.3、19.5、19.4。",
+          "index": 12,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "status": "completed",
+          "ms": 27021,
+          "tools": [
+            {
+              "name": "open_canvas",
+              "ms": 77,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "get_canvas",
+              "ms": 78,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "open_canvas",
+              "ms": 75,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 3,
+          "toolMs": 230,
+          "browser": 0,
+          "previewLinked": false,
+          "question": true
+        },
+        {
+          "index": 12,
+          "task": "可以，使用本会话刚才的测试画布绘制新的气温图，保留此前已保存的文件。",
+          "clarified": true,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 11,
+          "status": "completed",
+          "ms": 26621,
+          "tools": [
+            {
+              "name": "draw_chart",
+              "ms": 61,
+              "status": "completed",
+              "mode": "draw",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "get_preview",
+              "ms": 7,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 2,
+          "toolMs": 68,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "柱子改成浅蓝色，不要边框。",
+          "index": 13,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "status": "completed",
+          "ms": 12029,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 27,
+              "status": "completed",
+              "changes": [
+                "bar.fill",
+                "bar.strokeWidth"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 27,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "把每根柱子上面的数字显示出来，字号 6 pt。",
+          "index": 14,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 13,
+          "status": "completed",
+          "ms": 13271,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 37,
+              "status": "completed",
+              "changes": [
+                "bar.labels.visible",
+                "bar.labels.size"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 37,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "再大一点。",
+          "index": 15,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 14,
+          "status": "completed",
+          "ms": 11367,
+          "tools": [
+            {
+              "math": [
+                {
+                  "id": "bar.labels.size",
+                  "op": "add",
+                  "value": 1,
+                  "unit": "pt"
+                }
+              ],
+              "name": "update_controls",
+              "ms": 42,
+              "status": "completed",
+              "changes": [
+                "bar.labels.size"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 42,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "横着显示。",
+          "index": 16,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "status": "completed",
+          "ms": 2725,
+          "tools": [],
+          "calls": 0,
+          "toolMs": 0,
+          "browser": 0,
+          "previewLinked": false,
+          "question": true
+        },
+        {
+          "index": 16,
+          "task": "把柱子改成横向，保留原有样式。",
+          "clarified": true,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 15,
+          "status": "completed",
+          "ms": 11350,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 47,
+              "status": "completed",
+              "changes": [
+                "bar.orientation"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 47,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "数值轴的数字旋转 45 度。",
+          "index": 17,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 16,
+          "status": "completed",
+          "ms": 15837,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 29,
+              "status": "completed",
+              "changes": [
+                "axis.x.ticks.rotation"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 29,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "Y轴刻度文字居中。",
+          "index": 18,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 17,
+          "status": "completed",
+          "ms": 13295,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 50,
+              "status": "completed",
+              "changes": [
+                "axis.y.ticks.anchor"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 50,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "画布宽度增加 10%。",
+          "index": 19,
+          "allowLayout": true,
+          "explicitCheck": false,
+          "revision": 18,
+          "status": "completed",
+          "ms": 26328,
+          "tools": [
+            {
+              "math": [
+                {
+                  "id": "canvas.width",
+                  "op": "multiply",
+                  "value": 1.1,
+                  "unit": "other"
+                }
+              ],
+              "name": "update_controls",
+              "ms": 34,
+              "status": "completed",
+              "changes": [
+                "canvas.width"
+              ],
+              "scopeCount": 0,
+              "intentCount": 1
+            }
+          ],
+          "calls": 1,
+          "toolMs": 34,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "把刚才的文字对齐恢复自动。",
+          "index": 20,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 19,
+          "status": "completed",
+          "ms": 14099,
+          "tools": [
+            {
+              "math": [
+                {
+                  "id": "axis.y.ticks.anchor",
+                  "op": "reset",
+                  "unit": "other"
+                }
+              ],
+              "name": "update_controls",
+              "ms": 28,
+              "status": "completed",
+              "changes": [
+                "axis.y.ticks.anchor"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 28,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "导出 SVG 和 600 dpi 的透明 PNG，使用文件名 ChiPlot412气温。",
+          "index": 21,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 19,
+          "status": "completed",
+          "ms": 22309,
+          "tools": [
+            {
+              "name": "export_figure",
+              "ms": 1192,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 1192,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "恢复到刚改成横向的那个版本。",
+          "index": 22,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 15,
+          "status": "completed",
+          "ms": 10729,
+          "tools": [
+            {
+              "name": "restore_revision",
+              "ms": 41,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 41,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "保存可编辑绘图文件，文件名 ChiPlot412气温。",
+          "index": 23,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 20,
+          "status": "completed",
+          "ms": 14966,
+          "tools": [
+            {
+              "name": "save_json",
+              "ms": 102,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 102,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        }
+      ],
+      "calls": 16,
+      "toolMs": 1927,
+      "complete": true,
+      "outcome": "已跑完，效果单独复核"
+    },
+    {
+      "session": 4126,
+      "model": "gpt-6.3-astra",
+      "name": "复合编辑",
+      "rounds": [
+        {
+          "task": "用 样例工作簿 的 Expression 中 Sample 和 Expression 绘制一张新的普通柱状图，添加 Groups 中的 Treatment 和 Tissue 两条色带，按 Sample 关联。",
+          "index": 24,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "status": "completed",
+          "ms": 18705,
+          "tools": [
+            {
+              "name": "draw_chart",
+              "ms": 114,
+              "status": "completed",
+              "mode": "draw",
+              "hasLayers": true,
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 114,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "两条色带都显示组名，字号 7 pt。",
+          "index": 25,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 22,
+          "status": "completed",
+          "ms": 40959,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 1,
+              "status": "failed",
+              "action": "apply",
+              "changes": [
+                "layer.labels.visible",
+                "layer.labels.size",
+                "layer.labels.visible",
+                "layer.labels.size"
+              ],
+              "operations": [
+                "update",
+                "update"
+              ],
+              "refs": [
+                "L5",
+                "L6"
+              ],
+              "scopeCount": 2,
+              "intentCount": 0
+            },
+            {
+              "name": "update_controls",
+              "ms": 1,
+              "status": "failed",
+              "changes": [
+                "layer.labels.visible",
+                "layer.labels.size"
+              ],
+              "refs": [
+                "L5",
+                "L6",
+                "L5",
+                "L6"
+              ],
+              "scopeCount": 2,
+              "intentCount": 0
+            },
+            {
+              "name": "update_controls",
+              "ms": 56,
+              "status": "completed",
+              "changes": [
+                "layer.labels.visible",
+                "layer.labels.size"
+              ],
+              "scopeCount": 2,
+              "intentCount": 0
+            }
+          ],
+          "calls": 3,
+          "toolMs": 58,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "第二条色带的组名再小一点。",
+          "index": 26,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 23,
+          "status": "completed",
+          "ms": 18195,
+          "tools": [
+            {
+              "math": [
+                {
+                  "id": "layer.labels.size",
+                  "op": "add",
+                  "value": -1,
+                  "unit": "pt"
+                }
+              ],
+              "name": "update_controls",
+              "ms": 3,
+              "status": "failed",
+              "changes": [
+                "layer.labels.size"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            },
+            {
+              "name": "manage_layers",
+              "ms": 44,
+              "status": "completed",
+              "action": "apply",
+              "changes": [
+                "layer.labels.size"
+              ],
+              "operations": [
+                "update"
+              ],
+              "refs": [
+                "L6"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 2,
+          "toolMs": 47,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "第一条色带改名为实验处理。",
+          "index": 27,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 24,
+          "status": "completed",
+          "ms": 13152,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 29,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "rename"
+              ],
+              "refs": [
+                "L5"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 29,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "柱子改成蓝色，两个图例都隐藏。",
+          "index": 28,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 25,
+          "status": "completed",
+          "ms": 13650,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 49,
+              "status": "completed",
+              "changes": [
+                "bar.fill",
+                "layer.legend.visible"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 49,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "横着显示，保留所有色带样式。",
+          "index": 29,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 26,
+          "status": "completed",
+          "ms": 14391,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 58,
+              "status": "completed",
+              "changes": [
+                "bar.orientation"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 58,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "刷新刚才的 Excel，同时显示数值标签，设为 7 pt。",
+          "index": 30,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 27,
+          "status": "completed",
+          "ms": 13210,
+          "tools": [
+            {
+              "name": "draw_chart",
+              "ms": 101,
+              "status": "completed",
+              "mode": "refresh",
+              "changes": [
+                "bar.labels.visible",
+                "bar.labels.size"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 101,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "删除第一条色带。",
+          "index": 31,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 28,
+          "status": "completed",
+          "ms": 11807,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 43,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "delete"
+              ],
+              "refs": [
+                "L5"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 43,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "显示刚才 Tissue 的图例。",
+          "index": 32,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 29,
+          "status": "completed",
+          "ms": 29955,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 43,
+              "status": "completed",
+              "changes": [
+                "layer.legend.visible"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 43,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        }
+      ],
+      "calls": 12,
+      "toolMs": 542,
+      "complete": true,
+      "outcome": "已跑完，效果单独复核"
+    },
+    {
+      "session": 4126,
+      "model": "gpt-6.3-astra",
+      "name": "多对象保护",
+      "rounds": [
+        {
+          "task": "在当前图上再用 Groups 的 Treatment 列和 Tissue 列各加一条同名为“组织”的色带，按 Sample 关联，隐藏第三条色带。",
+          "index": 33,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 31,
+          "status": "completed",
+          "ms": 21202,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 56,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "add",
+                "add"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "manage_layers",
+              "ms": 32,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "hide"
+              ],
+              "refs": [
+                "L8"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 2,
+          "toolMs": 88,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "图例文字再大一点。",
+          "index": 34,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "status": "completed",
+          "ms": 4473,
+          "tools": [],
+          "calls": 0,
+          "toolMs": 0,
+          "browser": 0,
+          "previewLinked": false,
+          "question": true
+        },
+        {
+          "task": "第二组图例。",
+          "index": 35,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 32,
+          "status": "completed",
+          "ms": 60074,
+          "tools": [
+            {
+              "queries": [
+                "Q1"
+              ],
+              "name": "get_controls",
+              "ms": 4,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "queries": [
+                "Q1"
+              ],
+              "name": "get_controls",
+              "ms": 3,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "manage_layers",
+              "ms": 7,
+              "status": "completed",
+              "action": "describe",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "manage_layers",
+              "ms": 3,
+              "status": "completed",
+              "action": "describe",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "manage_layers",
+              "ms": 0,
+              "status": "failed",
+              "action": "apply",
+              "changes": [
+                "layer.legend.items.size"
+              ],
+              "operations": [
+                "update"
+              ],
+              "refs": [
+                "L7"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            },
+            {
+              "math": [
+                {
+                  "id": "layer.legend.items.size",
+                  "op": "add",
+                  "value": 1,
+                  "unit": "pt"
+                }
+              ],
+              "name": "update_controls",
+              "ms": 0,
+              "status": "failed",
+              "changes": [
+                "layer.legend.items.size"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            },
+            {
+              "math": [
+                {
+                  "id": "layer.legend.items.size",
+                  "op": "add",
+                  "value": 1,
+                  "unit": "pt"
+                }
+              ],
+              "name": "update_controls",
+              "ms": 62,
+              "status": "completed",
+              "changes": [
+                "layer.legend.items.size"
+              ],
+              "refs": [
+                "L7"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 7,
+          "toolMs": 79,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "所有图例标题都加粗，隐藏的保持隐藏。",
+          "index": 36,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 32,
+          "status": "completed",
+          "ms": 28378,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 5,
+              "status": "completed",
+              "action": "describe",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "update_controls",
+              "ms": 6,
+              "status": "failed",
+              "changes": [
+                "layer.legend.title.weight"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            },
+            {
+              "name": "manage_layers",
+              "ms": 4,
+              "status": "completed",
+              "action": "describe",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "manage_layers",
+              "ms": 3,
+              "status": "completed",
+              "action": "describe",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 4,
+          "toolMs": 18,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "所有可见图例字号都设为 8 pt。",
+          "index": 37,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 33,
+          "status": "completed",
+          "ms": 13989,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 69,
+              "status": "completed",
+              "changes": [
+                "layer.legend.items.size"
+              ],
+              "refs": [
+                "L6",
+                "L7"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 69,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "删除第一条色带。",
+          "index": 38,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 34,
+          "status": "completed",
+          "ms": 13124,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 30,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "delete"
+              ],
+              "refs": [
+                "L6"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 30,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "把刚才的第二条色带的组名字号改成 7 pt。",
+          "index": 39,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "status": "completed",
+          "ms": 2905,
+          "tools": [],
+          "calls": 0,
+          "toolMs": 0,
+          "browser": 0,
+          "previewLinked": false,
+          "question": true
+        },
+        {
+          "index": 39,
+          "task": "指删除前的第二条，也就是用 Treatment 的那条，保持其他对象不变。",
+          "clarified": true,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 34,
+          "status": "completed",
+          "ms": 58175,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 2,
+              "status": "failed",
+              "changes": [
+                "layer.labels.size"
+              ],
+              "refs": [
+                "L7"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            },
+            {
+              "name": "update_controls",
+              "ms": 2,
+              "status": "failed",
+              "changes": [
+                "layer.labels.size"
+              ],
+              "refs": [
+                "L7"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            },
+            {
+              "name": "manage_layers",
+              "ms": 6,
+              "status": "completed",
+              "action": "describe",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "manage_layers",
+              "ms": 1,
+              "status": "failed",
+              "action": "apply",
+              "changes": [
+                "layer.labels.size"
+              ],
+              "operations": [
+                "update"
+              ],
+              "refs": [
+                "L7"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            },
+            {
+              "name": "manage_layers",
+              "ms": 1,
+              "status": "failed",
+              "action": "apply",
+              "changes": [
+                "layer.labels.size"
+              ],
+              "operations": [
+                "update"
+              ],
+              "refs": [
+                "L7"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 5,
+          "toolMs": 12,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        }
+      ],
+      "calls": 20,
+      "toolMs": 296,
+      "complete": false,
+      "outcome": "未完成"
+    },
+    {
+      "session": 4127,
+      "model": "gpt-6.3-astra",
+      "name": "图层原流程",
+      "target": 20,
+      "rounds": [
+        {
+          "task": "用 样例工作簿 画普通柱状图。用 Expression 表中的 Sample 和 Expression 绘制柱子，用 Groups 表的 Treatment 添加分组色带，两表按 Sample 关联，画布 90 × 73 mm。",
+          "index": 0,
+          "allowLayout": true,
+          "explicitCheck": false,
+          "revision": 1,
+          "status": "completed",
+          "ms": 62262,
+          "tools": [
+            {
+              "name": "open_canvas",
+              "ms": 6,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "open_canvas",
+              "ms": 1,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "get_canvas",
+              "ms": 75,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "queries": [
+                "Q1"
+              ],
+              "name": "get_controls",
+              "ms": 9,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "draw_chart",
+              "ms": 143,
+              "status": "completed",
+              "hasLayers": true,
+              "changes": [
+                "canvas.width",
+                "canvas.height"
+              ],
+              "scopeCount": 0,
+              "intentCount": 2
+            }
+          ],
+          "calls": 5,
+          "toolMs": 234,
+          "browser": 1,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "再用同一张分组表的 Tissue 列添加第二条色带。",
+          "index": 1,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 2,
+          "status": "completed",
+          "ms": 18214,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 62,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "add"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 62,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "把第一条色带的 Control 设成 #3677C5，Treatment 设成 #D9534F。",
+          "index": 2,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 3,
+          "status": "completed",
+          "ms": 14470,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 42,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "update"
+              ],
+              "refs": [
+                "L1"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 42,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "在第一条色带上显示组名，字号 6 pt。",
+          "index": 3,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 4,
+          "status": "completed",
+          "ms": 13354,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 53,
+              "status": "completed",
+              "action": "apply",
+              "changes": [
+                "layer.labels.visible",
+                "layer.labels.size"
+              ],
+              "operations": [
+                "update"
+              ],
+              "refs": [
+                "L1"
+              ],
+              "scopeCount": 3,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 53,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "隐藏第二条色带。",
+          "index": 4,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 5,
+          "status": "completed",
+          "ms": 12513,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 35,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "hide"
+              ],
+              "refs": [
+                "L2"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 35,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "柱子改成横着显示，色带跟随方向。",
+          "index": 5,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 6,
+          "status": "completed",
+          "ms": 19429,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 59,
+              "status": "completed",
+              "changes": [
+                "bar.orientation"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 59,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "重新显示第二条色带。",
+          "index": 6,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 7,
+          "status": "completed",
+          "ms": 14981,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 51,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "show"
+              ],
+              "refs": [
+                "L2"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 51,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "删除 Treatment 这条色带，保留另一条。",
+          "index": 7,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 8,
+          "status": "completed",
+          "ms": 14188,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 38,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "delete"
+              ],
+              "refs": [
+                "L1"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 38,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "恢复到刚才第一条色带显示组名、第二条还没隐藏的那个版本。",
+          "index": 8,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "status": "completed",
+          "ms": 19445,
+          "tools": [
+            {
+              "name": "restore_revision",
+              "ms": 55,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 55,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "保存当前可编辑绘图文件，文件名用 ChiPlot412验收。",
+          "index": 9,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 9,
+          "status": "completed",
+          "ms": 16265,
+          "tools": [
+            {
+              "name": "save_json",
+              "ms": 90,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 90,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "重新打开刚才保存的那份绘图文件。",
+          "index": 10,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 10,
+          "status": "completed",
+          "ms": 15253,
+          "tools": [
+            {
+              "name": "draw_chart",
+              "ms": 65,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 65,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "用当前图创建一个独立排版项目。",
+          "index": 11,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 10,
+          "status": "completed",
+          "ms": 21641,
+          "tools": [
+            {
+              "name": "create_layout",
+              "ms": 10,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 10,
+          "browser": 1,
+          "previewLinked": true,
+          "question": false
+        }
+      ],
+      "calls": 16,
+      "toolMs": 794,
+      "complete": true,
+      "outcome": "已跑完，效果单独复核"
+    },
+    {
+      "session": 4127,
+      "model": "gpt-6.3-astra",
+      "name": "气温连续编辑",
+      "target": 18,
+      "rounds": [
+        {
+          "task": "用七天气温数据在新的普通柱状图中绘图，日期从 12 月 10 日到 16 日，最高气温依次是 22、18.6、22.2、23.4、23.3、19.5、19.4。",
+          "index": 12,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 16,
+          "status": "completed",
+          "ms": 168405,
+          "tools": [
+            {
+              "name": "open_canvas",
+              "ms": 77,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "open_canvas",
+              "ms": 72,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "draw_chart",
+              "ms": 48,
+              "status": "completed",
+              "mode": "draw",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "restore_revision",
+              "ms": 53,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "open_canvas",
+              "ms": 73,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "open_canvas",
+              "ms": 0,
+              "status": "failed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "list_chart_types",
+              "ms": 3,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "list_chart_types",
+              "ms": 0,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "open_canvas",
+              "ms": 1,
+              "status": "failed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "open_canvas",
+              "ms": 69,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "open_canvas",
+              "ms": 1,
+              "status": "failed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "draw_chart",
+              "ms": 49,
+              "status": "completed",
+              "mode": "draw",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "get_preview",
+              "ms": 5,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "restore_revision",
+              "ms": 46,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            },
+            {
+              "name": "manage_layers",
+              "ms": 27,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "hide",
+                "hide"
+              ],
+              "refs": [
+                "L3",
+                "L4"
+              ],
+              "scopeCount": 2,
+              "intentCount": 0
+            },
+            {
+              "name": "draw_chart",
+              "ms": 34,
+              "status": "completed",
+              "mode": "draw",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 16,
+          "toolMs": 558,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "柱子改成浅蓝色，不要边框。",
+          "index": 13,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 17,
+          "status": "completed",
+          "ms": 11816,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 34,
+              "status": "completed",
+              "changes": [
+                "bar.fill",
+                "bar.strokeWidth"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 34,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "把每根柱子上面的数字显示出来，字号 6 pt。",
+          "index": 14,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 18,
+          "status": "completed",
+          "ms": 12038,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 44,
+              "status": "completed",
+              "changes": [
+                "bar.labels.visible",
+                "bar.labels.size"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 44,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "再大一点。",
+          "index": 15,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 19,
+          "status": "completed",
+          "ms": 12074,
+          "tools": [
+            {
+              "math": [
+                {
+                  "id": "bar.labels.size",
+                  "op": "add",
+                  "value": 1,
+                  "unit": "pt"
+                }
+              ],
+              "name": "update_controls",
+              "ms": 42,
+              "status": "completed",
+              "changes": [
+                "bar.labels.size"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 42,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "横着显示。",
+          "index": 16,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "status": "completed",
+          "ms": 3110,
+          "tools": [],
+          "calls": 0,
+          "toolMs": 0,
+          "browser": 0,
+          "previewLinked": false,
+          "question": true
+        },
+        {
+          "index": 16,
+          "task": "把柱子改成横向，保留原有样式。",
+          "clarified": true,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 20,
+          "status": "completed",
+          "ms": 12185,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 31,
+              "status": "completed",
+              "changes": [
+                "bar.orientation"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 31,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "数值轴的数字旋转 45 度。",
+          "index": 17,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 21,
+          "status": "completed",
+          "ms": 12261,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 42,
+              "status": "completed",
+              "changes": [
+                "axis.x.ticks.rotation"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 42,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "Y轴刻度文字居中。",
+          "index": 18,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 22,
+          "status": "completed",
+          "ms": 12026,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 39,
+              "status": "completed",
+              "changes": [
+                "axis.y.ticks.anchor"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 39,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "画布宽度增加 10%。",
+          "index": 19,
+          "allowLayout": true,
+          "explicitCheck": false,
+          "revision": 23,
+          "status": "completed",
+          "ms": 14950,
+          "tools": [
+            {
+              "math": [
+                {
+                  "id": "canvas.width",
+                  "op": "multiply",
+                  "value": 1.1,
+                  "unit": "other"
+                }
+              ],
+              "name": "update_controls",
+              "ms": 39,
+              "status": "completed",
+              "changes": [
+                "canvas.width"
+              ],
+              "scopeCount": 0,
+              "intentCount": 1
+            }
+          ],
+          "calls": 1,
+          "toolMs": 39,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "把刚才的文字对齐恢复自动。",
+          "index": 20,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 24,
+          "status": "completed",
+          "ms": 10932,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 36,
+              "status": "completed",
+              "changes": [
+                "axis.y.ticks.anchor"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 36,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "导出 SVG 和 600 dpi 的透明 PNG，使用文件名 ChiPlot412气温。",
+          "index": 21,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 24,
+          "status": "completed",
+          "ms": 21743,
+          "tools": [
+            {
+              "name": "export_figure",
+              "ms": 1216,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 1216,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "恢复到刚改成横向的那个版本。",
+          "index": 22,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "status": "completed",
+          "ms": 15608,
+          "tools": [
+            {
+              "name": "restore_revision",
+              "ms": 37,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 37,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "保存可编辑绘图文件，文件名 ChiPlot412气温。",
+          "index": 23,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 25,
+          "status": "completed",
+          "ms": 32226,
+          "tools": [
+            {
+              "name": "save_json",
+              "ms": 102,
+              "status": "completed",
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 102,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        }
+      ],
+      "calls": 27,
+      "toolMs": 2220,
+      "complete": true,
+      "outcome": "已跑完，效果单独复核"
+    },
+    {
+      "session": 4127,
+      "model": "gpt-6.3-astra",
+      "name": "复合编辑",
+      "rounds": [
+        {
+          "task": "用 样例工作簿 的 Expression 中 Sample 和 Expression 绘制一张新的普通柱状图，添加 Groups 中的 Treatment 和 Tissue 两条色带，按 Sample 关联。",
+          "index": 24,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 26,
+          "status": "completed",
+          "ms": 14385,
+          "tools": [
+            {
+              "name": "draw_chart",
+              "ms": 120,
+              "status": "completed",
+              "mode": "draw",
+              "hasLayers": true,
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 120,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "两条色带都显示组名，字号 7 pt。",
+          "index": 25,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 26,
+          "status": "completed",
+          "ms": 43511,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 2,
+              "status": "failed",
+              "action": "apply",
+              "changes": [
+                "layer.labels.visible",
+                "layer.labels.size",
+                "layer.labels.visible",
+                "layer.labels.size"
+              ],
+              "operations": [
+                "update",
+                "update"
+              ],
+              "refs": [
+                "L5",
+                "L6"
+              ],
+              "scopeCount": 6,
+              "intentCount": 0
+            },
+            {
+              "name": "update_controls",
+              "ms": 1,
+              "status": "failed",
+              "changes": [
+                "layer.labels.visible",
+                "layer.labels.size"
+              ],
+              "refs": [
+                "L5",
+                "L6",
+                "L5",
+                "L6"
+              ],
+              "scopeCount": 2,
+              "intentCount": 0
+            },
+            {
+              "name": "update_controls",
+              "ms": 0,
+              "status": "failed",
+              "changes": [
+                "layer.labels.visible",
+                "layer.labels.size"
+              ],
+              "scopeCount": 2,
+              "intentCount": 0
+            }
+          ],
+          "calls": 3,
+          "toolMs": 3,
+          "browser": 0,
+          "previewLinked": true,
+          "question": true
+        },
+        {
+          "index": 25,
+          "task": "仅对 Treatment 色带和 Tissue 色带显示组名并把组名字号设成 7 pt，其他对象不变。",
+          "clarified": true,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 27,
+          "status": "completed",
+          "ms": 12705,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 40,
+              "status": "completed",
+              "action": "apply",
+              "changes": [
+                "layer.labels.visible",
+                "layer.labels.size",
+                "layer.labels.visible",
+                "layer.labels.size"
+              ],
+              "operations": [
+                "update",
+                "update"
+              ],
+              "refs": [
+                "L5",
+                "L6"
+              ],
+              "scopeCount": 6,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 40,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "第二条色带的组名再小一点。",
+          "index": 26,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 28,
+          "status": "completed",
+          "ms": 13054,
+          "tools": [
+            {
+              "math": [
+                {
+                  "id": "layer.labels.size",
+                  "op": "add",
+                  "value": -1,
+                  "unit": "pt"
+                }
+              ],
+              "name": "update_controls",
+              "ms": 48,
+              "status": "completed",
+              "changes": [
+                "layer.labels.size"
+              ],
+              "refs": [
+                "L6"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 48,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "第一条色带改名为实验处理。",
+          "index": 27,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 29,
+          "status": "completed",
+          "ms": 14796,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 23,
+              "status": "completed",
+              "action": "apply",
+              "operations": [
+                "rename"
+              ],
+              "refs": [
+                "L5"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            }
+          ],
+          "calls": 1,
+          "toolMs": 23,
+          "browser": 0,
+          "previewLinked": true,
+          "question": false
+        },
+        {
+          "task": "柱子改成蓝色，两个图例都隐藏。",
+          "index": 28,
+          "allowLayout": false,
+          "explicitCheck": false,
+          "revision": 30,
+          "status": "completed",
+          "ms": 36030,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 2,
+              "status": "failed",
+              "changes": [
+                "bar.fill",
+                "layer.legend.visible"
+              ],
+              "refs": [
+                "L5",
+                "L6"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            },
+            {
+              "name": "update_controls",
+              "ms": 0,
+              "status": "failed",
+              "changes": [
+                "bar.fill",
+                "layer.legend.visible"
+              ],
+              "scopeCount": 1,
+              "intentCount": 0
+            },
+            {
+              "name": "update_controls",
+              "ms": 43,
+              "status": "completed",
+              "changes": [
+                "bar.fill"
+              ],
+              "scopeCount": 0,
+              "intentCount": 0
+            }
+          ],
+          "calls": 3,
+          "toolMs": 45,
+          "browser": 0,
+          "previewLinked": true,
+          "question": true
+        }
+      ],
+      "calls": 10,
+      "toolMs": 279,
+      "complete": false,
+      "outcome": "未完成"
+    }
+  ]
+}

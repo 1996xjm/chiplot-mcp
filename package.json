@@ -74,5 +74,13 @@
   },
   "devDependencies": {
     "gpt-tokenizer": "3.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1996xjm/chiplot-mcp.git"
+  },
+  "homepage": "https://github.com/1996xjm/chiplot-mcp",
+  "bugs": {
+    "url": "https://github.com/1996xjm/chiplot-mcp/issues"
   }
 }

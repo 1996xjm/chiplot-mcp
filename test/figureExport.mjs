@@ -4,9 +4,8 @@ import assert from 'node:assert/strict'
 import { mkdtemp, realpath, rm, readFile, writeFile, mkdir } from 'node:fs/promises'
 import path from 'node:path'
 import { tmpdir } from 'node:os'
-import { preview } from '../../../static/xiaochiPlot/vue3/node_modules/vite/dist/node/index.js'
 import { startClient } from './client.mjs'
-import { vue, requireVue } from './coverage/inventory/pages.mjs'
+import { vue, requireVue, preview } from './coverage/inventory/pages.mjs'
 import { plain, temperature, set } from './coverage/fixtures/bar.mjs'
 const { chromium } = requireVue('playwright-core')
 const outDir = process.env.CHIPLOT_TEST_DIST || path.join(vue, '../vue3_dist')

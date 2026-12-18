@@ -1,3 +1,5 @@
+import { webProject, webRoot } from './web-project.mjs'
+import path from 'node:path'
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { writeFileSync } from 'node:fs'
@@ -7,20 +9,18 @@ import { select } from '../targets/selectors.mjs'
 import { reserved } from './geometry-holdout.mjs'
 import { readFileSync } from 'node:fs'
 import { stripTypeScriptTypes } from 'node:module'
-const src = readFileSync(
-  new URL('../../../static/xiaochiPlot/vue3/src/agent/geometry/bounds.ts', import.meta.url),
-  'utf8',
-)
-const math = await import(
-  'data:text/javascript;base64,' + Buffer.from(stripTypeScriptTypes(src)).toString('base64')
-)
+const geometrySource = webRoot && readFileSync(path.join(webProject().vue, 'src/agent/geometry/bounds.ts'), 'utf8')
+const math = geometrySource
+  ? await import('data:text/javascript;base64,' + Buffer.from(stripTypeScriptTypes(geometrySource)).toString('base64'))
+  : {}
+const options = webRoot ? {} : { skip: 'Set CHIPLOT_WEB_ROOT to run geometry tests against the website source.' }
 const { project, intersection, analyze, space, displacement } = math
 const tests = []
 const check = (category, input, fn, split = 'development') => {
   fn()
   tests.push({ category, input, split })
 }
-test('0.4.13 structural, coordinate, privacy and recovery matrices', () => {
+test('0.4.13 structural, coordinate, privacy and recovery matrices', options, () => {
   const rect = { x: 1, y: 2, width: 12, height: 8 }
   for (let n = 1; n <= 10; n++) {
     const rows = Array.from({ length: n + 1 }, (_, i) => ({ ref: 'L' + (2 * i + 1), visible: i % 2 === 0 }))
@@ -137,12 +137,12 @@ test('0.4.13 structural, coordinate, privacy and recovery matrices', () => {
       ),
     )
 })
-test('rotated polygons can have overlapping envelopes and separate text', () => {
+test('rotated polygons can have overlapping envelopes and separate text', options, () => {
   const m = { a: 1, b: 1, c: -1, d: 1, e: 0, f: 0 },
     a = { x: 0, y: 0, width: 10, height: 1 }
   assert(!intersection(project(a, m), project({ ...a, y: 2 }, m)))
 })
-test('density caps report incomplete comparisons', () => {
+test('density caps report incomplete comparisons', options, () => {
   const { total, complete, issues } = analyze(
     [{ kind: 'text', boxes: Array(501).fill({ x: 0, y: 0, width: 10, height: 10 }) }],
     20,

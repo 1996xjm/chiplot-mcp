@@ -4,7 +4,8 @@ import { runCases } from './evaluate.mjs'
 const dir = 'coverage-report/'
 const save = (file, row) => fs.writeFileSync(dir + file + '.json', JSON.stringify(row, null, 2))
 const read = (file) => JSON.parse(fs.readFileSync(dir + file + '.json'))
-const prev = comparison(read('codex-live-0.4.12'))
+fs.mkdirSync(dir, { recursive: true })
+const prev = comparison(JSON.parse(fs.readFileSync(new URL('../historical/0.4.12/codex-live-0.4.12.json', import.meta.url))))
 const file = 'codex-live-0.4.13'
 const sample = fs.existsSync(dir + file + '.json')
   ? read(file)

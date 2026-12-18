@@ -1,13 +1,15 @@
-import { createRequire } from 'node:module'
+import { webProject, webRoot } from '../../web-project.mjs'
 import { fileURLToPath } from 'node:url'
 import path from 'node:path'
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 
 export const mcp = fileURLToPath(new URL('../../../', import.meta.url))
-export const vue = path.resolve(mcp, '../../static/xiaochiPlot/vue3')
-export const requireVue = createRequire(path.join(vue, 'package.json'))
-export const { build, loadConfigFromFile } =
-  await import('../../../../../static/xiaochiPlot/vue3/node_modules/vite/dist/node/index.js')
+export const vue = webRoot && webProject().vue
+export const requireVue = (name) => webProject().requireVue(name)
+const vite = async () => webProject().importVue('node_modules/vite/dist/node/index.js')
+export const build = async (...args) => (await vite()).build(...args)
+export const preview = async (...args) => (await vite()).preview(...args)
+const loadConfigFromFile = async (...args) => (await vite()).loadConfigFromFile(...args)
 const other = {
   figure_layout: '排版',
   index: '首页',

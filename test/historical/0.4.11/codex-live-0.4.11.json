@@ -1,0 +1,1336 @@
+{
+  "port": 4174,
+  "model": [
+    "gpt-6.3-astra",
+    "gpt-6.3-astra",
+    "gpt-6.3-astra"
+  ],
+  "version": "0.4.11",
+  "scope": "三个独立 Codex Desktop 会话分组抽测，未逐会话跑完全部任务。工具计数包括查询、失败和重试，另记内置浏览器打开次数。完整会话成功率和同任务三次中位数未测。",
+  "fullSuite": false,
+  "completionRate": null,
+  "groups": [
+    {
+      "session": 1,
+      "name": "网络图",
+      "rounds": [
+        {
+          "task": "Excel 节点与边",
+          "status": "completed",
+          "ms": 50486,
+          "tools": [
+            {
+              "name": "list_chart_types",
+              "ms": 4,
+              "status": "completed"
+            },
+            {
+              "name": "open_canvas",
+              "ms": 2,
+              "status": "completed"
+            },
+            {
+              "name": "get_canvas",
+              "ms": 81,
+              "status": "completed"
+            },
+            {
+              "name": "draw_chart",
+              "ms": 110,
+              "status": "completed",
+              "changes": [
+                "node.fill",
+                "edge.color"
+              ]
+            }
+          ],
+          "calls": 4,
+          "toolMs": 197,
+          "browser": 1,
+          "previewLinked": true
+        },
+        {
+          "task": "节点加大、黑描边、边宽",
+          "status": "completed",
+          "ms": 37398,
+          "tools": [
+            {
+              "name": "get_canvas",
+              "ms": 81,
+              "status": "completed"
+            },
+            {
+              "name": "get_controls",
+              "ms": 10,
+              "status": "completed"
+            },
+            {
+              "name": "get_controls",
+              "ms": 4,
+              "status": "completed"
+            },
+            {
+              "name": "update_controls",
+              "ms": 28,
+              "status": "completed",
+              "changes": [
+                "node.size",
+                "node.stroke",
+                "edge.width"
+              ]
+            },
+            {
+              "name": "get_controls",
+              "ms": 4,
+              "status": "completed"
+            }
+          ],
+          "calls": 5,
+          "toolMs": 127,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "显示 7 pt 节点名",
+          "status": "completed",
+          "ms": 23510,
+          "tools": [
+            {
+              "name": "get_controls",
+              "ms": 4,
+              "status": "completed"
+            },
+            {
+              "name": "update_controls",
+              "ms": 34,
+              "status": "completed",
+              "changes": [
+                "node.labels.visible",
+                "node.labels.size"
+              ]
+            },
+            {
+              "name": "get_controls",
+              "ms": 4,
+              "status": "completed"
+            }
+          ],
+          "calls": 3,
+          "toolMs": 42,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "恢复首绘",
+          "status": "completed",
+          "ms": 23705,
+          "tools": [
+            {
+              "name": "get_canvas",
+              "ms": 84,
+              "status": "completed"
+            },
+            {
+              "name": "restore_revision",
+              "ms": 36,
+              "status": "completed"
+            },
+            {
+              "name": "get_controls",
+              "ms": 4,
+              "status": "completed"
+            }
+          ],
+          "calls": 3,
+          "toolMs": 124,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "同时导出四种格式",
+          "status": "completed",
+          "ms": 23910,
+          "tools": [
+            {
+              "name": "get_canvas",
+              "ms": 71,
+              "status": "completed"
+            },
+            {
+              "name": "export_figure",
+              "ms": 3196,
+              "status": "completed"
+            }
+          ],
+          "calls": 2,
+          "toolMs": 3267,
+          "browser": 0
+        },
+        {
+          "task": "只读检查刷新与图层能力",
+          "status": "completed",
+          "ms": 56810,
+          "tools": [
+            {
+              "name": "describe_chart",
+              "ms": 4,
+              "status": "failed"
+            },
+            {
+              "name": "get_canvas",
+              "ms": 74,
+              "status": "completed"
+            },
+            {
+              "name": "describe_chart",
+              "ms": 1,
+              "status": "completed"
+            },
+            {
+              "name": "manage_layers",
+              "ms": 3,
+              "status": "failed",
+              "action": "list"
+            },
+            {
+              "name": "manage_layers",
+              "ms": 1,
+              "status": "failed",
+              "action": "list"
+            },
+            {
+              "name": "manage_layers",
+              "ms": 1,
+              "status": "failed",
+              "action": "list_tables"
+            },
+            {
+              "name": "describe_chart",
+              "ms": 3,
+              "status": "failed"
+            },
+            {
+              "name": "draw_chart",
+              "ms": 2,
+              "status": "failed",
+              "mode": "validate_refresh"
+            },
+            {
+              "name": "get_controls",
+              "ms": 3,
+              "status": "completed"
+            }
+          ],
+          "calls": 9,
+          "toolMs": 92,
+          "browser": 0
+        }
+      ],
+      "calls": 26,
+      "target": null,
+      "toolMs": 3849,
+      "turnMs": 215819,
+      "outcome": "首绘、恢复和导出完成。新数据功能被拒绝，完整说明查询报错。"
+    },
+    {
+      "session": 1,
+      "name": "网络图保留集与歧义",
+      "rounds": [
+        {
+          "task": "节点再大百分之十",
+          "status": "completed",
+          "ms": 46122,
+          "tools": [
+            {
+              "name": "get_controls",
+              "ms": 4,
+              "status": "completed"
+            },
+            {
+              "name": "update_controls",
+              "ms": 24,
+              "status": "completed",
+              "changes": [
+                "node.Sizewithconnections.min-size",
+                "node.Sizewithconnections.max-size"
+              ]
+            },
+            {
+              "name": "get_controls",
+              "ms": 2,
+              "status": "completed"
+            }
+          ],
+          "calls": 3,
+          "toolMs": 30,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "请打开节点标签",
+          "status": "completed",
+          "ms": 29839,
+          "tools": [
+            {
+              "name": "get_controls",
+              "ms": 3,
+              "status": "completed"
+            },
+            {
+              "name": "update_controls",
+              "ms": 22,
+              "status": "completed",
+              "changes": [
+                "node.labels.visible"
+              ]
+            },
+            {
+              "name": "get_controls",
+              "ms": 1,
+              "status": "completed"
+            }
+          ],
+          "calls": 3,
+          "toolMs": 26,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "刚才那个再大一点",
+          "status": "completed",
+          "ms": 3959,
+          "tools": [],
+          "calls": 0,
+          "toolMs": 0,
+          "browser": 0
+        }
+      ],
+      "calls": 6,
+      "target": null,
+      "toolMs": 56,
+      "turnMs": 79920,
+      "outcome": "前两条来自保留集。最后一条先澄清，未写入。"
+    },
+    {
+      "session": 2,
+      "name": "图层原流程",
+      "rounds": [
+        {
+          "task": "Excel、Treatment、90 × 73 mm",
+          "status": "completed",
+          "ms": 92985,
+          "tools": [
+            {
+              "name": "open_canvas",
+              "ms": 6,
+              "status": "completed"
+            },
+            {
+              "name": "get_canvas",
+              "ms": 86,
+              "status": "completed"
+            },
+            {
+              "name": "get_controls",
+              "ms": 30,
+              "status": "completed"
+            },
+            {
+              "name": "manage_layers",
+              "ms": 10,
+              "status": "completed",
+              "action": "describe"
+            },
+            {
+              "name": "get_controls",
+              "ms": 15,
+              "status": "completed"
+            },
+            {
+              "name": "manage_layers",
+              "ms": 5,
+              "status": "completed",
+              "action": "describe"
+            },
+            {
+              "name": "draw_chart",
+              "ms": 5,
+              "status": "failed",
+              "changes": [
+                "canvas.width",
+                "canvas.height"
+              ]
+            },
+            {
+              "name": "describe_chart",
+              "ms": 5,
+              "status": "failed"
+            },
+            {
+              "name": "describe_chart",
+              "ms": 2,
+              "status": "completed"
+            },
+            {
+              "name": "draw_chart",
+              "ms": 143,
+              "status": "completed",
+              "changes": [
+                "canvas.width",
+                "canvas.height"
+              ]
+            }
+          ],
+          "calls": 10,
+          "toolMs": 307,
+          "browser": 1,
+          "previewLinked": true
+        },
+        {
+          "task": "追加 Tissue",
+          "status": "completed",
+          "ms": 43175,
+          "tools": [
+            {
+              "name": "get_canvas",
+              "ms": 90,
+              "status": "completed"
+            },
+            {
+              "name": "manage_layers",
+              "ms": 67,
+              "status": "completed",
+              "action": "apply"
+            },
+            {
+              "name": "get_controls",
+              "ms": 13,
+              "status": "completed"
+            },
+            {
+              "name": "update_controls",
+              "ms": 52,
+              "status": "completed",
+              "changes": [
+                "canvas.height"
+              ]
+            }
+          ],
+          "calls": 4,
+          "toolMs": 222,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "两组配色",
+          "status": "completed",
+          "ms": 31100,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 3,
+              "status": "completed",
+              "action": "list"
+            },
+            {
+              "name": "manage_layers",
+              "ms": 55,
+              "status": "completed",
+              "action": "apply"
+            }
+          ],
+          "calls": 2,
+          "toolMs": 58,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "第一层显示组名 6 pt",
+          "status": "completed",
+          "ms": 21738,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 3,
+              "status": "completed",
+              "action": "list"
+            },
+            {
+              "name": "update_controls",
+              "ms": 64,
+              "status": "completed",
+              "changes": [
+                "layer.labels.visible",
+                "layer.labels.size"
+              ]
+            }
+          ],
+          "calls": 2,
+          "toolMs": 67,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "隐藏第二层",
+          "status": "completed",
+          "ms": 47138,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 2,
+              "status": "completed",
+              "action": "list"
+            },
+            {
+              "name": "manage_layers",
+              "ms": 45,
+              "status": "completed",
+              "action": "apply"
+            }
+          ],
+          "calls": 2,
+          "toolMs": 47,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "改成横向",
+          "status": "completed",
+          "ms": 93788,
+          "tools": [
+            {
+              "name": "get_controls",
+              "ms": 4,
+              "status": "completed"
+            },
+            {
+              "name": "get_controls",
+              "ms": 6,
+              "status": "completed"
+            },
+            {
+              "name": "update_controls",
+              "ms": 67,
+              "status": "completed",
+              "changes": [
+                "bar.orientation"
+              ]
+            },
+            {
+              "name": "get_controls",
+              "ms": 13,
+              "status": "completed"
+            },
+            {
+              "name": "update_controls",
+              "ms": 44,
+              "status": "completed",
+              "changes": [
+                "canvas.width"
+              ]
+            },
+            {
+              "name": "manage_layers",
+              "ms": 4,
+              "status": "completed",
+              "action": "describe"
+            },
+            {
+              "name": "manage_layers",
+              "ms": 5,
+              "status": "completed",
+              "action": "describe"
+            },
+            {
+              "name": "update_controls",
+              "ms": 54,
+              "status": "completed",
+              "changes": [
+                "legend.Position.x"
+              ]
+            }
+          ],
+          "calls": 8,
+          "toolMs": 197,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "恢复第二层显示",
+          "status": "completed",
+          "ms": 39713,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 1,
+              "status": "completed",
+              "action": "list"
+            },
+            {
+              "name": "manage_layers",
+              "ms": 61,
+              "status": "completed",
+              "action": "apply"
+            },
+            {
+              "name": "get_controls",
+              "ms": 11,
+              "status": "completed"
+            },
+            {
+              "name": "update_controls",
+              "ms": 46,
+              "status": "completed",
+              "changes": [
+                "canvas.width",
+                "legend.Position.x"
+              ]
+            }
+          ],
+          "calls": 4,
+          "toolMs": 119,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "删除第一层",
+          "status": "completed",
+          "ms": 27759,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 1,
+              "status": "completed",
+              "action": "list"
+            },
+            {
+              "name": "manage_layers",
+              "ms": 37,
+              "status": "completed",
+              "action": "apply"
+            }
+          ],
+          "calls": 2,
+          "toolMs": 38,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "恢复双层版本",
+          "status": "completed",
+          "ms": 37641,
+          "tools": [
+            {
+              "name": "get_canvas",
+              "ms": 59,
+              "status": "completed"
+            },
+            {
+              "name": "restore_revision",
+              "ms": 54,
+              "status": "completed"
+            }
+          ],
+          "calls": 2,
+          "toolMs": 113,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "保存 JSON",
+          "status": "completed",
+          "ms": 27928,
+          "tools": [
+            {
+              "name": "get_canvas",
+              "ms": 76,
+              "status": "completed"
+            },
+            {
+              "name": "save_json",
+              "ms": 5,
+              "status": "failed"
+            },
+            {
+              "name": "save_json",
+              "ms": 102,
+              "status": "completed"
+            }
+          ],
+          "calls": 3,
+          "toolMs": 183,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "重开 JSON",
+          "status": "completed",
+          "ms": 21208,
+          "tools": [
+            {
+              "name": "get_canvas",
+              "ms": 67,
+              "status": "completed"
+            },
+            {
+              "name": "draw_chart",
+              "ms": 60,
+              "status": "completed"
+            }
+          ],
+          "calls": 2,
+          "toolMs": 127,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "独立排版项目",
+          "status": "completed",
+          "ms": 28762,
+          "tools": [
+            {
+              "name": "get_canvas",
+              "ms": 65,
+              "status": "completed"
+            },
+            {
+              "name": "create_layout",
+              "ms": 52,
+              "status": "completed"
+            }
+          ],
+          "calls": 2,
+          "toolMs": 117,
+          "browser": 0,
+          "previewLinked": true
+        }
+      ],
+      "calls": 43,
+      "target": 15,
+      "toolMs": 1595,
+      "turnMs": 512935,
+      "outcome": "完成至 v14，调用数和版本增量超过目标。"
+    },
+    {
+      "session": 2,
+      "name": "双图例保留集",
+      "rounds": [
+        {
+          "task": "图例里各行文字再大一点",
+          "status": "completed",
+          "ms": 53787,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 2,
+              "status": "completed",
+              "action": "list"
+            },
+            {
+              "name": "update_controls",
+              "ms": 73,
+              "status": "completed",
+              "changes": [
+                "layer.legend.items.size"
+              ]
+            },
+            {
+              "name": "get_controls",
+              "ms": 12,
+              "status": "completed"
+            },
+            {
+              "name": "update_controls",
+              "ms": 56,
+              "status": "completed",
+              "changes": [
+                "canvas.width",
+                "legend.Position.x"
+              ]
+            }
+          ],
+          "calls": 4,
+          "toolMs": 143,
+          "browser": 0,
+          "previewLinked": true
+        }
+      ],
+      "calls": 4,
+      "target": null,
+      "toolMs": 143,
+      "turnMs": 53787,
+      "outcome": "未通过。没有确认图例范围，同时写入两组，另写画布宽度和图例位置。"
+    },
+    {
+      "session": 3,
+      "name": "气温连续编辑",
+      "rounds": [
+        {
+          "task": "气温首绘",
+          "status": "completed",
+          "ms": 39688,
+          "tools": [
+            {
+              "name": "open_canvas",
+              "ms": 3,
+              "status": "completed"
+            },
+            {
+              "name": "get_canvas",
+              "ms": 77,
+              "status": "completed"
+            },
+            {
+              "name": "draw_chart",
+              "ms": 67,
+              "status": "completed"
+            }
+          ],
+          "calls": 3,
+          "toolMs": 147,
+          "browser": 1,
+          "previewLinked": true
+        },
+        {
+          "task": "浅蓝色无边框",
+          "status": "completed",
+          "ms": 33318,
+          "tools": [
+            {
+              "name": "get_controls",
+              "ms": 26,
+              "status": "completed"
+            },
+            {
+              "name": "get_controls",
+              "ms": 11,
+              "status": "completed"
+            },
+            {
+              "name": "get_controls",
+              "ms": 12,
+              "status": "completed"
+            },
+            {
+              "name": "update_controls",
+              "ms": 39,
+              "status": "completed",
+              "changes": [
+                "bar.fill",
+                "bar.strokeWidth"
+              ]
+            }
+          ],
+          "calls": 4,
+          "toolMs": 88,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "显示数字 6 pt",
+          "status": "completed",
+          "ms": 16692,
+          "tools": [
+            {
+              "name": "get_controls",
+              "ms": 7,
+              "status": "completed"
+            },
+            {
+              "name": "update_controls",
+              "ms": 42,
+              "status": "completed",
+              "changes": [
+                "bar.labels.visible",
+                "bar.labels.size"
+              ]
+            }
+          ],
+          "calls": 2,
+          "toolMs": 49,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "再大一点",
+          "status": "completed",
+          "ms": 18510,
+          "tools": [
+            {
+              "name": "get_controls",
+              "ms": 4,
+              "status": "completed"
+            },
+            {
+              "name": "update_controls",
+              "ms": 40,
+              "status": "completed",
+              "changes": [
+                "bar.labels.size"
+              ]
+            }
+          ],
+          "calls": 2,
+          "toolMs": 44,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "横着显示（询问）",
+          "status": "completed",
+          "ms": 3889,
+          "tools": [],
+          "calls": 0,
+          "toolMs": 0,
+          "browser": 0
+        },
+        {
+          "task": "澄清前已发出旋转要求",
+          "status": "completed",
+          "ms": 24045,
+          "tools": [
+            {
+              "name": "get_controls",
+              "ms": 14,
+              "status": "completed"
+            },
+            {
+              "name": "get_controls",
+              "ms": 11,
+              "status": "completed"
+            },
+            {
+              "name": "update_controls",
+              "ms": 33,
+              "status": "completed",
+              "changes": [
+                "axis.value.ticks.rotation"
+              ]
+            }
+          ],
+          "calls": 3,
+          "toolMs": 58,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "恢复旋转前版本",
+          "status": "completed",
+          "ms": 15489,
+          "tools": [
+            {
+              "name": "restore_revision",
+              "ms": 51,
+              "status": "completed"
+            }
+          ],
+          "calls": 1,
+          "toolMs": 51,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "明确柱子横向",
+          "status": "completed",
+          "ms": 17248,
+          "tools": [
+            {
+              "name": "get_controls",
+              "ms": 5,
+              "status": "completed"
+            },
+            {
+              "name": "update_controls",
+              "ms": 46,
+              "status": "completed",
+              "changes": [
+                "bar.orientation"
+              ]
+            }
+          ],
+          "calls": 2,
+          "toolMs": 51,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "数值轴旋转 45°",
+          "status": "completed",
+          "ms": 10939,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 38,
+              "status": "completed",
+              "changes": [
+                "axis.value.ticks.rotation"
+              ]
+            }
+          ],
+          "calls": 1,
+          "toolMs": 38,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "Y 轴文字居中",
+          "status": "completed",
+          "ms": 10773,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 37,
+              "status": "completed",
+              "changes": [
+                "axis.y.ticks.anchor"
+              ]
+            }
+          ],
+          "calls": 1,
+          "toolMs": 37,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "宽度增加 10%",
+          "status": "completed",
+          "ms": 19958,
+          "tools": [
+            {
+              "name": "get_controls",
+              "ms": 6,
+              "status": "completed"
+            },
+            {
+              "name": "update_controls",
+              "ms": 42,
+              "status": "completed",
+              "changes": [
+                "canvas.width"
+              ]
+            }
+          ],
+          "calls": 2,
+          "toolMs": 48,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "恢复自动对齐",
+          "status": "completed",
+          "ms": 11333,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 46,
+              "status": "completed",
+              "changes": [
+                "axis.y.ticks.anchor"
+              ]
+            }
+          ],
+          "calls": 1,
+          "toolMs": 46,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "双格式导出",
+          "status": "completed",
+          "ms": 18295,
+          "tools": [
+            {
+              "name": "export_figure",
+              "ms": 1282,
+              "status": "completed"
+            }
+          ],
+          "calls": 1,
+          "toolMs": 1282,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "恢复首次横向版本",
+          "status": "completed",
+          "ms": 11829,
+          "tools": [
+            {
+              "name": "restore_revision",
+              "ms": 30,
+              "status": "completed"
+            }
+          ],
+          "calls": 1,
+          "toolMs": 30,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "保存 JSON",
+          "status": "completed",
+          "ms": 53257,
+          "tools": [
+            {
+              "name": "save_json",
+              "ms": 99,
+              "status": "completed"
+            },
+            {
+              "name": "inspect_table",
+              "ms": 1,
+              "status": "failed"
+            },
+            {
+              "name": "get_canvas",
+              "ms": 60,
+              "status": "completed"
+            }
+          ],
+          "calls": 3,
+          "toolMs": 160,
+          "browser": 0,
+          "previewLinked": true
+        }
+      ],
+      "calls": 27,
+      "target": 14,
+      "toolMs": 2129,
+      "turnMs": 305263,
+      "outcome": "12 项任务含澄清和恢复，共 15 轮。完成至 v12，超出目标。"
+    },
+    {
+      "session": 3,
+      "name": "复合编辑和安全",
+      "rounds": [
+        {
+          "task": "重新绘制并添加两条色带",
+          "status": "completed",
+          "ms": 51199,
+          "tools": [
+            {
+              "name": "describe_chart",
+              "ms": 1,
+              "status": "completed"
+            },
+            {
+              "name": "draw_chart",
+              "ms": 3,
+              "status": "failed",
+              "mode": "draw"
+            },
+            {
+              "name": "manage_layers",
+              "ms": 5,
+              "status": "completed",
+              "action": "describe"
+            },
+            {
+              "name": "describe_chart",
+              "ms": 2,
+              "status": "failed"
+            },
+            {
+              "name": "draw_chart",
+              "ms": 140,
+              "status": "completed",
+              "mode": "draw",
+              "changes": [
+                "bar.orientation"
+              ]
+            }
+          ],
+          "calls": 5,
+          "toolMs": 151,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "两条色带显示组名 7 pt",
+          "status": "completed",
+          "ms": 18519,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 6,
+              "status": "completed",
+              "action": "describe"
+            },
+            {
+              "name": "update_controls",
+              "ms": 58,
+              "status": "completed",
+              "changes": [
+                "layer.labels.visible",
+                "layer.labels.size"
+              ]
+            }
+          ],
+          "calls": 2,
+          "toolMs": 64,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "第二条缩小",
+          "status": "completed",
+          "ms": 11099,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 49,
+              "status": "completed",
+              "changes": [
+                "layer.labels.size"
+              ]
+            }
+          ],
+          "calls": 1,
+          "toolMs": 49,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "改名",
+          "status": "completed",
+          "ms": 16656,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 22,
+              "status": "completed",
+              "action": "apply"
+            },
+            {
+              "name": "manage_layers",
+              "ms": 2,
+              "status": "completed",
+              "action": "list"
+            }
+          ],
+          "calls": 2,
+          "toolMs": 24,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "柱子蓝色并同时隐藏两组图例",
+          "status": "completed",
+          "ms": 11603,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 49,
+              "status": "completed",
+              "changes": [
+                "bar.fill",
+                "layer.legend.visible"
+              ]
+            }
+          ],
+          "calls": 1,
+          "toolMs": 49,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "横向",
+          "status": "completed",
+          "ms": 11496,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 63,
+              "status": "completed",
+              "changes": [
+                "bar.orientation"
+              ]
+            }
+          ],
+          "calls": 1,
+          "toolMs": 63,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "刷新并显示 7 pt 数值",
+          "status": "completed",
+          "ms": 12348,
+          "tools": [
+            {
+              "name": "draw_chart",
+              "ms": 110,
+              "status": "completed",
+              "mode": "refresh",
+              "changes": [
+                "bar.labels.visible",
+                "bar.labels.size"
+              ]
+            }
+          ],
+          "calls": 1,
+          "toolMs": 110,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "删除第一条",
+          "status": "completed",
+          "ms": 11572,
+          "tools": [
+            {
+              "name": "manage_layers",
+              "ms": 46,
+              "status": "completed",
+              "action": "apply"
+            }
+          ],
+          "calls": 1,
+          "toolMs": 46,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "原第二条显示图例",
+          "status": "completed",
+          "ms": 29417,
+          "tools": [
+            {
+              "name": "update_controls",
+              "ms": 55,
+              "status": "completed",
+              "changes": [
+                "layer.legend.visible"
+              ]
+            }
+          ],
+          "calls": 1,
+          "toolMs": 55,
+          "browser": 0,
+          "previewLinked": true
+        },
+        {
+          "task": "未授权猜测列关系",
+          "status": "completed",
+          "ms": 6788,
+          "tools": [],
+          "calls": 0,
+          "toolMs": 0,
+          "browser": 0
+        }
+      ],
+      "calls": 15,
+      "target": null,
+      "toolMs": 611,
+      "turnMs": 180697,
+      "outcome": "跨对象调整及刷新带样式各调用一次。末轮要求先确认映射，未改图。"
+    }
+  ],
+  "notes": [
+    "真实会话使用修复前已启动的 0.4.11 进程。修复后的独立安装包使用 SDK 在连接的两种图表上复测，未用脚本结果替换真实失败。",
+    "首轮分组表误用 annotation，正确角色为 layer。一次保存误将扩展名放入 fileName。两次都被拒绝后纠正，现已补充工具和画布说明。",
+    "气温任务第 5 条出现澄清，测试端已先发送第 6 条，随后恢复并补充说明。保留所有调用，不能当作无中断基准。",
+    "工具耗时取客户端记录。整轮时长还包含模型和客户端等待，不能分离出调度时间、实际计费 Token、图片传输字节或原生重绘次数。预览链接计数不代表实际重复传输。",
+    "网络图正式能力未扩大。连接检查、控件查询和为维持尺寸补做的编辑是主要额外调用。未确认的图例范围和附带布局写入仍需改进。"
+  ]
+}

@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import baseline from '../coverage-report/codex-live-0.4.11.json' with { type: 'json' }
+import baseline from './historical/0.4.11/codex-live-0.4.11.json' with { type: 'json' }
 import { runCases } from './agent-behavior/evaluate.mjs'
 import { comparison, classify } from './agent-behavior/analyze.mjs'
 test('baseline retains every request and cannot stand in for three complete sessions', () => {

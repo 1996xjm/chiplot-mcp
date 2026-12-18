@@ -8,6 +8,11 @@
 
 ## 开发环境
 
+在本仓库运行 `npm ci`。MCP 运行时和安装包不依赖网站源码。运行原生浏览器、几何、覆盖及注册检查时，另外检出 [ChiPlot 网站仓库](https://github.com/1996xjm/ChiPlot)，安装 `static/xiaochiPlot/vue3` 的依赖，并将 `CHIPLOT_WEB_ROOT` 指向网站仓库根目录。未提供网站源码时，`npm test` 跳过三组依赖 Vue 几何实现的测试。
+
+前端副本保存在网站的 `static/xiaochiPlot/vue3/src/agent/contracts`。修改浏览器共享契约时，在两个仓库协调更新，并重新执行协议兼容和浏览器测试。
+
+
 Node 22 或更高版本，在本目录和 static/xiaochiPlot/vue3 分别安装项目锁定的依赖。浏览器用本机 Chrome。公开接口的用法、文件权限、连接和 0.4.10 迁移见 [README](README.md)。旧版说明仅作行为对照，见 [0.4.10 文档](docs/0.4.10.md)。
 
 ## 接入一个图表

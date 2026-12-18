@@ -1,13 +1,13 @@
+import { webProject } from "./web-project.mjs";
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 import { mkdtemp, rm, readFile, readdir, writeFile, mkdir } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
 import { startClient } from "./client.mjs";
 import { checkControlTools, set } from "./controls.mjs";
 
-const root = fileURLToPath(new URL("../../../static/xiaochiPlot/", import.meta.url));
+const { plotRoot: root } = webProject();
 const require = createRequire(path.join(root, "vue3/package.json"));
 const { chromium } = require("playwright-core");
 const xlsx = require("xlsx");

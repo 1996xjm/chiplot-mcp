@@ -1,3 +1,4 @@
+import { webProject } from "./web-project.mjs";
 // End-to-end test of the built website with a real stdio MCP process.
 // All HTTP requests are intercepted. No production traffic or user files.
 import assert from "node:assert/strict";
@@ -5,11 +6,11 @@ import { createRequire } from "node:module";
 import { mkdtemp, readFile, writeFile, rm, mkdir } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { fileURLToPath, pathToFileURL } from "node:url";
+import { pathToFileURL } from "node:url";
 import { startClient } from "./client.mjs";
 import { set } from "./controls.mjs";
 
-const site = fileURLToPath(new URL("../../../static/xiaochiPlot/vue3/", import.meta.url));
+const { vue: site } = webProject();
 const dist = process.env.CHIPLOT_TEST_DIST || path.resolve(site, "../vue3_dist");
 const require = createRequire(path.join(site, "package.json"));
 const { chromium } = require("playwright-core");

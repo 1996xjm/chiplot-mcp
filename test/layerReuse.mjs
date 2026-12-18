@@ -1,16 +1,16 @@
+import { webProject } from "./web-project.mjs";
 // Compile isolated fixtures from the registered native page entry points.
 import assert from "node:assert/strict";
 import { mkdtemp, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
-import { build } from "../../../static/xiaochiPlot/vue3/node_modules/vite/dist/node/index.js";
-import vue from "../../../static/xiaochiPlot/vue3/node_modules/@vitejs/plugin-vue/dist/index.mjs";
-import { chromium } from "../../../static/xiaochiPlot/vue3/node_modules/playwright-core/index.mjs";
-import { plotWorkbenchPlugin } from "../../../static/xiaochiPlot/vue3/vite-plugins/plotWorkbench.mjs";
 import { chartSpec, charts } from "../charts.mjs";
 
-const root = fileURLToPath(new URL("../../../static/xiaochiPlot/vue3/", import.meta.url));
+const { vue: root, requireVue, importVue } = webProject();
+const { build } = await importVue("node_modules/vite/dist/node/index.js");
+const { default: vue } = await importVue("node_modules/@vitejs/plugin-vue/dist/index.mjs");
+const { chromium } = requireVue("playwright-core");
+const { plotWorkbenchPlugin } = await importVue("vite-plugins/plotWorkbench.mjs");
 const outDir = await mkdtemp(path.join(tmpdir(),"chiplot-layers-"));
 assert.deepEqual(charts.map(c => c.chartType),["barPlot","networkPlot"]);
 assert.equal(chartSpec("networkPlot").layers,undefined);
@@ -21,7 +21,7 @@ import { tableRows } from "../agent/layers/sources";
 import { createLayerRuntime } from "../agent/layers/runtime";
 import { xyColorBlock } from "../agent/layers/adapters/xyColorBlock";
 import { nativeControls,editNativeControls } from "../agent/layers/controls";
-import category from "../../../../../tools/chiplot-mcp/contracts/layers/categoryColorBlock.json";
+import category from "../agent/contracts/layers/categoryColorBlock.json";
 function bind(type,target,native) {
   return {type,target,key:[target,"id"],nativeTypes:{default:native},multiple:true,followOrientation:false};
 }
